@@ -207,13 +207,13 @@
   },
   "abele": {
     "files": {
-      "main.js": "sha256-kpm1x4RXOLuysp5VEyGWollrY3dz8hkgUVETG8kXHs4=",
-      "manifest.json": "sha256-cbANjVi2YgH3XDdgd0YEi5Z40jR9Fa2iTHcI/DHnuk8=",
+      "main.js": "sha256-AXahf9jDbXwp4EP7dgkF6S/9fNN3aroD+LZAkLdqx7s=",
+      "manifest.json": "sha256-B5/B/ljCA19ssjaARcwoG2Ibbv3DY0T5C1chTH0vISo=",
       "styles.css": "sha256-41QRTRmYDbEFwUV5BslxnEoyfQkP7VH1Y3N/LPf4kzI="
     },
     "name": "Abele",
     "repo": "dudaanton/abele-obsidian-plugin",
-    "version": "2.17.19"
+    "version": "2.17.20"
   },
   "about-blank": {
     "files": {
@@ -243,6 +243,16 @@
     "name": "Abstract Folder",
     "repo": "rahmanierfan/abstract-folder",
     "version": "1.14.0"
+  },
+  "abyss-tasks": {
+    "files": {
+      "main.js": "sha256-+/0Hzv+JFv6T0aziYjhe3yyHrrhOZKK5OGUt40QvMoA=",
+      "manifest.json": "sha256-r1fQwO1inYqDwhXDOzr9Ur7CXkU1dtOuJZLOEWdipnA=",
+      "styles.css": "sha256-ymxNTwSKLinlWCaxGVBrdo7IfticCv62NoBMfPDF1Vo="
+    },
+    "name": "Abyss Tasks",
+    "repo": "flowing-abyss/obsidian-abyss-tasks",
+    "version": "2.5.2"
   },
   "academic-export": {
     "files": {
@@ -324,13 +334,13 @@
   },
   "access-keys": {
     "files": {
-      "main.js": "sha256-/YyEXx9wbXaDxKFB1mwaNqKEQg+UgMINBj5zScXUKa4=",
-      "manifest.json": "sha256-Q4SJyGAJerj94TKh1jtHXk7NHBE5BCO8VuhIDiN8UcI=",
+      "main.js": "sha256-hl93ky2OBrhA5MsU1KqHf9tIhGRqfONVthDqcbRgfS0=",
+      "manifest.json": "sha256-xBUvXe2fziXgvFF9LgapeyYD1J/7bOLpjqI5XoXC4sc=",
       "styles.css": "sha256-sLN0NL0Hp3PDBxe5n7m1c29XDD9EM++OyWzHZyGgsQE="
     },
     "name": "Access Keys",
     "repo": "mnaoumov/obsidian-access-keys",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "accessibility-enhancer": {
     "files": {
@@ -788,13 +798,13 @@
   },
   "address-map-links": {
     "files": {
-      "main.js": "sha256-8koU4rtlryzO4PnrvMBYZbpPeRTwH5Np0MPtpArCC30=",
-      "manifest.json": "sha256-BWe+1+VrW7YsEOvG638iEaX8WPNdaz/V0p4dEYR79pI=",
+      "main.js": "sha256-6Mzt+MGa0bVrvVapS50XIv03IvMkdWPTq/qGFeUeJ3E=",
+      "manifest.json": "sha256-otjPGR9ceUdEiC8AZx8d+RoI2n158m3S0/ej0fERuLY=",
       "styles.css": "sha256-PWuYsh07MglRgoP6TbtHSDoCnNZu9z0NGk6ilVik4tI="
     },
     "name": "Address Map Links",
     "repo": "mnaoumov/obsidian-address-map-links",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "adhd-hyperfocus-graph": {
     "files": {
@@ -1377,13 +1387,13 @@
   },
   "agent-deck": {
     "files": {
-      "main.js": "sha256-3YyWDb0QPB48g6XlhIAvy0ORc2MhZ9cftafMgbFgjjw=",
-      "manifest.json": "sha256-OQ6EIkybnn3xVoBYW/R0wLulh41Y8VaADgv6JoHKH+w=",
-      "styles.css": "sha256-xOy+HwF9FLvxfb5LdwaoxXqnPMzXfN+jYbXnIvndpdQ="
+      "main.js": "sha256-GaaXMC5YUXbqaWgJkDue2FQ3ZZORE4+XWbO9aBel3l0=",
+      "manifest.json": "sha256-4HnH4ZAo1tZKrjCIBnuQO2aZWXwV2L7tDOQA4iiEj2A=",
+      "styles.css": "sha256-b/OUP5EhuzC4u2E3wSCyCp7g05CNkTibvDtbgYJz3to="
     },
     "name": "Agent Deck",
     "repo": "matsurimw/obsidian-agent-deck",
-    "version": "1.26.8"
+    "version": "1.26.9"
   },
   "agent-file-pane": {
     "files": {
@@ -1434,16 +1444,6 @@
     "name": "Agent LLMs",
     "repo": "teinam/obsidian-agent-llms",
     "version": "1.0.1"
-  },
-  "agent-marks": {
-    "files": {
-      "main.js": "sha256-TQSoYoLstxMMAULeOp7iw+AtxQ6lw/30PTp4Zh1epUY=",
-      "manifest.json": "sha256-ChKybA6dWT6sjq1fnrN4yN1Snnq9Xkq7k/1whId3vTY=",
-      "styles.css": "sha256-Ma/oK2nzuzAd1cGIwD2FbqyKLk2umoQJioWuXcWQJfI="
-    },
-    "name": "Agent Marks",
-    "repo": "leoguolabs/obsidian-agent-marks",
-    "version": "1.2.1"
   },
   "agent-mcp": {
     "files": {
@@ -1944,13 +1944,13 @@
   },
   "ai-chatbridge": {
     "files": {
-      "main.js": "sha256-Sl6BoNJ2c5BdTckLjpyututizXHvFiihMbZrBBDGcTY=",
-      "manifest.json": "sha256-3BOk5j3fd5B+NwvvOl5m8xi5fR1R2OuYSaxDlSHucfU=",
+      "main.js": "sha256-DyBSiltJoikKzs/2qcXN8mFTUa0LJBkfj1WXctilHY4=",
+      "manifest.json": "sha256-FLykC78h4mqmUDKX4Ew6W7Zs0v5HfSOCNi/BnhBVQ9c=",
       "styles.css": "sha256-0x+5TjDnM+TxDLl34dkTR5c2Rop1rLpXaM3zlMa9Uws="
     },
     "name": "AI ChatBridge",
     "repo": "sundowna/obsidian-ai-chatbridge",
-    "version": "0.65.6"
+    "version": "0.65.8"
   },
   "ai-checker-humanizer": {
     "files": {
@@ -2208,13 +2208,13 @@
   },
   "ai-linzi": {
     "files": {
-      "main.js": "sha256-TJXFQQ14RXn3ppJCgtDjaR0SidkdkOBkgSTqa1Y7ciA=",
-      "manifest.json": "sha256-Qob1jhJp8eJ1QBSWhGqai0hKRvC0aYR2Zoba+Ap4YFs=",
-      "styles.css": "sha256-reyeRI078v6/JhXPjwLtfYOy0gkOsER5lu6UtY/244Q="
+      "main.js": "sha256-wPlQXTzxMdcHsVepQdiYF49XdqkBrbxlDj1KIm9qyzo=",
+      "manifest.json": "sha256-Lqskq/eLjrKqfyEKbFj1sCrqJdmfd7k4cLy8QNcFULg=",
+      "styles.css": "sha256-6kwQMu2l7mtgU7z/+cpzLmC8OazZ7Fto/nyT2A8D18I="
     },
     "name": "AI Linzi",
     "repo": "alinawang321/ai-linzi-obsidian",
-    "version": "0.7.127"
+    "version": "0.7.129"
   },
   "ai-llm-search": {
     "files": {
@@ -2368,13 +2368,13 @@
   },
   "ai-reading": {
     "files": {
-      "main.js": "sha256-d6iZ4x65oziFlfEyFGN/GaCB8yzuLunyokdYOwcCSWE=",
-      "manifest.json": "sha256-5UGfi1kMBN5UGxhC/ovxx56FBL9opRjwYOHzgQrkr7k=",
-      "styles.css": "sha256-bDL9Gtn6blY6IO4Fgc7jU8KSI5V7LQU8p2XPxRNP5nA="
+      "main.js": "sha256-RnoBXI6OtYZGgS4FPdxQP9fUcTqeVkCWWMsK3oaACas=",
+      "manifest.json": "sha256-PaYbIyBb6CyEOkv0r9jVznIeK5u2nhIwxsuX0FDoLwc=",
+      "styles.css": "sha256-40Z6VBGoDeGAjttqMvS8BE1FHhdKdGFjNm44lvPfugU="
     },
     "name": "AI Reading",
     "repo": "xiaoyi-wei/ai-reading",
-    "version": "0.7.0"
+    "version": "0.7.1"
   },
   "ai-reading-companion": {
     "files": {
@@ -2903,13 +2903,13 @@
   },
   "airlock": {
     "files": {
-      "main.js": "sha256-Sl7TLQ5pO64UVXPRMRWBBi9j6+7rCKdWP8BPu+vbTjs=",
-      "manifest.json": "sha256-36ZhafOdnh+8gtJR0+Z6LCELea2o1UEjV1hNKJ8XfD4=",
-      "styles.css": "sha256-6NgsQyzAaPvebfCKIXHyf0LYvzpHRAysnZ9BA0J0TGw="
+      "main.js": "sha256-GZZ9qqaSJbLHklwoIWKI/3sD8DEfmQwD64Xbl+0EfAw=",
+      "manifest.json": "sha256-QJULLjelOX3E9BoZKkQOwYhlDRZRp460MH9h1KzDdgQ=",
+      "styles.css": "sha256-ErEVJHZt5d4CBtoiKQJLGqJEdjE++wNiA2FrB1f5w4M="
     },
     "name": "Airlock",
     "repo": "hugoh/obsidian-airlock",
-    "version": "0.1.1"
+    "version": "0.4.0"
   },
   "airtable-tabula": {
     "files": {
@@ -3285,13 +3285,13 @@
   },
   "alt2obsidian": {
     "files": {
-      "main.js": "sha256-tDZhtxmUTDU8FR9krCFG8vZdhmJeWLbG0BEeLE8RTM4=",
-      "manifest.json": "sha256-48V9iUI8sKQoGOi/X9Lw6zdL/naBSSz2m/al2OpCWso=",
-      "styles.css": "sha256-85hdPYbHhF2tCcVYoBZctIq7m5gmfasEKs44NvMrBTU="
+      "main.js": "sha256-vtZzt/rnMG6x0yseMtjUGPqRZGcUclprjNUCNCAuKI0=",
+      "manifest.json": "sha256-8hb6yq0l2Yo0Uijw7Mfffkphfvb7h6FP5mSfCLaxIDU=",
+      "styles.css": "sha256-iZw9jq/NjdirevOrZ9iGZJi5osbQ/6/wrKbf1Hr39nA="
     },
     "name": "Alt2Obs",
     "repo": "biqnt/alt2obsidian",
-    "version": "2.1.1"
+    "version": "2.1.2"
   },
   "alternative-explorer": {
     "files": {
@@ -3401,6 +3401,26 @@
     "name": "Amoeba",
     "repo": "gregorymanni/Amoeba",
     "version": "1.2.0"
+  },
+  "amos-extension-manager": {
+    "files": {
+      "main.js": "sha256-otGEHPbDURGZ2l1FLCdxi/D4E8/gyqWJTy5t/2YozRg=",
+      "manifest.json": "sha256-TaadU+1JIuS1Kt7P9rNEeM/LFleFUSARPoGI48KhDKo=",
+      "styles.css": "sha256-ZV+HF+aciW2L8v7z56la3MzWfNYOvwVP7Aafp59qrR8="
+    },
+    "name": "Amos Extension Manager",
+    "repo": "huangchen-byte/obsidian-amos-plugin-management",
+    "version": "1.0.3"
+  },
+  "amos-git-sync": {
+    "files": {
+      "main.js": "sha256-Fwwo94e+poWcnLjBl7bdgEUaNQixjbnsinP+CGR7pYM=",
+      "manifest.json": "sha256-zPBLrnkR1bZ2xiBG87Bsj2xsPqxM0xarTzErqmiIc84=",
+      "styles.css": "sha256-ikvUpX331FTiNObX9fM6y7zvGo2bO/98yvmSzxAJouM="
+    },
+    "name": "Amos Git Sync",
+    "repo": "huangchen-byte/obsidian-amos-git-sync",
+    "version": "1.0.3"
   },
   "ampliflow-page": {
     "files": {
@@ -4065,13 +4085,13 @@
   },
   "antigravity-gemini-chat": {
     "files": {
-      "main.js": "sha256-3qvYgXrgXDgLjfkdTzjAVM9CHq0QHwGo9p6VDSEF5YM=",
-      "manifest.json": "sha256-2JBj8uKJRdf/yapsUZjMUrMO3jIhUv9Uvf4fydaRoMo=",
-      "styles.css": "sha256-mX6x/F4QwGOeoPci51pTKxEpj6wNg7j0qfopnkJfRTY="
+      "main.js": "sha256-D2WS9Cx/eR5ptgQ6Y1vlC5VPVBx4/0umqV5ocRyV1E4=",
+      "manifest.json": "sha256-RHhsnxcMCATL3FM/eBrIFT9/BsJx1IOTJyV2OwdgZvc=",
+      "styles.css": "sha256-vs4pDjdKZm5/l0rmkMOe4GS5Cq91ZavoUwAgrOsBHZY="
     },
     "name": "Antigravity Gemini Chat",
     "repo": "17mattee/obsidian-antigravity-chat",
-    "version": "1.2.9"
+    "version": "1.2.17"
   },
   "antinomia": {
     "files": {
@@ -4344,13 +4364,13 @@
   },
   "app-update-notifier": {
     "files": {
-      "main.js": "sha256-0Nvly6Or+9Zp9QD1nNvaME3317Mf9PYLgh4nBhhGnhs=",
-      "manifest.json": "sha256-ptmLJ3GyquEKJuKPTPL1RpWSO9QcNvBGmW8oVllQmxE=",
+      "main.js": "sha256-2cJo3RJT2JvF0pYDT/djscO9K8u8P+dV3EQZ/7jCVuM=",
+      "manifest.json": "sha256-48aIOuqPaXK0kr/AxFFp6wuPCrtEfEudDzpQPbz5Fao=",
       "styles.css": "sha256-3O/ejLRXBFoFTIhlNS9u9driLOUNhpakxf6pNFowbUM="
     },
     "name": "App Update Notifier",
     "repo": "mnaoumov/obsidian-app-update-notifier",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "app-view": {
     "files": {
@@ -4432,13 +4452,13 @@
   },
   "apple-timer": {
     "files": {
-      "main.js": "sha256-B6+FBbJee7BG29okX5Xb4Kl1tcOMysgOMDMcj6H4T4Q=",
-      "manifest.json": "sha256-KS5kKTgfa/SKrCIM9d+F42anNNrJe8cpJPnjLoEysNI=",
-      "styles.css": "sha256-KQqBOgjNg/w25UDbRpPeCBBWHERV4sJv2D21Qv5tm+w="
+      "main.js": "sha256-60BVrO+mCtj4udNvzsbT7THvZO4PjgQEuEsktH9Z84s=",
+      "manifest.json": "sha256-udRnOV5hErILQfOBEEOFEQluVpr9zeY0zttz/GbT2qA=",
+      "styles.css": "sha256-nwgAybiPpyZvdxY2tEnmx24laS3S2Wx2CeZSyW7B3dY="
     },
     "name": "Apple Timer",
     "repo": "kuranado2/obsidian-apple-timer",
-    "version": "1.12.0"
+    "version": "1.13.0"
   },
   "apple-tts": {
     "files": {
@@ -5349,6 +5369,16 @@
     "repo": "kovah/obsidian-jira-auto-linker",
     "version": "1.0.3"
   },
+  "atlasweave": {
+    "files": {
+      "main.js": "sha256-/NSbi3V6el6tUpPXy3jRh7MNDDPkgxiP3SoxpnxdHZw=",
+      "manifest.json": "sha256-sJfHiWhy1FjjlJgED4IaB5IzJsEDlSt3PPLkh6jD5T0=",
+      "styles.css": "sha256-cGIfBU0U0C7EjCNj3qDymDOZbLgMuoNPrxARDo8q0L4="
+    },
+    "name": "AtlasWeave",
+    "repo": "astreos108/atlas-weave",
+    "version": "0.13.0"
+  },
   "atline-ai": {
     "files": {
       "main.js": "sha256-u3iMgvC/9mFFzEFBYmS1m1IvlcwBq0W+w0tzTn+beWo=",
@@ -5469,13 +5499,13 @@
   },
   "atrium": {
     "files": {
-      "main.js": "sha256-Pefd8ES0bF/vquRw09j62O57YLvdswu/sm6xAQxChNY=",
-      "manifest.json": "sha256-qrUgw5qe2FsRnT9NgPgNd+aW/rZlEkz7FWlmrK6h64k=",
-      "styles.css": "sha256-rgjclzEcbH9f7psC/slHkeFpo0kv8h1aWDRomeRDbAs="
+      "main.js": "sha256-DYPl+LzyfDQr82fwHIyD6izejDC01/84n698KeA55D8=",
+      "manifest.json": "sha256-tbTSNVyYpO6ga6k0IRaw3pmxgs9ebppfraw7PRH/YyA=",
+      "styles.css": "sha256-A1qtk+cQTT23SzPZ0iuzD/wFVg4Z3TyiQP9D9+QCs3Y="
     },
     "name": "Atrium",
     "repo": "sebshq/obsidian-atrium",
-    "version": "0.29.0"
+    "version": "0.30.0"
   },
   "atrium-studio": {
     "files": {
@@ -6022,13 +6052,13 @@
   },
   "authority": {
     "files": {
-      "main.js": "sha256-N1V1b5c/DnvyTbGbG6q+a2g2SbaZ+zu1nTNsUV/riGk=",
-      "manifest.json": "sha256-p8qY25+FLY6Xgr1HEF1f/zlD2IWO2jupqQOkGoh248I=",
+      "main.js": "sha256-d/9o49l/w2OkelDhTbOqeBod8IoW8DvczQNfCoKv384=",
+      "manifest.json": "sha256-AB+uJfT7QPELYqDhXEd18t8umSJ/BWU9TMjmd4sjbUQ=",
       "styles.css": "sha256-+fVUopG6bt9yAhx3LCOqvYSOzbDZ4cjXHmdtkw8Zrb8="
     },
     "name": "Authority",
     "repo": "whoisyonaa/authority",
-    "version": "1.1.1"
+    "version": "1.1.2"
   },
   "authors-toolbox": {
     "files": {
@@ -6955,12 +6985,12 @@
   "automatic-installation-of-plugins": {
     "files": {
       "main.js": "sha256-NpAxHVPjfBgl2yyJEpYKlPRU8kQoZXqXdsrnkjZHX5M=",
-      "manifest.json": "sha256-xfQiF/T2D5dD9FwQN4NnbEHFaMWOAGWVtRH+1gRMAlI=",
+      "manifest.json": "sha256-VoqaC9cJ6wV0UQP9X2ek6aSmxEPiMm4p9il04rF/Liw=",
       "styles.css": "sha256-p8/7T622KRlawnaQ08QREAbtTHybdQXokUWnTSIyc0s="
     },
     "name": "Community Install Manager",
     "repo": "skilletron/obsidian-automatic-installation-of-plugins",
-    "version": "1.2.4"
+    "version": "1.2.5"
   },
   "automatic-linker": {
     "files": {
@@ -7086,6 +7116,15 @@
     "name": "Autoplans.dev",
     "repo": "mohamedgb00714/obsidian-autoplans",
     "version": "0.1.4"
+  },
+  "autoplay-and-loop": {
+    "files": {
+      "main.js": "sha256-aeLSMTEdYotyvy6nVnecgBPbPem/FvCKE/4SlcJV+gw=",
+      "manifest.json": "sha256-kcjOyas7yudv5OQ2ovm8vdDAcA2Gc6Ap8tQI1fBGx90="
+    },
+    "name": "Autoplay and Loop",
+    "repo": "wapply/obsidian-autoplay-and-loop",
+    "version": "1.0.4"
   },
   "autosave-control": {
     "files": {
@@ -7590,13 +7629,13 @@
   },
   "bamboo-immortals": {
     "files": {
-      "main.js": "sha256-1Kva13ubHuW9J7sbKBrKndgXGCMBmsaneNpDBNbLA20=",
-      "manifest.json": "sha256-R5tQNGIm4sYBvkeOYbDs10TRXvMTFz5ewdm7GbUspkI=",
+      "main.js": "sha256-ioiPWHB8GB1dBRqwhZZWSi74nXR58/HPi4z43q5UoWI=",
+      "manifest.json": "sha256-54LIHyCUXoBUnvzGojoPVKnATCJW8TFPULqhKHZNKUQ=",
       "styles.css": "sha256-cgf8CKKG8eYMTj74brMVFzNBHan8twfVQBJRi20E+Kw="
     },
     "name": "Bamboo Immortals",
     "repo": "miaoziguan/obsidian-bamboo-immortals",
-    "version": "3.36.33"
+    "version": "3.36.36"
   },
   "bamboo-walking": {
     "files": {
@@ -7857,13 +7896,13 @@
   },
   "bases-auto-row-height": {
     "files": {
-      "main.js": "sha256-Zj8YsN8qcrYHdUPC0w4VUTRdW7oMU45f8XT+sX7B00Q=",
-      "manifest.json": "sha256-08PjSx6QOeJTXxtHYWidRb8I2s8iRG+fNuUtqNB7Xyo=",
-      "styles.css": "sha256-1q5RmlztGOMmliyPhUOsUSXtefgDGDuGkw3pMsEoPvM="
+      "main.js": "sha256-rg7lzclISNOfCJgxC/3a7N8Kf+g6ky5hJXSpPDNPUVc=",
+      "manifest.json": "sha256-MM9Pg7mj+ymuqvSwwPxaFUEhhKUY+1iFcAEtnPiA3kg=",
+      "styles.css": "sha256-6OxdnrqDANxhNdRv7K2TyoX9+C0aSSdKq02U1eiEeBs="
     },
     "name": "Bases Auto Row Height",
     "repo": "mnaoumov/obsidian-bases-auto-row-height",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "bases-auto-search": {
     "files": {
@@ -8075,13 +8114,13 @@
   },
   "bases-kanban-toolbox": {
     "files": {
-      "main.js": "sha256-88cjP4Xl8MVuwQa7G9Pg6XsiUHRGhfgxOdNHN/jW+Io=",
-      "manifest.json": "sha256-v/mypgUT2PaD5X6ZHFb7vyuqpXf4N6M4Yza7wY5bCsE=",
-      "styles.css": "sha256-E9GqXYaOJsLPfAmWk5eFnRT8QutjNPrwPH9zt2WYwZo="
+      "main.js": "sha256-XY2tLy1r27G5xDJpAmJfj2xNXMFR7lf8RuBctmALFQI=",
+      "manifest.json": "sha256-21OjdmGO78L3OJdyVpIXpPcfg7YACQbK+DetfYrAdWQ=",
+      "styles.css": "sha256-IqjS0BuyiW2sh/VQWT2plmAC/qj0sN4LYuGgF5lxvFQ="
     },
     "name": "Bases Kanban Toolbox",
     "repo": "prof18/bases-kanban-toolbox",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   "bases-kanban-view-ttvl": {
     "files": {
@@ -8092,16 +8131,6 @@
     "name": "Better Kanban Bases View",
     "repo": "totocaster/kanban-base-view-obsidian",
     "version": "0.7.1"
-  },
-  "bases-link-graph": {
-    "files": {
-      "main.js": "sha256-oqtRzGeeeNzsiy7kGubzi/vr8bpsXYtRguBz+DZ3Rik=",
-      "manifest.json": "sha256-rP/mQztl4d1a6apL3BQHyDIKDWpPW/fVFdyNgEmiXHU=",
-      "styles.css": "sha256-MSKYY3g478hpHYgn247TsSbA8RgNq0Z6UWbkZR49EQ4="
-    },
-    "name": "Bases Link Graph",
-    "repo": "theluckystrike/bases-link-graph",
-    "version": "1.6.0"
   },
   "bases-lock": {
     "files": {
@@ -8162,16 +8191,6 @@
     "name": "Bases Navigator",
     "repo": "yueyinfeng/bases-navigator",
     "version": "1.0.3"
-  },
-  "bases-note-templates": {
-    "files": {
-      "main.js": "sha256-3qr+NZZOXyvoTNr+LO9UAKceAD8It+2hDsqjizuOlBo=",
-      "manifest.json": "sha256-4RlkUlrg95WV2kAyehgGOGLPuVswSh3ulPufwBWSRQA=",
-      "styles.css": "sha256-SIwXEdvIOyQwMp1Tr9tMDzUwd3+aEghJDMNp2xKkqbQ="
-    },
-    "name": "Bases Note Templates",
-    "repo": "theluckystrike/bases-note-templates",
-    "version": "1.4.0"
   },
   "bases-org-chart": {
     "files": {
@@ -8473,13 +8492,13 @@
   },
   "basic-ai-tool-for-writers": {
     "files": {
-      "main.js": "sha256-Ka/kvvgcTl5y2utiKMMipmYIe9ZBUgXDLEkcq3vAkqY=",
-      "manifest.json": "sha256-cl6gUCkpFHLPMsaUSFULeCfzeD8w+sZ3TiXCzxU5wZk=",
-      "styles.css": "sha256-Qp+ZQXdAP3p8TBJ2WPhPu/N6EOqisTN/Jm0Ac0fak68="
+      "main.js": "sha256-TEm2/IcrMBHqGgckZLVVQ4y/UtBWto9KvFudWVx+xs8=",
+      "manifest.json": "sha256-9C4+chOMeXUIWE8FVNJl+lPONRfqNibQawnMVbLpxTE=",
+      "styles.css": "sha256-BxeA07UuYnksUGakDRIW53ZbwMec1qDskTlfj5s6XA4="
     },
     "name": "Basic",
     "repo": "alandarfin/Basic-AI-Tools-For-Writers",
-    "version": "17.3.0"
+    "version": "17.5.0"
   },
   "basic-columns": {
     "files": {
@@ -8661,13 +8680,13 @@
   },
   "beautiful-graph": {
     "files": {
-      "main.js": "sha256-hhrmNdThNH2DYuz8+GjwvOtyoUjcVyYDq4Mj2F+f1tQ=",
-      "manifest.json": "sha256-hjRMzby5OJEYy/dHZlEWiw3UwfpFlgJjsawfJtosQTc=",
-      "styles.css": "sha256-5cqTSqFvwaA4x1j1dEGH7GPXcjzafdMmgEHeOp2mL04="
+      "main.js": "sha256-LgnlDCoPRJycVeIyq1+zs50hgyk1Ch7u6f1ts9zoSi8=",
+      "manifest.json": "sha256-4vxMKtKDM3lBXoRYOTdZhifYACZUrN8RTL9udt3fC0U=",
+      "styles.css": "sha256-1GKOwpQWVrYMK23XoCinXKJsIl5S9IsLmdMIduogQMo="
     },
     "name": "Beautiful Graph",
     "repo": "dawsonbodenhamer/beautiful-graph",
-    "version": "2.2.0"
+    "version": "2.3.0"
   },
   "beautiful-mermaid-renderer": {
     "files": {
@@ -8691,13 +8710,13 @@
   },
   "beautify": {
     "files": {
-      "main.js": "sha256-ugjP7AxbqgN55L6u5XpIeRb5ONiNSrZSprZzB6MsS+k=",
-      "manifest.json": "sha256-2bAfRy8FTJLxszTkfrYPNQqy7Rel9Rt0CfOUFqDA5HY=",
+      "main.js": "sha256-oxzzGQBuP1o9VlBkUrQLLL2ujDhXVI67J4tAwcyu9o8=",
+      "manifest.json": "sha256-nOyyw+KHpUSeuILB5N5JqBmXDKjLKvnoGOEH+FYENG4=",
       "styles.css": "sha256-oSfQZzkgddLNXf6Mm+P03k7mTV2E9l/nz2HvavNjuV4="
     },
     "name": "Beautify",
     "repo": "jiangyugang/obsidian-beautify",
-    "version": "1.0.6"
+    "version": "1.0.7"
   },
   "beautitab": {
     "files": {
@@ -9204,6 +9223,16 @@
     "repo": "ydd0729/obsidian-better-live-preview-image",
     "version": "1.1.2"
   },
+  "better-local-graph": {
+    "files": {
+      "main.js": "sha256-ynvAhgSR3GicUjc1D5UZ5gwGbAfNHx/1koaqvUPe7KU=",
+      "manifest.json": "sha256-THVB6oUdMrivKTBnRb71OUVRGpnkJiNjibJKL2z41EY=",
+      "styles.css": "sha256-w+LggMD+EiCW9fqdduwLVXBlId+DxJbpPXzaV/Rqw8w="
+    },
+    "name": "Better Local Graph",
+    "repo": "kapela2017/Better-Local-Graph",
+    "version": "3.2.4"
+  },
   "better-markdown-links": {
     "files": {
       "main.js": "sha256-W3o0brgK72EpW5YhhG+JOKckkANj9qsIVSVZZmaT7Xc=",
@@ -9383,6 +9412,16 @@
     "repo": "ivan-lednev/better-search-views",
     "version": "0.3.0"
   },
+  "better-soundboard": {
+    "files": {
+      "main.js": "sha256-JX0hFgrkc1aRjwWhrUouC1aPBEnm1TJwc7tjbkOcW1M=",
+      "manifest.json": "sha256-j7Hp6w/hPjTvWUsc4rD3VNVXh5q7d0IHHqtIIWEtc24=",
+      "styles.css": "sha256-OY7Fv1jWbaDYCvQQ2hRiy41zBE5VFuOCRFCqaIbqUxg="
+    },
+    "name": "Better Soundboard",
+    "repo": "jorouquette/obsidian-better-soundboard",
+    "version": "3.0.0"
+  },
   "better-tables": {
     "files": {
       "main.js": "sha256-7Lpys60TfIeL8EXch8Xd3m48K0HrkXYdJ8iV43K7Eh4=",
@@ -9455,13 +9494,13 @@
   },
   "bevia-navigator": {
     "files": {
-      "main.js": "sha256-ZRtFCOxvrI9g5Qwo1yOQtvpNMZ8XyALOsJpyT9eMkso=",
-      "manifest.json": "sha256-OKubD7lMNVu4zGlbLJ0rKnPmXZNaw0KWA3vqqWoIips=",
-      "styles.css": "sha256-OXME9BXhsy4bXaXJTOxmtWs4gUQAfAXH455FzPOoLtQ="
+      "main.js": "sha256-+uRp6KlMXAch1YE9nUyhVHWyJla3cMeZeyS4gYdny9o=",
+      "manifest.json": "sha256-YUmll5KG6ed/KZ031RQVnC1n1tRO8CUBxunznIpsID0=",
+      "styles.css": "sha256-37RvMaPRgVMj5NO+wMoi9hMlsykuLpr/oQJyHzb3td8="
     },
     "name": "Bevia Navigator",
     "repo": "neuroverseos/bevia-navigator",
-    "version": "0.8.46"
+    "version": "0.8.48"
   },
   "beyond-code-tab": {
     "files": {
@@ -9573,13 +9612,13 @@
   },
   "bible-search-reader": {
     "files": {
-      "main.js": "sha256-3Eh6PcDG1O8EyW22K0Cbal5TFgKSQ5pJHPk9lk/Rwyc=",
-      "manifest.json": "sha256-Ze0rwwaqRgbh0Vp7C7L3xMm97OPbpumesn2nCIlUU+U=",
-      "styles.css": "sha256-jGm4lJNF/kCstwgKOI3j+3E1rA6dkyRfhW6eLnRhG64="
+      "main.js": "sha256-7j/DLjFK2IEJOzsO7aXWdtR1pUBSJfSYPVeTXREssPk=",
+      "manifest.json": "sha256-3DSsbPZ/FArkjMxuun0Yfw0ykSoOxxLsNNhYMG0JtJY=",
+      "styles.css": "sha256-IzWJNj/wX26NrSLsJgRNiuvgimDx5ZqHXqD0h2l388E="
     },
     "name": "Bible Search and Reader",
     "repo": "viacai/obsidian-bible-search-reader",
-    "version": "6.4.2"
+    "version": "6.4.4"
   },
   "bible-sidecar": {
     "files": {
@@ -10529,13 +10568,13 @@
   },
   "book-exporter": {
     "files": {
-      "main.js": "sha256-P7kxzSJIr8ipDpGsOaqTkz760/vF+0VHRpwlx39li7U=",
-      "manifest.json": "sha256-peUO7SGx82qY9v0NleoVrIv1IHBMOQUWHkNLu7GxT6g=",
+      "main.js": "sha256-zg96Cc6PQ8tEE2CBYgeJrUMVfvla/B9gMnquvNyE5mI=",
+      "manifest.json": "sha256-e91kmTjeG8ajbbpIPshuaOuvt9cIbUT4nTO1LmEfZgI=",
       "styles.css": "sha256-ZicRrFhzkntDLXBTASKPzRSWFD/W31wNg8ZD3D8YjuA="
     },
     "name": "Book Exporter",
     "repo": "dsebastien/obsidian-book-exporter",
-    "version": "1.1.2"
+    "version": "1.2.0"
   },
   "book-highlights-importer": {
     "files": {
@@ -11030,13 +11069,13 @@
   },
   "bragi-canvas": {
     "files": {
-      "main.js": "sha256-tAECCS1ID+FrJ7DVOQxyBCKo9uF/Z02LU1bEqxw4pcA=",
-      "manifest.json": "sha256-iHbAOwIm8I7YGbGV2F5jzj0L57B6k9EthierMwyJrrw=",
+      "main.js": "sha256-Qouf+0qacJ5geo7e4MT8I2/u2fl0vE3z/W5iJvq38bg=",
+      "manifest.json": "sha256-OhjUl/CVYReKbBq5S9NBhTK1ccljXdXgk2duIoOwSy4=",
       "styles.css": "sha256-s4t1Yi4NKafQotkj7gLL7Lqru9feFpp15Q7Bf53p+O4="
     },
     "name": "Bragi Canvas",
     "repo": "nextbound/bragi-canvas",
-    "version": "1.63.0"
+    "version": "1.66.0"
   },
   "brailliant": {
     "files": {
@@ -11358,13 +11397,13 @@
   },
   "brewin-tasks": {
     "files": {
-      "main.js": "sha256-yo9QzwuduKBsNSr2Nx29GhjcnSD1Xkbh/A/j84WhT84=",
-      "manifest.json": "sha256-vWKPKmZBSKYiPH9teElutS56FYha6wz0SDZ7rRqxokI=",
-      "styles.css": "sha256-diwNWUMg1ftlzV3f2sOmeYwPwQlc5Xz6Pk/omiphPUs="
+      "main.js": "sha256-0huv3QEACpTZwMGqDTOPm7Yfzqfs7IFie6cmGmzrO4c=",
+      "manifest.json": "sha256-gAy8QMgVnycZodmuO1dfvx0gZrqno8N9cXEXFKesSXw=",
+      "styles.css": "sha256-w98Cmyd6knqQ4ibA5r2F3RAFW0/ePeppNf7YDRLUdRI="
     },
     "name": "Brewin Planner",
     "repo": "lepusgriseo/brewin-tasks",
-    "version": "1.81.0"
+    "version": "1.87.0"
   },
   "brewlang": {
     "files": {
@@ -12741,13 +12780,13 @@
   },
   "camera-link": {
     "files": {
-      "main.js": "sha256-rd6iIU9dJZS0O5UozkJXBX3Pzr3OetEUAe6jVhoGsjU=",
-      "manifest.json": "sha256-48XW/abmcaLZ7EOoumvoWMDJaJP4G+anW6Hw39kYuMQ=",
+      "main.js": "sha256-wIzuerIW8PGZ64XCxHPdEGpGsCnugIdN0KwcUZqA5dI=",
+      "manifest.json": "sha256-wNi2fZs6ZHMgTApH+aGBxUeKc4aXzZ/YzXBATM6ZsmY=",
       "styles.css": "sha256-lxAjJkMhx1ceIwl55fRpFpdGlhDa0zsRuzHjUp5am3w="
     },
     "name": "Camera 360Link",
     "repo": "san4ez-pun4ez/obsidian-camera-360link",
-    "version": "0.8.16"
+    "version": "0.8.18"
   },
   "cammvas": {
     "files": {
@@ -13389,13 +13428,13 @@
   },
   "canvas-lod": {
     "files": {
-      "main.js": "sha256-Jl+S8rWratvpVniuEQM3zsrApLpurajjgoKvgaIphjU=",
-      "manifest.json": "sha256-ukoQmfI9jMvpsFz4FePZ4vZakAz+nyEr/6aXc3zBjLk=",
-      "styles.css": "sha256-jlb4W8HyHe/B30//NHnx4E6MHT0AKPrkmYjg0K9jdUA="
+      "main.js": "sha256-Hsiij7tiTjuw7piaROO4jDCQx7IerZviezvfC5cjMXA=",
+      "manifest.json": "sha256-rCcDG29CuWpZulXvKS+BafV0xpkDCZY9UmkID7qmKLE=",
+      "styles.css": "sha256-CGgCTJ+HmS9tNmpdei4bzMHGtTRsu8L0Z+xwHEGRd3I="
     },
     "name": "Canvas Pro",
-    "repo": "menomemo/obsidian-canvas-pro",
-    "version": "0.1.1"
+    "repo": "asyuzual/obsidian-canvas-pro",
+    "version": "0.1.3"
   },
   "canvas-loom": {
     "files": {
@@ -13933,13 +13972,13 @@
   },
   "card-workflow": {
     "files": {
-      "main.js": "sha256-ChjcRL8rowasVS1ceYw+Yr8RNmrDtDA9rYQwa0m07Ic=",
-      "manifest.json": "sha256-vroaJaWHUjhvSN4NwBZNU/R784YrjoPd66psEUoUzLI=",
-      "styles.css": "sha256-2vAD7iSoV1VPqR0sbPNRorajJ8gyEvZHV5GYXwwTxd8="
+      "main.js": "sha256-j4C44LJiG3uBDm8TlG0zATF++1h74ArMO8hJ92wDcB4=",
+      "manifest.json": "sha256-aDY9Te31L1dTwYlBqhgBaAlmjgeA7c44BJmKiSH/b04=",
+      "styles.css": "sha256-vhoaeibTPlCeyYEeNKjgcEEyg3wsERDtMWesmIJdPL8="
     },
     "name": "Card Workflow",
     "repo": "rainajia716/obsidian-card-workflow",
-    "version": "0.1.1"
+    "version": "0.1.2"
   },
   "card-workspace": {
     "files": {
@@ -14562,13 +14601,13 @@
   },
   "chart-hands": {
     "files": {
-      "main.js": "sha256-3kylTgmYm4z3OZMVa8LZKJm9YDwtZMHjTiN2GBp68m0=",
-      "manifest.json": "sha256-HCD438W8R0lJnVktJCyFoKhrniRp29zvvWucaWtp/Ao=",
+      "main.js": "sha256-s33NA78Qbz6nJVOGO2Paofo90tk1vWi79qjL6u9Zb7g=",
+      "manifest.json": "sha256-W/oXXn6LdkkuHi9AXCJpImjWvDYmzi4OQ+0ZIsvLM1o=",
       "styles.css": "sha256-5iB73Pr+kwR5+lDQyMJypXStxzhUmw9SEeI0l5UqxS4="
     },
     "name": "Chart Hands",
     "repo": "everydaymind/obsidian-chart-hands",
-    "version": "0.12.5"
+    "version": "0.12.6"
   },
   "chartdown": {
     "files": {
@@ -15154,13 +15193,13 @@
   },
   "chem-notes": {
     "files": {
-      "main.js": "sha256-b2j4xdKMhrR77hBihIckFVHmlzfFXgt3r5PMCC78iZY=",
-      "manifest.json": "sha256-xrcw1ipmgoeE3taxWFZAX9vQMYx2rzgYPhaZD5HjjJY=",
-      "styles.css": "sha256-VnZx69u//w5/BSJGFZw+xr2AHoDg4h5mgT2p2ZKuvpg="
+      "main.js": "sha256-nP5VimatM9vxay0nrZ3xny3SuabqS12y8xnBFzwRAyk=",
+      "manifest.json": "sha256-E16XnJIr0ryCcbLS6c8vOwuuqEQ/uD0exMHUnMTGYMg=",
+      "styles.css": "sha256-oFUWoypQ3tjwXywWxDLq52x15wMJmdYotvxuzqICHLE="
     },
     "name": "Chem Notes",
     "repo": "bus10/obsidian-chem-notes",
-    "version": "0.4.3"
+    "version": "0.4.4"
   },
   "chem-search": {
     "files": {
@@ -15746,13 +15785,13 @@
   },
   "chronovault": {
     "files": {
-      "main.js": "sha256-9XxJsafZlAKK482OQBqKwkXoGJ4FVj4eXKOKnEMa1Dg=",
-      "manifest.json": "sha256-UxdgbqgGe4vSiR1Ax4srE6N/1zSoXy0WIYJ/mNZuUbM=",
-      "styles.css": "sha256-vwPE5rO47HIVtLBl2GJItWmkUukXuqUKQ+jZ/qLYvYA="
+      "main.js": "sha256-nCozB2knPGbyyDeF66x5qnZM1IBh6KDAXSo+yPQHwls=",
+      "manifest.json": "sha256-YxevrZQj/tlbmp5NdmOwEInLDOvRBpZFrZ1sgy0p/RM=",
+      "styles.css": "sha256-VpA9uyIlp/EYXa3S9GGjYw1kJxd5p2rn4qriq25INSg="
     },
     "name": "ChronoVault",
     "repo": "wizz4rrd/obsidian-chronovault",
-    "version": "2.2.1"
+    "version": "2.3.0"
   },
   "chx-mindmap": {
     "files": {
@@ -15783,6 +15822,16 @@
     "name": "Cicero",
     "repo": "woodoffice/obsidian-cicero",
     "version": "0.2.0"
+  },
+  "cifer-vault": {
+    "files": {
+      "main.js": "sha256-IkgRgaKuXmCfg0v7lRBXqKh3ebfjsKgAg8K9lEAusEc=",
+      "manifest.json": "sha256-SM5d2xj/9pch7A1+1AZoMQ2//e9E12wjtMQALMfxL2k=",
+      "styles.css": "sha256-jt+7Cxpy1lpAgwRPyYRznKKEdoDnAV+XYBruIOQOf5o="
+    },
+    "name": "CIFER Vault",
+    "repo": "natural-eaglets/obsidian-cifer-vault",
+    "version": "0.2.1"
   },
   "cimu-print": {
     "files": {
@@ -15816,12 +15865,13 @@
   },
   "cipher-sync": {
     "files": {
-      "main.js": "sha256-E6nxjdihjkvakV2HkniEzqrCJ66uZyjQcGK+gAK+Q5g=",
-      "manifest.json": "sha256-nRFrR5wAzbSa48BTKVwkzqpbAt+XYGBHyODDN4NULGw="
+      "main.js": "sha256-Pacu8nigWktA1UeVp6MjTP86H2fbha/jh7SBIfVR3B0=",
+      "manifest.json": "sha256-E9HWiwKK38wIWzUWFf33x/cLDUAyRu2nHFXBU6SbutU=",
+      "styles.css": "sha256-nUupVOO2MoxmoGo3bSQ/2uiyZfHH83g8I5N8Rm92o3w="
     },
     "name": "Cipher Sync",
     "repo": "danny-sth/cipher-sync",
-    "version": "3.1.0"
+    "version": "3.6.2"
   },
   "cipherfold": {
     "files": {
@@ -16023,13 +16073,13 @@
   },
   "citeme": {
     "files": {
-      "main.js": "sha256-EjOGE7sSElhgPNOQKggaMCZztqiDNNqwL/J06GzhmR8=",
-      "manifest.json": "sha256-CtQOOan8H1HwIeA8IMcIKiTeDft/hktl114hLACvsSM=",
+      "main.js": "sha256-PrDWZGHMNLefA5y7fyRno36J6rw+44pHLCKlqYLKF/U=",
+      "manifest.json": "sha256-KE1JuDoIV6P2l0SYFv5mleHk0D4nBQze22dtbo2/CdQ=",
       "styles.css": "sha256-jwuuxvp4D8QarTPC3A2zj3ymMO5B2XmWtbNylT5hx1Q="
     },
     "name": "CiteMe - Academic Citations",
     "repo": "danielnichiata96/obsidian-citeme",
-    "version": "1.2.0"
+    "version": "1.2.1"
   },
   "citizen": {
     "files": {
@@ -16565,13 +16615,13 @@
   },
   "clean-mermaid": {
     "files": {
-      "main.js": "sha256-POOXIvGegj5n3wBYc7U5K5BgJB8o3gdxARtKiiQUG+E=",
-      "manifest.json": "sha256-C28cRQ+QK5/te9aPTeriNPL12IJGAdI03H4cTt+gouM=",
+      "main.js": "sha256-mUOkba5qxkXPj1KAuNqbCwfr8sZqyC2jpael9Q1Vnlo=",
+      "manifest.json": "sha256-cnEh9GUyjmPHckOLidfxFfo7xkFldhvMxHbH3H/fi2Q=",
       "styles.css": "sha256-HXlNBHgS1BRXAJVhDo77/0Qtt2N2YVfQpPQ/l86Lmlc="
     },
     "name": "Clean Mermaid",
     "repo": "astudymachine/clean-mermaid",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "cleaning-service": {
     "files": {
@@ -16859,12 +16909,12 @@
   "cliplet": {
     "files": {
       "main.js": "sha256-6fbm0XM3Khn+c9LGa8pg6r2kDelME4V9vWijzD8NY0c=",
-      "manifest.json": "sha256-00BJgEVSERrWUbvc9bo0HaxYJ7VS2pqFx2gXMLyoFOk=",
+      "manifest.json": "sha256-yX2cmwGyDp9PudFfbfiF71vhBI+oZ6jC8t5I9okwRbI=",
       "styles.css": "sha256-8fwI0+iJd9Bo94laPewh8FBI1ayQ6Wl2f3mSsA3G3vU="
     },
     "name": "Cliplet",
     "repo": "namikaze-40p/obsidian-cliplet",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "clipmd": {
     "files": {
@@ -16945,13 +16995,13 @@
   },
   "clips": {
     "files": {
-      "main.js": "sha256-KS69JovrP+cwP9/y0tUDkLVvJU+fa4+iXCu9+P3ipwk=",
-      "manifest.json": "sha256-Wj7s2RpAZqP+gS19MMZ63zQIi17z8Ly/AyjFKJJ+3yI=",
-      "styles.css": "sha256-tn7ithWhVa3t2/fIyEx4Vjwu8nIC1inp2GS3TsaIfMk="
+      "main.js": "sha256-vehSzdAxj/5nkobgaG84QtByVUNaVtkNgEEu5KQcWzI=",
+      "manifest.json": "sha256-QMgUOI/7d8xb9OJu2et9DTMCZ0rLrD5WMFSHrJXUy5Q=",
+      "styles.css": "sha256-EtcJELOVabU0zCrvNucCbWaw6xWW/aWhVIo1PUEOjOI="
     },
     "name": "Clips",
     "repo": "virus7976/Obsi-Clips",
-    "version": "0.14.0"
+    "version": "0.15.1"
   },
   "clipverb": {
     "files": {
@@ -17024,7 +17074,7 @@
       "styles.css": "sha256-jh6cQ+Y2tzqLz5GHX4AUjSMfsh6jndmCt94WX3yK2zo="
     },
     "name": "Close Reflect",
-    "repo": "lmce72/obsidian-close-reflect",
+    "repo": "sliverwind-ginnokaze/obsidian-close-reflect",
     "version": "1.3.2"
   },
   "close-to-tray": {
@@ -17272,8 +17322,18 @@
       "manifest.json": "sha256-t8pYDDZQBkIiBx9yja1Linm9VP2zdiv4KrybeFxDOUI="
     },
     "name": "Cloudinary",
-    "repo": "uday-samsani/obsidian-cloudinary",
+    "repo": "udayaha/obsidian-cloudinary",
     "version": "1.1.0"
+  },
+  "cloudmind": {
+    "files": {
+      "main.js": "sha256-CrifQATcjPZxBnrv0gXMWP7lA1taDlkWo6rkYj4F/zY=",
+      "manifest.json": "sha256-4BghBezCirR06nRGdsnS4KDXCw+2XV37500Aseh7JEk=",
+      "styles.css": "sha256-fVjwqQMXkV740jXRu8qTUFcyRBxnpHz79DZHmXrVi8c="
+    },
+    "name": "CloudMind",
+    "repo": "be1human/obsidian-cloudmind",
+    "version": "0.5.1"
   },
   "cloverink": {
     "files": {
@@ -18159,13 +18219,13 @@
   },
   "codex-panel": {
     "files": {
-      "main.js": "sha256-4C5mkjBK5d4x1hyCa7dAcJxo2pZtjHv0RXkTzVNDA6w=",
-      "manifest.json": "sha256-VP9axxgGiVEWob+1DVSvNrd4xl1bU+JOMsBrkdduaz0=",
-      "styles.css": "sha256-6mKwYmZk8O6e6mKG80RdD/VKg4MLf28M7urK/YCGBM0="
+      "main.js": "sha256-r8tVlCQ0r3PAaFVLV7fbDUpeA3fHnXBVS3i8SHjIgBQ=",
+      "manifest.json": "sha256-iO60cGmTm6R750A2s05Cc8XkXBZVt3lZ9JBQDBamJLY=",
+      "styles.css": "sha256-H0ZxeSvUwXTOM9Qj9KH2jYLPJyENaytxbhVZH7BckBE="
     },
     "name": "Codex Panel",
     "repo": "murashit/codex-panel",
-    "version": "5.19.2"
+    "version": "5.19.3"
   },
   "codex-session-archive": {
     "files": {
@@ -20259,12 +20319,12 @@
   },
   "copy-as-file": {
     "files": {
-      "main.js": "sha256-b/IIiHQtEGOG6IXN/FRoBQnvGsx7SlAfWXEZbwM+3s0=",
-      "manifest.json": "sha256-FWrL2g4v0dNl0/0+xA1TAYNPt6PMUYH+gFsYx3B0dA0="
+      "main.js": "sha256-0ncQsM8AF/N9K762BLejI6ypY6rv+GDIOzJC1eIfqtg=",
+      "manifest.json": "sha256-eg8MzDNa3aNDgjJfp+JzbdGFBz2Zhr9lN1PN7QT9X6Y="
     },
     "name": "Copy as File",
     "repo": "g-jw/obsidian-copy-as-file",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "copy-as-html": {
     "files": {
@@ -20796,13 +20856,13 @@
   },
   "correcteur-grammalecte": {
     "files": {
-      "main.js": "sha256-/2xzT93g/vliwWtCuIlqJcGHvEdvFp3FcWHsG2+RUFg=",
-      "manifest.json": "sha256-gDauheKP/v+xkASIdXFoOP84tvAi6/+eIwwt+lXgo88=",
-      "styles.css": "sha256-/vNrkt+z/HvjzItcIWHRQgbvFfAYVgQhRnfi32Rs4uo="
+      "main.js": "sha256-oQc5OWo2dBFANGWzIGyOZyuj8j7k0dltbKqazwlsWj0=",
+      "manifest.json": "sha256-EVMwNsVikB6gDNA1k79o0spO6eN6rj2L5cWe8aF9oDw=",
+      "styles.css": "sha256-ZyBs9B7v63Zpfu7rZFfNl+sU+7xHl46Gk6rmeX2D2HM="
     },
     "name": "Correcteur Grammalecte",
     "repo": "jorouquette/grammalecte-obsidian-integration",
-    "version": "1.2.0"
+    "version": "1.6.0"
   },
   "cortana": {
     "files": {
@@ -20956,12 +21016,12 @@
   "courier": {
     "files": {
       "main.js": "sha256-FREtvkmKdL/1hGN07ADyI6w2qcO1U/qn3fpiAg3QbQc=",
-      "manifest.json": "sha256-KBHtYKWSmKb04i7pIOoCXIomnS0eybdpye9B9xVJWHY=",
+      "manifest.json": "sha256-tiIziZJ/zv/LArU5p9SwM5S56zrT+wucTQ//J29tXZo=",
       "styles.css": "sha256-KnntinLf1pgpqL2BXAIzysVULAvO6SPq4iyNw7ZdVTM="
     },
     "name": "Courier",
     "repo": "ah-yu/courier",
-    "version": "0.1.16"
+    "version": "0.1.17"
   },
   "courrier": {
     "files": {
@@ -21012,16 +21072,6 @@
     "name": "Covault",
     "repo": "leweii/covault",
     "version": "0.4.0"
-  },
-  "cover-banner": {
-    "files": {
-      "main.js": "sha256-36w8q7aRy7Sce8tTKFhWKtpFTaA51J9Bwjm9rmUi7fY=",
-      "manifest.json": "sha256-nqPcOqUx0vSPKcwLKR83OOmRzYy6ZspCsfOfJtHd+a4=",
-      "styles.css": "sha256-+GbMBZsbTysZjQju0EnQsZ5r2bgkWb9AqqrK4rBq/E0="
-    },
-    "name": "Cinematic Covers",
-    "repo": "frimpsjoek/cover-banner",
-    "version": "0.6.10"
   },
   "cover-image": {
     "files": {
@@ -21260,13 +21310,13 @@
   },
   "creator-studio": {
     "files": {
-      "main.js": "sha256-HAtD1UUoefNS0k9dVe1EnOvxyiAONXzu8zQGIj3qrwE=",
-      "manifest.json": "sha256-ENkebkJdIaIArv+OJdgg/n0Xpt9PSpn9bidy0EDW9gs=",
-      "styles.css": "sha256-1jEfqzY4Fnrt/qmuohlTIy024pe6U0ZNji4EnEsIV5Y="
+      "main.js": "sha256-73v9cx61OHdKULWDbiptm8Ur9gZW6Q8iqdPzvYNK7YA=",
+      "manifest.json": "sha256-U9hPO24x4wlx0f3406Jpn3YNTGoigXNFKDnwSAoH8LE=",
+      "styles.css": "sha256-eo3mUKgnpdT4K2iA4Paa2a+Xn0QOhSQhhmeSNxq1DCQ="
     },
     "name": "Creator Studio",
     "repo": "nelxson2099/obsidian-creator-studio",
-    "version": "1.0.2"
+    "version": "1.1.1"
   },
   "credential-manager": {
     "files": {
@@ -21613,13 +21663,13 @@
   },
   "csv-deck": {
     "files": {
-      "main.js": "sha256-M5Pk+lr8U0amOA9pevgaMDu/GI5+zkU5AHHYEN8QqVo=",
-      "manifest.json": "sha256-Xr+9Uda+AMZLGQq4WJMfhgHLU7cvZg0mkxoLRwKd52I=",
+      "main.js": "sha256-AAnrcU02QvIWK3Fs5YH0j3ukVcyjmhfTwIbQbnuGtL8=",
+      "manifest.json": "sha256-Zc6wxjjp670Du20rtdEldlWG6U1LVjEoaAKmn9zZzCQ=",
       "styles.css": "sha256-yiIpDvgozUDCqlHYkgWuaMZmzof3utZ7qUxsQYubUx8="
     },
     "name": "CSV Deck",
     "repo": "zengkaimin/csv-deck",
-    "version": "1.4.1"
+    "version": "1.4.2"
   },
   "csv-editor": {
     "files": {
@@ -22556,13 +22606,13 @@
   },
   "dada-todo-list": {
     "files": {
-      "main.js": "sha256-h7uBf2DzvmbSWnP7g0wyXsj7omhFwktLeUj4sZh9I4c=",
-      "manifest.json": "sha256-O/nBBrYYOGJGU8qtSgxasY00alQGn5FvcvG3IONw3s8=",
-      "styles.css": "sha256-LuCYljocSCQRSBuQR04PjpB4j4VeMN4+Yfwj6kw9fNA="
+      "main.js": "sha256-Q3LUVfv8vI33k5ToIZnHwj1TTuQB+3KPiXNbDE//lMc=",
+      "manifest.json": "sha256-KS9xEWSRBkmwzEulVZ5xaM/Fu3ElOIKar2Mclm/5D3k=",
+      "styles.css": "sha256-TsULwH208Bh26mpmopI8zJ7H4zrOa0l6jY61ygh3w34="
     },
     "name": "Dada Todo List",
     "repo": "plover-py/obsidian-DadaTodoList",
-    "version": "0.16.2"
+    "version": "0.17.1"
   },
   "dagens-ord": {
     "files": {
@@ -23491,13 +23541,13 @@
   },
   "data-fetcher": {
     "files": {
-      "main.js": "sha256-6DRNmQ+W11oRBESHCIsadlqRLOw3xn15TvpfdY+GZsA=",
-      "manifest.json": "sha256-sAzwjt0BZfZYdGevKwSgiWhDQxDuSa8x8stj7IusUHc=",
+      "main.js": "sha256-gwGY9tXNMI1GM0zA0fkc2yyWQk1EUFo9PRLKiBarf6o=",
+      "manifest.json": "sha256-0tpwEHMzyJbHlBiFbXl/k72eMbHD5tildRwVBqlPtAw=",
       "styles.css": "sha256-ju3IVv08NntaQOsTLSUL5bG4s3cP4oLMjm8ktBFe2pU="
     },
     "name": "Data Fetcher",
     "repo": "qf3l3k/obsidian-data-fetcher",
-    "version": "1.3.0"
+    "version": "1.3.1"
   },
   "data-file-preview": {
     "files": {
@@ -23735,6 +23785,16 @@
     "repo": "mildeveloper/obsidian-date-range-expander",
     "version": "1.0.2"
   },
+  "date-shift": {
+    "files": {
+      "main.js": "sha256-0UFHrBeU3jfws+ezdDLobZ+JUzWGRK3v+v+KvWE/pic=",
+      "manifest.json": "sha256-GBOR7uQnWEaY3hIAb9r6XfzwgRRM8+QiGxe0Ur6FMPM=",
+      "styles.css": "sha256-2Ob4o4vpjdzqMCzaytwrtKLXJzalfNgVHwLzza1ji8w="
+    },
+    "name": "Date Shift",
+    "repo": "taigakoizumi/date-shift",
+    "version": "1.0.0"
+  },
   "date-suggest": {
     "files": {
       "main.js": "sha256-10WIvRmHLEL3P7puxxmtrc5Smf/qoEP505I25GI4Pu4=",
@@ -23912,13 +23972,13 @@
   },
   "daybrief": {
     "files": {
-      "main.js": "sha256-Vja2cowsy6JzfJ3ysiCc0VGSA1jvRrZ6hPllQJVx6zc=",
-      "manifest.json": "sha256-ziSlhY1D1KaxFhC9orDaWgJUsmTtoIj210/UK2SyBVg=",
-      "styles.css": "sha256-C694XFzGoniG7Sqmd8PSM9wwAUjoEEkc/KP/f6ckRaw="
+      "main.js": "sha256-og93yQQ+MgAxj/dSil2ia8wE9EQ5kvayL9VXO+TIN7o=",
+      "manifest.json": "sha256-KgIcKyHcclSA1k4Yew04jkDW/kgvp5flAqJgF2qLTwA=",
+      "styles.css": "sha256-B7yp7IPjEU+n3qu1fNhZOkFVfjgRWpa6TTtmQlBKgF8="
     },
     "name": "DayBrief",
     "repo": "andreykolygin/obsidian-daybrief",
-    "version": "0.11.0"
+    "version": "0.11.1"
   },
   "daydav": {
     "files": {
@@ -24122,13 +24182,13 @@
   },
   "dbml-layout": {
     "files": {
-      "main.js": "sha256-i0sal8Ll3BTCzXGe+2pJwFoqzxccOmrNqyseZYho7nc=",
-      "manifest.json": "sha256-3NT1FQXbuDwvacM9B0cxilUFAVIxJFnPkb+JLMoko3k=",
-      "styles.css": "sha256-dnCToYHpgJLiQEq8TiVHsprNIR8zt0dlSrYuUfj9eN8="
+      "main.js": "sha256-CgqTpZDYD8SLPl6sR8p0MRv3xT+FEfJasZdEgOckiBE=",
+      "manifest.json": "sha256-JIhSRbm73QjEwRK/7Xk9fP3P5FC+UyYCP5r8Lf34SAQ=",
+      "styles.css": "sha256-qbHDOYLav/YD403br9qLuOdAm4z78LvBYgs9ERG8oao="
     },
     "name": "DBML Layout",
     "repo": "burapol01/dbml-layout",
-    "version": "1.2.2"
+    "version": "1.2.4"
   },
   "dbml-studio": {
     "files": {
@@ -25005,13 +25065,13 @@
   },
   "dgmo": {
     "files": {
-      "main.js": "sha256-c60D4s++zXuGrLDa5+BQleHiFqWFlUb/GDjjtiXjuJc=",
-      "manifest.json": "sha256-M7yOnH89TcGOMFmD7uE+zZNTbFVcLl3ThxttPRrPhGw=",
+      "main.js": "sha256-MfGxZPXNeMwoniLU9TKcGTXbWgFsz+xFbSiAehe7BzY=",
+      "manifest.json": "sha256-4iLuwHowHCHNt6bMZf89biZ1faIXAGKgTDMcM+Yk6h0=",
       "styles.css": "sha256-4kqgmhSYuZPseb6ZxHp5AHJxAYZuIFhHLbKd4N4mcIQ="
     },
     "name": "Diagrammo Diagrams",
     "repo": "diagrammo/obsidian-dgmo",
-    "version": "1.38.27"
+    "version": "1.38.28"
   },
   "dgracy-application-flow": {
     "files": {
@@ -25418,6 +25478,16 @@
     "name": "Diff and Patch Viewer",
     "repo": "viggomeesters/obsidian-diff-patch-viewer",
     "version": "0.1.3"
+  },
+  "diff-studio": {
+    "files": {
+      "main.js": "sha256-W3iIOqeHgjPc5MrSgx5Pn3T2vJjUXKyWaUDwQYtr+LA=",
+      "manifest.json": "sha256-df6Mzo+iehMTnMLM9G42Jrwhcm6BxItppUhtHMhWRTE=",
+      "styles.css": "sha256-jVQsPqwWzvTizHLI6L1Y1xiij3IPsQhTJXjno3DLudg="
+    },
+    "name": "Diff Studio",
+    "repo": "nonkuri/obsidian-diff-studio",
+    "version": "0.2.0"
   },
   "diff-sync-webdav": {
     "files": {
@@ -25842,13 +25912,13 @@
   },
   "diwan-independent": {
     "files": {
-      "main.js": "sha256-UcdOEN81pIBgXNjtK2j5wEpBO3oRW4H30Cw2OskA1nY=",
-      "manifest.json": "sha256-clCpORZVbP69f1qZxZxstKY+ry2yW3i+9RKjaM0HC8M=",
+      "main.js": "sha256-V4WAUuJtAYQHYLH9ALGKQ1IjiiS2lJ4z7O8FW0paOqs=",
+      "manifest.json": "sha256-l0eWG3gSK0Cw8ut/UkZxkcajYSZC5C7nB3x9NMP5/iU=",
       "styles.css": "sha256-H6B2+8DKGTmg84cW4BZ8GfuTO8DyrOVID9IWXJ5mLMk="
     },
     "name": "Diwan",
     "repo": "thehaseebshah/diwan-sync",
-    "version": "0.9.3"
+    "version": "0.9.4"
   },
   "dlink": {
     "files": {
@@ -27303,13 +27373,13 @@
   },
   "dsh-harness": {
     "files": {
-      "main.js": "sha256-H8YqsLfivjFijR3Tz0bDglTVyMwesXbC21pqNdejXD8=",
-      "manifest.json": "sha256-DkMw0m0bvSfUaOW51MK4I7V10d1VYd7OZwWvvxXg0BI=",
+      "main.js": "sha256-zPSOrhTJerKIdzAzEbf7MUK5G3pxUlygqhaX6LrvSFo=",
+      "manifest.json": "sha256-YrE+OJfoM5C6Lx1OP+SJWdi+L5av8QHLTmf77CTQKUY=",
       "styles.css": "sha256-yfMf4j0HxLjCbkUtkOhmIFbKACMli72Ueq6FgXWQSMY="
     },
     "name": "DeepSeek Harness",
     "repo": "hjxcloud-tech/dsh-harness",
-    "version": "3.3.4"
+    "version": "3.3.8"
   },
   "dsh-math-assistant": {
     "files": {
@@ -27500,12 +27570,12 @@
   },
   "duplicate-link-file": {
     "files": {
-      "main.js": "sha256-i8g+8oYK3sZGJ30ekiwlceeL3ewGU8oY+ViNnuTgsMw=",
-      "manifest.json": "sha256-CHM/4SNtr3nsMpv+jQkYhp8ihJhso9AtzBfVQ3wO/58="
+      "main.js": "sha256-98HdoFsIvYbIGCcIBHNVCq3pGh7cYkhCFWpeYPKIAgc=",
+      "manifest.json": "sha256-czRPdOT4cUngN/l0SlsyBP7ioFgiWvpVT9+NBJWER74="
     },
     "name": "Make a Copy in Bases",
     "repo": "ikkp/obsidian-duplicate-link-file",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "dust-calendar": {
     "files": {
@@ -28389,12 +28459,12 @@
   },
   "edit-link-alias": {
     "files": {
-      "main.js": "sha256-R6oprUKvGdsU7Laq3hTujGo5qtNYJs29qnkt3DeLdlE=",
-      "manifest.json": "sha256-86fnC15X45vXViokaMWRoam30kQnch0N9eyJqQ3MzQA="
+      "main.js": "sha256-M+iHeVFrduW1aFdpLmQIkS6Su9gfL7kRb8FqbOdXoLY=",
+      "manifest.json": "sha256-k8JUwwjX+wrJ26qSujRKepXXr1kWyJGdcx6yCLezopg="
     },
     "name": "Link Editor",
     "repo": "mnaoumov/obsidian-link-editor",
-    "version": "1.7.0"
+    "version": "1.8.0"
   },
   "edit-mdx": {
     "files": {
@@ -30509,13 +30579,13 @@
   },
   "excel-hands": {
     "files": {
-      "main.js": "sha256-v7mQ+433qhVaXcuhkIIqF3YEB57IhXrzUUcAtiGAFpc=",
-      "manifest.json": "sha256-bWWV4nUVMuLt6lxKpJlO3RQ975BFtHm4iTzHXqQrw1Q=",
+      "main.js": "sha256-99o6Q0C7o3temBbRM1OkJ3LXn8axQfE3Nwc+nymZsR8=",
+      "manifest.json": "sha256-v5FE/+e3MGOKtjVqoOOCAfGQqOGi80TI3Hcu24so0/U=",
       "styles.css": "sha256-EOWdYfLKqHEYEnh+Pcaq6ziRcKCLPMe+jv52V5eUQIs="
     },
     "name": "Excel Hands",
     "repo": "everydaymind/obsidian-excel-hands",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "excel-lite": {
     "files": {
@@ -30559,13 +30629,13 @@
   },
   "excerpt-outline-mindmap-editor": {
     "files": {
-      "main.js": "sha256-Lzm7wOKKW82oT7k8OcFBqmCpKk1BzVYMWDAhXeT//xM=",
-      "manifest.json": "sha256-0zvNcA1n6EMobCXfJrIzxpVX81DTxn7Fi2x4Ou9ZjKk=",
-      "styles.css": "sha256-ZfAB49nH0BUx9gywWbhp6g23IWvBhv5DhQkj/kT2+4I="
+      "main.js": "sha256-ur9qptNPHwkmy2xuWu435YzH+s4r4BiHtId9Y1UcC7g=",
+      "manifest.json": "sha256-v+ER894qxgIIwvD3qcf0N2ORXzdpmlgVyJqPk/xif/Y=",
+      "styles.css": "sha256-rpf6zXkVQVDVANuozQL2Cwyqo6uVmrS5VOEi86XXFaI="
     },
     "name": "Excerpt-Outline-Mindmap-Editor",
     "repo": "kpaede/Excerpt-Outline-Mindmap-Editor",
-    "version": "0.2.6"
+    "version": "0.3.0"
   },
   "excoris-sync": {
     "files": {
@@ -30785,13 +30855,13 @@
   },
   "explorer": {
     "files": {
-      "main.js": "sha256-WxEJ12CPit5Yt3tsjEiHGBbkOXGCMHJpJNdUF087eyU=",
-      "manifest.json": "sha256-bKH1wpFrsuEuTFuyF8BFUrdaKS8qBcthFBqyXzgEbbc=",
-      "styles.css": "sha256-BAUtBeyZCd4jnG9fceCLubuH1qfCyst2W5n/ERdclkM="
+      "main.js": "sha256-Lhjcc+AGGMhoaOMCtWso25MFn5uOqQ4lkX6PRfyjUZA=",
+      "manifest.json": "sha256-Pei/XAh6mXd+cx//pL0H2qYe016UbDUYjTlZozJ0D3A=",
+      "styles.css": "sha256-IDhbOhGTxptlf6BgYWFHwFRyj3yfU2EXXSql4tQxo+U="
     },
     "name": "Explorer",
     "repo": "manemajef/obsidian-explorer",
-    "version": "1.5.8"
+    "version": "1.5.9"
   },
   "explorer-categories": {
     "files": {
@@ -31239,13 +31309,13 @@
   },
   "external-links-icon": {
     "files": {
-      "main.js": "sha256-RwPCzc0+pKCPMoUoSwC42D+58elPcsKojzIRCzCqnIE=",
-      "manifest.json": "sha256-cEet342E7aBHflGNuL5Qj3M/Nvxab1dqmQmKhjMO0xQ=",
-      "styles.css": "sha256-+NaXNsOOj1OI2KdPbCL4L4QK07nlhMqvGw3NM6RxWq8="
+      "main.js": "sha256-OrTIUpXauQjalABQEBur6aKxYWAIwJ8RGqU8m73zEQQ=",
+      "manifest.json": "sha256-hnFuCwKfrkM/iQp2lXUAJCtuahxiHzxE8S8Wue482AU=",
+      "styles.css": "sha256-c030oRGTkVBZsrajEDj6n4OpvQMFvoK9kbZQ7gAb7FU="
     },
     "name": "External Links Icon",
     "repo": "moziar/obsidian-external-links-icon",
-    "version": "1.5.1"
+    "version": "1.6.0"
   },
   "external-links-view": {
     "files": {
@@ -31425,13 +31495,13 @@
   },
   "fakecard": {
     "files": {
-      "main.js": "sha256-v48ATlkKKP5dsyAMK/wQVIECtGSmB6kZuLlXJo+zrnQ=",
-      "manifest.json": "sha256-RsrDiXV7ulgib5ESXrIbb/+mRjQHvpGx9jCRIricu58=",
-      "styles.css": "sha256-heaoDPR+KzoWn/YE153ENWYUEGmHUq1y3O2swbQdbZk="
+      "main.js": "sha256-84z746BQUs6duC4jMxg/ba2tvW8oYmoP64uPu2+gfAU=",
+      "manifest.json": "sha256-VWNDbEOa0D54L+koK5rb9H8P0tWTuVvZRCV0Q8yWsK8=",
+      "styles.css": "sha256-rA2eaAtIQvHpX7WwsrdhhNW21a8B0W/Kd2L+I3pzuLA="
     },
     "name": "fakecard",
     "repo": "godfatherlg/fakecard",
-    "version": "1.0.97"
+    "version": "1.0.100"
   },
   "fakelink": {
     "files": {
@@ -31643,13 +31713,13 @@
   },
   "fast-note-sync-rev": {
     "files": {
-      "main.js": "sha256-kk09SQiJDxuRqFOa46UIV7ESfksmQ5Jz+JiyYZDCdHY=",
-      "manifest.json": "sha256-DMcWSyicmGuEzEgPz3rROhwfljBk+roEwRgwE07qAYI=",
-      "styles.css": "sha256-E+PMSC8Tpq0SmAL6PYkFvHjZer/EbFY5jj6XuwaSZxU="
+      "main.js": "sha256-Bkw/F+G/W+Yt84QHmQJQURlb4nI5vh8Os9BICkuajno=",
+      "manifest.json": "sha256-4n4AOBfbGKr2/d+MGRKFZwsq7SBvnTZgSEosC8r4v+I=",
+      "styles.css": "sha256-wiCrFkv6boWDKwrnJWbjmNvLCt1p0yYCrIOdtLljFLw="
     },
     "name": "Fast Note Sync Altered",
-    "repo": "lmce72/obsidian-fast-note-sync",
-    "version": "2.4.4"
+    "repo": "sliverwind-ginnokaze/obsidian-fast-note-sync",
+    "version": "3.0.255"
   },
   "fast-text-color": {
     "files": {
@@ -31820,13 +31890,13 @@
   },
   "feedian": {
     "files": {
-      "main.js": "sha256-IT4BX2TlcC5fTZsxKtNTXuo+Cn8pxGi60vNs8XAztAg=",
-      "manifest.json": "sha256-2B0Y/NeV3zjqsK73qTk9trhYNghPZ8e8nmtJGnwnp1c=",
-      "styles.css": "sha256-HB9FWTX78UiLsS02pDM1tKrP1YrxsyYS/W2d7QbBma8="
+      "main.js": "sha256-Hrb/9NPzmdxjBW7Eyt7MAWAnxpM5QtZh1RLBEIei0DE=",
+      "manifest.json": "sha256-+Z/5gobSyf4yElKYrCbPVc8rw9NIV1luBBuR/eo7VHM=",
+      "styles.css": "sha256-n2a7NDM6bSzyUc5DBYa8Y/bII6uAzT/qSS9+p6Os7T4="
     },
     "name": "Feedian",
     "repo": "matthew-pot/obsidian-feedian",
-    "version": "0.32.3"
+    "version": "0.36.0"
   },
   "feedly-annotations": {
     "files": {
@@ -31960,13 +32030,13 @@
   },
   "feishu-lite-blocks": {
     "files": {
-      "main.js": "sha256-TYsHhErA9a+XIL9P26LQR34Q5QzckhtFrClxJmHfqN4=",
-      "manifest.json": "sha256-YyqCXGhopi7TLmrnxvuMLCQ2sF+IdbYHy0g3+LjZ1Lc=",
-      "styles.css": "sha256-n8XJWBedelXU4AGmRz6I0iyt/3d6acblwvxAUeol+rQ="
+      "main.js": "sha256-dkBRrVXzd6NRYdgG/hX9gL6plGS7SdpJWuvnheWDmjk=",
+      "manifest.json": "sha256-zjYt+p32XpT58+2+KZwxeQZzJWrL0w48DdBdMitrj98=",
+      "styles.css": "sha256-u8EBkX1pNHBcR/dD51LknsiKiOAhFLprxfKQ4GYVrSk="
     },
     "name": "Feishu Lite Blocks",
     "repo": "continuing2022/Feishu-Lite-Blocks",
-    "version": "1.3.3"
+    "version": "1.4.0"
   },
   "feishu-outline": {
     "files": {
@@ -32186,13 +32256,13 @@
   },
   "fifth-edition-vault": {
     "files": {
-      "main.js": "sha256-hVest3jfWULJXjipY2hm9RDqXgf/eONGKFo4a+XOve0=",
-      "manifest.json": "sha256-CsjRTDcbblrne95pxQYQRQM8+aPi+1Bge2kKaiqOXJY=",
-      "styles.css": "sha256-H+bTfwWU/lUe5mYAnHDoByNcyf+J5VVKX3dQYB1ie2M="
+      "main.js": "sha256-rbw/lo5m0Q0oaLAf4WSYeiNGX3Jm4uXLpy0xWllPDgk=",
+      "manifest.json": "sha256-pyI7aCc7oQkX9WFniIp8Rn5OsG/oiPFI9RFFVEyZnTQ=",
+      "styles.css": "sha256-cTguo9nvmWmi3fpukCT0+vtpPfs30ATAkW56SbtBPV8="
     },
     "name": "Fifth Edition Vault",
     "repo": "gabrielegarulli/fifth-edition-vault",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "fig-view": {
     "files": {
@@ -32273,6 +32343,16 @@
     "name": "3D Filamental Graph",
     "repo": "scottnine/obsidian-filamental",
     "version": "2.2.0"
+  },
+  "file-boards": {
+    "files": {
+      "main.js": "sha256-WoHrhxZFfv2c2tWqcRJ3cbkFWfp9+7kEn7ZfYhtf8dg=",
+      "manifest.json": "sha256-5yfoTAYo1rKIQYHqCqpON4TI+sqlRJfWWF0uVUPXqnY=",
+      "styles.css": "sha256-0IvGdj1m72KYd7r+o8I20utiip6eh/NOFyVj7R0Aoq4="
+    },
+    "name": "File Boards",
+    "repo": "wapply/obsidian-file-boards",
+    "version": "1.1.0"
   },
   "file-bundles": {
     "files": {
@@ -33008,6 +33088,16 @@
     "repo": "theusz-dev/finance-vault-obsidian",
     "version": "0.2.1"
   },
+  "finances-daily": {
+    "files": {
+      "main.js": "sha256-233aHsqH/w4QC/V7UcK9yocymmldiHniWr4bf5CyJnI=",
+      "manifest.json": "sha256-55NsBEbi9+1E4KMj5mmLo3u9tu99sZkdxQte1geqC4o=",
+      "styles.css": "sha256-gGCPz9AOsM6NMs2S4JljpumrJWkl0VJhkLGPkjUWpSY="
+    },
+    "name": "Finances Daily",
+    "repo": "nelxson2099/obsidian-finances-daily",
+    "version": "1.1.13"
+  },
   "finances-pipeline": {
     "files": {
       "main.js": "sha256-OG3aJToHLZ0gFDJkSym1gs7YFk54bgM9vYCzl7A77G8=",
@@ -33106,16 +33196,6 @@
     "repo": "schnee013/obsidian-finder-pdf",
     "version": "0.3.1"
   },
-  "findoc": {
-    "files": {
-      "main.js": "sha256-zU7f/+KJpePmaoFgtwdNWETmZvnpWwGPm6D8D363dWY=",
-      "manifest.json": "sha256-Ct/Z7RdjLk5/TQjHk+jEUSHVV+IaMhyrnhPcS5+owK8=",
-      "styles.css": "sha256-fdCZWOwXmZ9q0PkbC1rQktxYjmgCS2zekAViRNjKroM="
-    },
-    "name": "Financial Doc",
-    "repo": "studiowebux/obsidian-findoc",
-    "version": "0.9.0"
-  },
   "finenotes": {
     "files": {
       "main.js": "sha256-bkIX2rzQCIaG3brSiJ1m6RC+/cplCcfUkbSEu3eD2j4=",
@@ -33138,13 +33218,13 @@
   },
   "fingertip-translation": {
     "files": {
-      "main.js": "sha256-e3gEk4txkh9zhXRWO834NDqevx+uWgAW1XOkygG0uDE=",
-      "manifest.json": "sha256-39tiNDPQkC67kkwCoV4d+MB6TrdTWCg7G6c+JwBKJh8=",
-      "styles.css": "sha256-3RPprGsfWaRm/3A04oEx8ET9ucYXscEHUlsnOPBpQUY="
+      "main.js": "sha256-urYR4JpRVYbFPl0VS1AHrCdkQxFGmfhAi/a8yP4FU7A=",
+      "manifest.json": "sha256-8E4+Yebj6JHr+ipdsnItbxJWplEdx9CsyWANvpjD4i0=",
+      "styles.css": "sha256-e5zDcpJ66XaHoeDi8cAN7J7AmBWEXF4FgGb9jtgFGh4="
     },
     "name": "Fingertip Translation",
     "repo": "huangchen-byte/obsdian-fingertip-translation",
-    "version": "1.1.0"
+    "version": "1.3.1"
   },
   "finition": {
     "files": {
@@ -33454,13 +33534,13 @@
   },
   "flashcard-studio": {
     "files": {
-      "main.js": "sha256-k96EXV8EhQsAkCTyyMrqugPsIvE1JZB22+cquTDIfc0=",
-      "manifest.json": "sha256-wnc/qasArTtRxzppmMz0GCFkfTPnlbaIFYIAL19b/dE=",
-      "styles.css": "sha256-hI5YE/4kw676yTmpYcf8SS6zeVF2GR1/U0eNLil4WNg="
+      "main.js": "sha256-PSvuu+gNP6HrGzBgsX5M2B0Qled0wtBO8uSxoD9bSPM=",
+      "manifest.json": "sha256-cGCeJCu/9N/+pcP2uSxhhZfYtpwVtzo8zdReARdpRiM=",
+      "styles.css": "sha256-YkrJj6BncZtUef/HNcAeoGI+KfcgK679pHDKiA8Xc6I="
     },
     "name": "Flashcard Studio",
     "repo": "almalkiid/flashcard-studio",
-    "version": "0.27.1"
+    "version": "0.29.0"
   },
   "flashcards-llm": {
     "files": {
@@ -33494,13 +33574,13 @@
   },
   "flashidian": {
     "files": {
-      "main.js": "sha256-NAfLFfVB1NcdW5zRxGEivCY1p7PrLkVg737fk+ucpUM=",
-      "manifest.json": "sha256-Utn0NkftbgR8XQ64C+Qqy3CSGzuP2Ry2o3u1mk9LMrc=",
+      "main.js": "sha256-Oi7uHk8AbuPNRK7qnvGxOgK58DuXyaPOi75gU46Zx74=",
+      "manifest.json": "sha256-8MiWlZZVKhzvE4gBD87cFpzdFDvew0mNrjp6OtDoKlE=",
       "styles.css": "sha256-rT8M+L7X0xKgtoG+9CQkW6ogtq+4DuDA7uwXjSxXWws="
     },
     "name": "Flashy",
     "repo": "dimagious/flashidian",
-    "version": "0.12.0"
+    "version": "0.13.0"
   },
   "flat-financing": {
     "files": {
@@ -33511,16 +33591,6 @@
     "name": "Flat Financing",
     "repo": "pranjulsingh/obsidian-flat-financing",
     "version": "1.3.1"
-  },
-  "flatten-table": {
-    "files": {
-      "main.js": "sha256-f+nmPv9vA3paH5UopHWlvveMaSj243iPcpqbABf1ToQ=",
-      "manifest.json": "sha256-gthkKQkwc2CZUjd0bfCaFSv91hFxTPeoxHPSifriF5Q=",
-      "styles.css": "sha256-Z3GuDuif/4cFqsJmyo20hnLQBUEwnvLaZev0fE8G/DE="
-    },
-    "name": "Flatten Table",
-    "repo": "theluckystrike/flatten-table",
-    "version": "1.2.13"
   },
   "fleeting-notes-relay": {
     "files": {
@@ -33592,6 +33662,16 @@
     "repo": "gibsonchan-5/fleurpilot",
     "version": "1.7.8"
   },
+  "flex-table-width": {
+    "files": {
+      "main.js": "sha256-bGuskBOCASQEH+4wn5CzdURH83GGkFBjg7vF+mxZeDE=",
+      "manifest.json": "sha256-+erOQ8oNtc+WmlAOelCpXUhYCAEJymZh9kFPbK+n+a4=",
+      "styles.css": "sha256-hJpiXdYEGtiW9Wz3SxMFarrMSd4y5AXihfpO9ORGxqs="
+    },
+    "name": "Flex Table Width",
+    "repo": "ritalee2333/flex-table-width",
+    "version": "0.1.1"
+  },
   "flexible-line-width": {
     "files": {
       "main.js": "sha256-ZTEhCj0So2CCbtifR1Ft+pgd52lopwFnmUSdDzU8B8s=",
@@ -33633,13 +33713,13 @@
   },
   "flexplorer": {
     "files": {
-      "main.js": "sha256-d0+ZufF+Ww41MEvXXq9pHoTxjjfJ5DNnObCCcaeXEzM=",
-      "manifest.json": "sha256-ni6t0bsDBjTlyoCofTewukvABSqf3aSGilIHmdec5XI=",
+      "main.js": "sha256-++b9KeJSbtnWZEIMmsjGKkSBa2fPcq32l8uC4+3IIKU=",
+      "manifest.json": "sha256-VCwf2Cy0sYmGleeHUFwq7RfXsXPjljkcb/1yHPkQTxw=",
       "styles.css": "sha256-xSa8gUeiMtzAzPZM0YND6x214lKfD0gV8fWzElNZuAs="
     },
     "name": "Flexplorer",
     "repo": "kh4f/flexplorer",
-    "version": "5.2.2"
+    "version": "5.2.3"
   },
   "flightclub-markdown": {
     "files": {
@@ -34990,13 +35070,13 @@
   },
   "folder-notes": {
     "files": {
-      "main.js": "sha256-M2xh+ZrKGcw48/reyWOLvJykgqeMdYKFz+6Nyf8OsyY=",
-      "manifest.json": "sha256-UBTOqXeLy4n4wHsrtMW+sH3NGdUswIIqx289TJZQTIk=",
-      "styles.css": "sha256-YpDT8fD0nRzRmewnUz0d+sHZpm3udxgD9yn63VBTI2k="
+      "main.js": "sha256-VacqZP/PrVq5uX3XPz38DTs7aVa0/YCiofltxLRP5sM=",
+      "manifest.json": "sha256-5gdJyzXuqBn6TCCVVZMLfjcsV+4vGHgu1H2zaWgpeHo=",
+      "styles.css": "sha256-6Pu+yziyUSd03ZQsJSanAnVDljVef2/HYu49w3pDo28="
     },
     "name": "Folder notes",
     "repo": "lostpaul/obsidian-folder-notes",
-    "version": "1.8.28"
+    "version": "1.8.29"
   },
   "folder-overview": {
     "files": {
@@ -35017,6 +35097,16 @@
     "name": "Folder Palette",
     "repo": "ekozf/folder-palette",
     "version": "2.0.0"
+  },
+  "folder-peek": {
+    "files": {
+      "main.js": "sha256-A/RoacILuHUcpZd8RckWw871V9RKe4gwgJU53QdTVGg=",
+      "manifest.json": "sha256-RmGLt+3IyboAUb8iPgKN5C7C/pt+geZFK1g+c06Pa5Q=",
+      "styles.css": "sha256-oamGGUfewL4WMt07vStriC4O3cy6qaMxnhPDlW3fOXc="
+    },
+    "name": "Folder Peek",
+    "repo": "taigakoizumi/folder-peek",
+    "version": "1.0.0"
   },
   "folder-periodic-notes": {
     "files": {
@@ -35314,13 +35404,23 @@
   },
   "folio-canvas": {
     "files": {
-      "main.js": "sha256-w7jdbUbqIf/DzBLuOitf5ue+5PROQsvRbnqapO6sKro=",
-      "manifest.json": "sha256-dq/s2JBAj9N5BmeE77/brgl/UKfn4dfH2KAAxHKLGeE=",
-      "styles.css": "sha256-j09G/nMo7PaFj+exedY/PURxJXvZtAlZX7uzVib+i6I="
+      "main.js": "sha256-EgGlQWLfI/rkwdsY4qJhGBTnQOLCd7FVGk8zOManpaw=",
+      "manifest.json": "sha256-HLKYrrCwgL/dKzTvJqc9dMlAcnBjrd33W8qMwlX+H5w=",
+      "styles.css": "sha256-yYPw27ZKWJaa+swyS7UFAs7iGDkiKDgGK96adoAsLyo="
     },
     "name": "Folio Canvas",
     "repo": "croliondl/Folio-Canvas",
-    "version": "0.6.2"
+    "version": "0.6.4"
+  },
+  "folio-reader": {
+    "files": {
+      "main.js": "sha256-7PjFvmMpKzPoZo7k5gOyOCuHTkO+UQdX4BrJxG4D868=",
+      "manifest.json": "sha256-g3zEu635PGvjhKrf0ZswwTAvr/UmmG9aQMnBDfQoRH4=",
+      "styles.css": "sha256-T7GINTrF1XWmB7wxenmI2k6uPhwpfA6nrkJHovEyhX8="
+    },
+    "name": "Folio Reader",
+    "repo": "haimingyue/folio-reader",
+    "version": "1.15.1"
   },
   "folio-shelf": {
     "files": {
@@ -35953,12 +36053,12 @@
   },
   "freshrss-sync": {
     "files": {
-      "main.js": "sha256-ZTZpOvsJP99hnv1VVsWBanqoRQGIIwFdVq+L3Ov676M=",
-      "manifest.json": "sha256-bBXTqIqYaWd1odkRrQ+fYvE3g7BtoSV3kJn0eeUFhOk="
+      "main.js": "sha256-HKiW01p76SfwndzpawWYlMqB8kyGriuRNPqfqNlfv+k=",
+      "manifest.json": "sha256-UQVZK1Xk9ngvRgxX2lqrUwsHqfTtVlNDmqdCAI3WMB8="
     },
     "name": "FreshRSS Sync",
     "repo": "agentoprimus/obsidian-freshrss-sync",
-    "version": "0.1.4"
+    "version": "0.2.0"
   },
   "fretboard-renderer": {
     "files": {
@@ -36267,13 +36367,13 @@
   },
   "full-keep-mode": {
     "files": {
-      "main.js": "sha256-MynuMBzWDA2Gkj89ZlLxcmvtK0iT1ip1QejN6A+RQBs=",
-      "manifest.json": "sha256-xVTba4Ay56wfykVMmXgVXxMU5KKVPQ/8N8augXknraI=",
-      "styles.css": "sha256-XEiI3ngeXBp34CCJEuu3E1/vrWolPphyCCYf/4mPbrk="
+      "main.js": "sha256-dWk0ci1Wdnrj+552sBNnSbS4vJ9PsRP4Kcl6F7hrZsw=",
+      "manifest.json": "sha256-gXasERgqOtFBv8B+INlg2CXafv/LVNvDRdh7DxTL9BQ=",
+      "styles.css": "sha256-sAXppGC8CFXNUYDy+ApJ6W3ja2RynmZY2lU7879zEaI="
     },
     "name": "Full Keep Mode",
     "repo": "leuenberger/obsidian-full-Keep-mode",
-    "version": "2.5.36"
+    "version": "2.5.39"
   },
   "full-screen-cross-platform": {
     "files": {
@@ -36910,6 +37010,16 @@
     "name": "Gemini Helper",
     "repo": "takeshy/obsidian-gemini-helper",
     "version": "1.30.7"
+  },
+  "gemini-notebooklm": {
+    "files": {
+      "main.js": "sha256-ASPP7EggaUCs5jKc0CodWqwRhIzGm3yuh/SLUzUVWRA=",
+      "manifest.json": "sha256-fCDFOf1c5avhtzCEdhvDhlHDa7Rp7ulOhT/1WsvQiI4=",
+      "styles.css": "sha256-NJOi9N0rGEQEVb+BBYxEzyLYWDBSPvNGW4TgqUPhw08="
+    },
+    "name": "Gemini NotebookLM Studio",
+    "repo": "justanotherjurastudent/obsidian-gemini-notebooklm",
+    "version": "1.5.0"
   },
   "gemini-scribe": {
     "files": {
@@ -37940,13 +38050,13 @@
   },
   "github-issues": {
     "files": {
-      "main.js": "sha256-RhflZ1LGFCCywho5TpJvkRiMpro0LPbfI+eL4T8hQQY=",
-      "manifest.json": "sha256-Qq/ab0NVeo4QPJ4M7vpnfqi67kpCJgoAg9oEY5573vs=",
+      "main.js": "sha256-sL0Ali3Qm72wL8YR9tTNBy8h6SSijwLOVjR5fG8xSM8=",
+      "manifest.json": "sha256-5iTXKc/cx+Z1/VFeVaMUhxQ3z37m4iTb7e9zWwAZMzE=",
       "styles.css": "sha256-9HRlf2Hv/OfxT5bO8GE2hraFF9icNlxMukbM94ax8nU="
     },
     "name": "Git Issues and Pull Requests",
     "repo": "lonoxx/obsidian-github-issues",
-    "version": "1.10.1"
+    "version": "1.10.2"
   },
   "github-octokit": {
     "files": {
@@ -38610,13 +38720,13 @@
   },
   "gmail-crm": {
     "files": {
-      "main.js": "sha256-7EI+DA5wRvpNAdbpt4hgHmhbGXs73y4+qSPIqJ5edwY=",
-      "manifest.json": "sha256-9UIsNNwam6i9NphF415JCEqhjRQmK5s/KZAMIsSg9eY=",
+      "main.js": "sha256-TeCk6fB4fMKMTOmjFoypS9dOcDskW8saLg3ZeYG0K7s=",
+      "manifest.json": "sha256-rX7AImDfrSFNhhmTQDR6oRYorB+mEJ5dtDOT2BQ1g6Y=",
       "styles.css": "sha256-s6+rzT9lWImSNtdmnKQDn8J+FBh1HUAg/IXOLq8ETl8="
     },
     "name": "People Data Sync",
     "repo": "kayacancode/obsidian-gmail-crm",
-    "version": "1.2.0"
+    "version": "1.2.1"
   },
   "gmail-mailbox": {
     "files": {
@@ -38787,23 +38897,23 @@
   },
   "gogoga-image": {
     "files": {
-      "main.js": "sha256-i29dceAlaNyjkcXtvORe/ECJuX9C8QIbhm4NamUPmt0=",
-      "manifest.json": "sha256-uZDccbRli+pAR3bHXmVDKT4g8s3PcoV+DaYHsuqwZKI=",
-      "styles.css": "sha256-CmcMdxok16+PrBLBECK56R1vhYUOMVxkSrzKpY87gbY="
+      "main.js": "sha256-Tkjp6XsOD9SFbW4iUGj4zJTxawR4GfOaA+o6cGqUB2I=",
+      "manifest.json": "sha256-8VOWV0WRToEzRtWlHodnSUnDU06GcCzWEFkIJVsfP18=",
+      "styles.css": "sha256-wUgjZLIrBej+GlqC2IVxWJqPSAcJLCJr3x9j00Fobic="
     },
     "name": "gogoga Image",
     "repo": "jackweigogoga/gogoga-image",
-    "version": "0.31.0"
+    "version": "0.33.0"
   },
   "gogoga-mindmap": {
     "files": {
-      "main.js": "sha256-f0PcUo66PcVCkKcunIA2nprm0B/UwqvHc4+cZlZ55fg=",
-      "manifest.json": "sha256-klByF+vvcTq0bUQSHo0iMBxCcy9dEI1thJcZjCdIMh0=",
-      "styles.css": "sha256-SxendWXosemF9p0Wc87jrwYgR3rrAgzaZf/we0aqhJY="
+      "main.js": "sha256-Qfvopnfa/glCrDgHEvxSpYh0HZvdOG5RSNAtJzQeBB0=",
+      "manifest.json": "sha256-q48xEOXF/KSNw4Nb3elmhnB/NqSVj2tZZoQEIe3ULEE=",
+      "styles.css": "sha256-faDg/+JmvYXUudRAxoX29vyTwlt+o8Xo6YCoFam4vQw="
     },
     "name": "gogoga Mind Map",
     "repo": "jackweigogoga/gogoga-mindmap",
-    "version": "1.48.0"
+    "version": "1.49.0"
   },
   "gogoga-outline": {
     "files": {
@@ -38817,13 +38927,13 @@
   },
   "gogoga-table": {
     "files": {
-      "main.js": "sha256-OzLlo5OAobkO7oIWx72fdDsfLBBlj1AuDVeos3kAMW0=",
-      "manifest.json": "sha256-z1pl2eIQHETbQKB1eBoYmKwoJOz4lb4wjMCGCl1btic=",
-      "styles.css": "sha256-YBWMMIiu6+06yLlDUiSPVsaPaLVgcYhtX5UJ3OAUGDA="
+      "main.js": "sha256-cx+xYf6xQFCcBHwTwuV0JTLSl/qu6QMKFXAsmfa1Hsc=",
+      "manifest.json": "sha256-3MG0wtlwfDekqbD7EQMDCfxUrIm6V9x4qi0kzeOzgpY=",
+      "styles.css": "sha256-9FT/UZ6Y/uNwAd3jfKECnuyiPp3GCVBUcBG4jtmzYoA="
     },
     "name": "gogoga Table",
     "repo": "jackweigogoga/gogoga-table",
-    "version": "0.60.0"
+    "version": "0.61.0"
   },
   "goko": {
     "files": {
@@ -39104,13 +39214,13 @@
   },
   "google-drive-sync-plus": {
     "files": {
-      "main.js": "sha256-iCalFlXHHo/id7NtwdLeQq3o/tmGyLKMUlsWtAxD1ZY=",
-      "manifest.json": "sha256-84Wl1kU/EOsNtHT73AZX1GVRt3w9xILsFk94xV2NCGM=",
-      "styles.css": "sha256-LsC3lei3hLpfNG6wT7Orl+b1+/9K4oh/Z8tVW/DexJE="
+      "main.js": "sha256-FE9aU9HV18cvcnFi82EhFkwUFMjz72jBkfs/XCcw8as=",
+      "manifest.json": "sha256-2tB07F9KngzHfFP9pNlm3Hbo9sk9zeuT48Zi0SgITw4=",
+      "styles.css": "sha256-xe+EfWCrjHYXu65XxbUcpZ28zv9lzBTW6WVXpIGHpHs="
     },
     "name": "Google Drive Sync Plus",
     "repo": "tanguykonan/Obsidian-Google-Drive-Sync",
-    "version": "1.0.4"
+    "version": "1.1.0"
   },
   "google-drive-vault-sync": {
     "files": {
@@ -39951,13 +40061,13 @@
   },
   "grid-multitable": {
     "files": {
-      "main.js": "sha256-wj80wrmNE+fGBgyfulitalUDQ7jDt2TREJpzJ2lIiek=",
-      "manifest.json": "sha256-ioK0cSTI6k4O4HvW5182njtwKTIDnH03YwcAnlFJebs=",
+      "main.js": "sha256-eP/NxqB5PRZBZR909c7RA03eJpmwxI/rPSAE0YGEGzw=",
+      "manifest.json": "sha256-mtwPBXWjAyMLmHeEIR9Qp1EPzBxmJCildY82nHq5uY8=",
       "styles.css": "sha256-Rn+LXmBXbQENqZTXIdFbfYj1zjsb5JobsUjZ9JZRCCE="
     },
     "name": "Grid Multitable",
     "repo": "rockdork/grid-multitable",
-    "version": "1.0.4"
+    "version": "1.0.5"
   },
   "grid-note": {
     "files": {
@@ -40836,13 +40946,13 @@
   },
   "handwritten-notebook": {
     "files": {
-      "main.js": "sha256-ppyKMMN/DQzAMtNYLRoNWvbxb1vUVVnOHgD5UGKY0ec=",
-      "manifest.json": "sha256-4ql9s9NceNdYpEqohAUoaVPNR22UoNFxVAY99AmeUPY=",
+      "main.js": "sha256-nHkw2Rl/iSd+szMuzg3kp6Hq1UDodDKkQkjw4ZUnlFc=",
+      "manifest.json": "sha256-tOSE2rttw26h/BtMgJ4/g5zrU1uC1jZu9QKTDcg7BNg=",
       "styles.css": "sha256-7ts3KhMiMRrHTvAJnTxN6R7Qa1CeDtBPX9hB5xhbCUA="
     },
     "name": "Handwritten Notebook",
     "repo": "otho-dll/Obsidian-Handwriting",
-    "version": "3.22.5"
+    "version": "3.22.6"
   },
   "handwritten-notes": {
     "files": {
@@ -40975,13 +41085,13 @@
   },
   "harada-grid": {
     "files": {
-      "main.js": "sha256-N16u6R4OxmJRfWPO59MhqiMXdtYGPrQ7rD2+94emeHk=",
-      "manifest.json": "sha256-dW862GmxEhMV/1XWw4sfQ7tmhc0YnwcU3YdGskfUPQo=",
-      "styles.css": "sha256-VQkv1If0+3CXyackOZ2MML+J71PheCs3WRYc0fpKwi4="
+      "main.js": "sha256-FY3Fsrlj5Zu7d0HeyjxVLs+EsLP8cWe1U1Jw5KGm8yk=",
+      "manifest.json": "sha256-b4UvBVxMrb0DaMPoL64LQSrEkVv4cCcZKBowg1LxeN0=",
+      "styles.css": "sha256-6rNvqToOFh579ICR/QGHHZfq3Q1UJVc8b6ZI7WNj2sM="
     },
     "name": "Harada Grid",
     "repo": "ze-zeone/obsidian-harada-grid",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "harada-method-goals": {
     "files": {
@@ -41209,25 +41319,15 @@
     "repo": "mikolajsapek/obsidian-havemind",
     "version": "1.10.4"
   },
-  "hdldiagram": {
-    "files": {
-      "main.js": "sha256-XpVqTTyrGO4WG263x+0R53lmcVHq8OZah06CQH4ZC1k=",
-      "manifest.json": "sha256-+Db1ycaHjiGjo1wh8b8JfrnKOXiNPi+hAS9qjIcy6+A=",
-      "styles.css": "sha256-NXAWyzV3NAe6bXz/thvzV9VlM46clB7Fse5lDvjAi1w="
-    },
-    "name": "HDLDiagram",
-    "repo": "wichayen/HDLDiagram",
-    "version": "0.4.7"
-  },
   "headache-diary": {
     "files": {
-      "main.js": "sha256-/I3cwiTguGYZAIvv58wRuRYg1MmYUBq6JmUoC85hquw=",
-      "manifest.json": "sha256-Kzb5t2ly60E9gn+Rj0lDxHRYlLORA3GDi8mii2QrKHA=",
+      "main.js": "sha256-ZsaKLniSr8t7yz1a/h3QxyOgAgMWBwEygqpD0QOy+EU=",
+      "manifest.json": "sha256-0aELU5/ibIZRNbxf5+reUxLIWG9K3WJqmS203sL2w2o=",
       "styles.css": "sha256-R5b9GUvUJEkt/K4ncCC0/sgQWcBI1x8twDGynQd8eGo="
     },
     "name": "Headache Diary",
     "repo": "viggomeesters/obsidian-headache-diary",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "header-adjuster": {
     "files": {
@@ -41928,13 +42028,13 @@
   },
   "hex-tiles-for-atlas": {
     "files": {
-      "main.js": "sha256-P2O8zNDta9tykM1iy0SX1TTVVT4Se5wrTak50Dcihf8=",
-      "manifest.json": "sha256-fI+m4eTTAFM7eLkh+Gx/pBcIRa+QcdwTmvcKfFz0gV0=",
-      "styles.css": "sha256-pieqcEIMUcDkWPdJm9UxQfjyMUfgL6El3yKD8tEfXpw="
+      "main.js": "sha256-DdrtYQ9NtqiSVmBmTw9wkO0toXEVQsiXaLL18/0mpn0=",
+      "manifest.json": "sha256-eXHNSHgoYMlouSWfKUBJO0R6IoKMpguaeb9+/W0jnEc=",
+      "styles.css": "sha256-8bKcyjNuLkchjK+tFvQCZZDHdhXWZQ9Q/C7EvNVnocY="
     },
     "name": "Hex Tiles for Atlas",
     "repo": "gabrielegarulli/hex-tiles-for-atlas",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "hexcrawl": {
     "files": {
@@ -42037,13 +42137,13 @@
   },
   "hidden-folders-access": {
     "files": {
-      "main.js": "sha256-vzgggRS4iLvd4Iq7zXs5bS3Rxjnf6vRl57r0qq0eOso=",
-      "manifest.json": "sha256-TzYQ74MLfI4lmt1VcQC+mUijT58w3xA7RWssdHe0c34=",
+      "main.js": "sha256-x8ca0gpqXeXa9p+lKxdTkLaSLbRlMW7GmtRj6JfCB8M=",
+      "manifest.json": "sha256-Up6rZd7PATyxPluQDMQWQGG6nTRc6eLSMKOFQx7bv4k=",
       "styles.css": "sha256-F5lzm0duDdSZH/9cF162JQr2DISBvCjQLlM4qsXccwQ="
     },
     "name": "Hidden Folders Access",
     "repo": "dsebastien/obsidian-hidden-folders-access",
-    "version": "2.2.2"
+    "version": "2.2.3"
   },
   "hidden-hyperlinks": {
     "files": {
@@ -42687,6 +42787,15 @@
     "repo": "soulbits-vibe/obsidian-home-launcher",
     "version": "1.5.1"
   },
+  "home-library": {
+    "files": {
+      "main.js": "sha256-FU/AhPnixNmTIwYXNpabOfi4v4wDoTnoWJ5U3l8mq5U=",
+      "manifest.json": "sha256-VYei5v2o0CGpP45q1avY73RUu/YFm/Fv/65hs8HMiCM="
+    },
+    "name": "Home Library",
+    "repo": "rob-simp/Home-Librarian",
+    "version": "1.0.3"
+  },
   "home-llm": {
     "files": {
       "main.js": "sha256-AZYR4iRro46qGOb1I+eibXbirQbSL1fv8z7eKAibWrE=",
@@ -43122,13 +43231,13 @@
   },
   "hovernotes": {
     "files": {
-      "main.js": "sha256-MQOqLALekT0hpoLw5+uKkzteH5OWQ2R90kVmKZBNiTY=",
-      "manifest.json": "sha256-wLjFOUkt1/7cFY3CyYYCgFAgldCcc9jzfSU9rK0RYWI=",
-      "styles.css": "sha256-vVflonKzJd5rrxBGCNuOxpMkllI4i5yXH5bwlyncG9c="
+      "main.js": "sha256-klVjmjOol+cAIemQ+QTlf3c6IS/kvd8tGzQzuQh1fSk=",
+      "manifest.json": "sha256-nOZW5MkTRwjku7yXyOcy/Dep0KZET1pKnyPVZuM1JK4=",
+      "styles.css": "sha256-v5E26JEDfTiWs3RncNnkzB+QeNMw0OnaSb2sJ/KH1Yg="
     },
     "name": "HoverNotes Video Notes",
     "repo": "hovernotes/hovernotes-obsidian",
-    "version": "1.0.2"
+    "version": "1.2.0"
   },
   "hr-timestamp": {
     "files": {
@@ -43646,16 +43755,6 @@
     "repo": "vishwasupponi/hud-blocks",
     "version": "1.0.1"
   },
-  "hudson-auto-organizer-ai": {
-    "files": {
-      "main.js": "sha256-AbJpb4bvl4xxpooaGC6v8+W9ZMBwvG0kfhyK8S47XZc=",
-      "manifest.json": "sha256-Thw6f5C8/ZxoDXQtp885ZS2ftrxJeM2Yw2PoK9nDvRk=",
-      "styles.css": "sha256-lMROsJhM/QjIaO06UeoaMAJqY/uWEDl3kR2RCl0D4O8="
-    },
-    "name": "Hudson Auto Organizer AI",
-    "repo": "tutivsoft-com/Hudson-Auto-Organizer-AI",
-    "version": "3.16.14"
-  },
   "hue-md": {
     "files": {
       "main.js": "sha256-Beb+bykQbahsoXO18G5YcgJcHd5u68z59s7qHD6KUKE=",
@@ -44062,13 +44161,13 @@
   },
   "icon-atlas": {
     "files": {
-      "main.js": "sha256-cNB7MzIOLjWGIwhXNpbTNEbPGhQQoH1Nr0KLJXtRIK0=",
-      "manifest.json": "sha256-y6Y1linx29RVNaZQEwoOjtCewsjuCjx9dDhD0hmwk6k=",
-      "styles.css": "sha256-wbqMS4+i22MLc6rOJ6KlOrM4X7YLSAusNFX7iWhsLfM="
+      "main.js": "sha256-mF9XoGAmBlTGsz3Syz3NXoWiim3yLlL/9MooacakW4c=",
+      "manifest.json": "sha256-Kx3fPncNnroLM7QpyBgbeKBK0/3zuAw64VHSgLPDS+Q=",
+      "styles.css": "sha256-7zbzJsF81Yc9TYN/Zv5fRxdgMF0yqMiZAsQG76z0oZ0="
     },
     "name": "Icon Atlas",
     "repo": "danny-sth/icon-atlas",
-    "version": "1.0.1"
+    "version": "1.1.2"
   },
   "icon-board": {
     "files": {
@@ -44368,6 +44467,36 @@
     "name": "id-from-title",
     "repo": "silidev/obsidian-id-from-title",
     "version": "1.0.0"
+  },
+  "ide-line-jump": {
+    "files": {
+      "main.js": "sha256-VFcoZsyuop98spqSC55JfLMziIvUHxP/ICer45GWq50=",
+      "manifest.json": "sha256-uzVnX5XLtJ0ev0pUOhWVol7c/Wu5a12g6Vn6IQIZTng=",
+      "styles.css": "sha256-1AecymQqmPe8xJp2h1ZFvm4dXEtOkNdcNDf3xGxtBf8="
+    },
+    "name": "IDE Line Jump",
+    "repo": "vneo-m/obsidian-ide-line-jump",
+    "version": "1.0.1"
+  },
+  "idea-analytics": {
+    "files": {
+      "main.js": "sha256-H77+dm23EMjXo80rfdhVWA0zqI6Nwl4wLlQzxCPhycs=",
+      "manifest.json": "sha256-tyILQyi70XBtj8t3cbAfj8FNK46ORwYHd2fZ0yspKd8=",
+      "styles.css": "sha256-RC5OWMRNlWNuDbQyNshGrO62OmyjKxSBYnp1IADy9gw="
+    },
+    "name": "Idea Analytics",
+    "repo": "lithos2004/idea-analytics",
+    "version": "0.1.0"
+  },
+  "idea-ledger": {
+    "files": {
+      "main.js": "sha256-DFOSrj1qsxvek3XP3qTjin+ngHvzvlApvS5gefw0ZzU=",
+      "manifest.json": "sha256-fCbEEgVg4HuoN48K2+ZtcQJD3tqbrXzb5HsWTcJKXGk=",
+      "styles.css": "sha256-OkRwJlcUwMXx7tNvgHvOa3Z74vZ466ueRzB1pJYHjaA="
+    },
+    "name": "Idea Ledger",
+    "repo": "lithos2004/idea-ledger",
+    "version": "0.3.1"
   },
   "idea-vault": {
     "files": {
@@ -44716,23 +44845,23 @@
   },
   "image-converter": {
     "files": {
-      "main.js": "sha256-+XJQaMGeVXAvMsgLGUsyxI7PpHC+rOqq2EIc7AHa4Zk=",
-      "manifest.json": "sha256-NiCcnBsqr8Ym1p8DPqMQHkdiA/sfj7eqCbbO1qsPUYQ=",
+      "main.js": "sha256-81srETTBvJ6cz30c5Sm7UI6+iy+5CsE4M4/YbEOwewM=",
+      "manifest.json": "sha256-2EyMAb9XeSwrTy3TDLEEOX1vfrlgoLqsFJEVLlHziUU=",
       "styles.css": "sha256-c0vpG0mGUcIhbZGNugn6rWX2fT7LoB0tAowvP1TZ/GE="
     },
     "name": "Image Converter",
     "repo": "xryul/obsidian-image-converter",
-    "version": "1.5.19"
+    "version": "1.5.20"
   },
   "image-copy-reveal": {
     "files": {
-      "main.js": "sha256-/SPiiDMzxTtfKYXmVlciEdB3hNLPFdyyhVGU06zynE4=",
-      "manifest.json": "sha256-eIpf3yJvzhhdsA52KAZcUuaYMTLyNWiiYwjkh+ZXyk8=",
-      "styles.css": "sha256-N0DAk6leVeUgBZ1bJiGXvPw0Xznu9CpxP5GzhxIwlkc="
+      "main.js": "sha256-/HDs8vYTYJr2PxpJ9N30mC6sMufIKzwE3tzDB+sXA2I=",
+      "manifest.json": "sha256-wUbKmgElLr9cfo6cF6usPfBx1DmrkLPQ8xdT/DX3JQQ=",
+      "styles.css": "sha256-8ClxXwFdehm1cFV3tx3TTPGGrIN7bEMf0wTVGu0IGUI="
     },
     "name": "Image Copy and Reveal",
     "repo": "rainajia716/obsidian-image-copy-reveal",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "image-curator": {
     "files": {
@@ -46062,13 +46191,13 @@
   },
   "ingot": {
     "files": {
-      "main.js": "sha256-URo64t+cgjnwxxL+DOWPsxrLnA/xAiJQamGLLJpf4tE=",
-      "manifest.json": "sha256-/SVS7KF8ov4heyHdEb3kJVBbY6nsd/HjrNJGkCJXsns=",
-      "styles.css": "sha256-RPhyrK/i5hGcRwWiwUUdIgzWq0gwQmVqKvWRj7AlOWI="
+      "main.js": "sha256-uJwqBAXeemxwHbzhNHpdwAJ4uk3hH3zwcwZJWgEDFF4=",
+      "manifest.json": "sha256-4SA3hyhaC6J2tNY0vg6pFKhwrpmaY/7QwXeP9ILjfwM=",
+      "styles.css": "sha256-lxMN5B+BgUuuypgsgIN37cd4INCNqtK3uBjPRezYZvc="
     },
     "name": "Ingot",
     "repo": "bkaczko/ingot",
-    "version": "0.1.1"
+    "version": "0.2.0"
   },
   "ingrain": {
     "files": {
@@ -46249,13 +46378,13 @@
   },
   "inkedmark": {
     "files": {
-      "main.js": "sha256-vpDL/R02OF9pNdlDNrKXIfOTJiuclidJjAnvz5LGYl4=",
-      "manifest.json": "sha256-B3Z99yWAecfW7ohSDfe9LNqSKOWtB1R6PjSZ1s4axH0=",
+      "main.js": "sha256-mqe4QggBXAg8wXUk+gFjIu0yEulPG5h8yVdovspcx7c=",
+      "manifest.json": "sha256-XEhskUT0VWOcPuRX9/dRnzaBNHp132AyeVjAasgAZmY=",
       "styles.css": "sha256-vrwW3hGc8kUdch8zl6qBy+uW1N09tHlqAvnHRlhGyRg="
     },
     "name": "InkedMark",
     "repo": "pcrausaz/obsidian-inkedmark",
-    "version": "1.5.3"
+    "version": "1.5.4"
   },
   "inkidian": {
     "files": {
@@ -46409,13 +46538,13 @@
   },
   "inkswell": {
     "files": {
-      "main.js": "sha256-KMT/pGuzDX73kQ9/cvHg4PmJLjRiV4EKVLR5jPfiW/4=",
-      "manifest.json": "sha256-cdVm3FmuXPE2HJgLhGAKCtvD+DezxoeR0Pk137unnDM=",
-      "styles.css": "sha256-wZIVAoNFLNGNS4KmIGYIpgCalgeKbdnv0qaQ8j5LM6A="
+      "main.js": "sha256-lHwIb+msNf9XorOFtS8TwWTVU1Hn1EQtvNgd33OxtWk=",
+      "manifest.json": "sha256-K8yi6lkf7uO5i2T0WBuSkzz8eJFzhlIBRtw9W7Zu+w4=",
+      "styles.css": "sha256-0dIrRsEpyESHQGkZEymsscWaue5kOScCnuzFLOmH5L0="
     },
     "name": "Inkswell",
     "repo": "leethobbit/obsidian-inkswell-plugin",
-    "version": "1.28.1"
+    "version": "1.29.0"
   },
   "inkwell": {
     "files": {
@@ -46667,13 +46796,13 @@
   },
   "inline-kanban": {
     "files": {
-      "main.js": "sha256-V8BFgco7J3EA7quNNVlkIy9TONm80/5gr87dKCVdyDw=",
-      "manifest.json": "sha256-w05bZPJxauk5iVFzG22un5NpbTGuU5sMECg21c1gPyg=",
-      "styles.css": "sha256-788r5RnlzoKzSlreelLwIWBf+wlDwYomMCeo37MY2jc="
+      "main.js": "sha256-TF8ZWl+2ODXuHwHH++a60vAnnxsXMLsRIT7d600Vci8=",
+      "manifest.json": "sha256-1ZBHlvXcWDN/xZoFUxx6p1vcJ0DfZfVWNpBdyDRiV5c=",
+      "styles.css": "sha256-trxuIIuOLpRN9vaUugsx/X1kwGiZwXgvGaFwJz+HoUQ="
     },
     "name": "Inline Kanban",
     "repo": "rowenazhanye/obsidian-inline-kanban",
-    "version": "1.2.2"
+    "version": "1.3.0"
   },
   "inline-link-suggestions": {
     "files": {
@@ -46896,13 +47025,13 @@
   },
   "inscriptum": {
     "files": {
-      "main.js": "sha256-3Miuco7SMFltDxSZKl2pf42HP9alJfU9mmIY1KX8RA0=",
-      "manifest.json": "sha256-6ovw7lnVKEX85rNPldhZWA3rVyyOxqV50vLXXVbelpE=",
-      "styles.css": "sha256-Loy6qfau0hvE91CcDv494BoHQHCLeis5IUGuGNJayfw="
+      "main.js": "sha256-sfFq5iXYKJzfv3JaNbj+Cyo3Qwnptmu9pJMZKQza70o=",
+      "manifest.json": "sha256-PZt4QyYJy3fQSUBLpSZO+JKnHS62c40n1U7lh7yTP/I=",
+      "styles.css": "sha256-l/4lbt303AFqHuCTYskrvTWugSY2qBpHIjI0X5pP8no="
     },
     "name": "Inscriptum",
     "repo": "inscriptum/obsidian-plugin",
-    "version": "0.21.1"
+    "version": "0.22.1"
   },
   "insert-arknights-url-banner": {
     "files": {
@@ -47051,13 +47180,13 @@
   },
   "insightpage-style": {
     "files": {
-      "main.js": "sha256-JbsBpu3an4kmnCeOmIFu51p+FToRzE+JijLFYhT7oYE=",
-      "manifest.json": "sha256-MFy9Ia6YxZEKhDCDXvkkfVkavGybaQdt77cMCU9uMes=",
-      "styles.css": "sha256-a5R7yltBGfd1vHdZ1bZvcRkYQZWWlE7vfUH+CMScKoQ="
+      "main.js": "sha256-qniqIv02SQqEDcOBRRsUixZIvclRi/Okrc13/6simdA=",
+      "manifest.json": "sha256-xpkZPQiMulS6GBezQLR0lzRmyiPdudqlJRAGzi3zf1I=",
+      "styles.css": "sha256-uhwmdI9clXfE5E6wKfTfGf4gs4KqggHRv0bb43QlA9I="
     },
     "name": "insightpage-style",
     "repo": "3-ark/Insightpage-style",
-    "version": "1.4.1"
+    "version": "1.4.2"
   },
   "insta-toc": {
     "files": {
@@ -47155,7 +47284,7 @@
       "styles.css": "sha256-c6WrUuvptiKAO+mfmHtJwrxf3xFtxininqt5SFL398o="
     },
     "name": "IntelliScroll",
-    "repo": "lmce72/intelliscroll",
+    "repo": "sliverwind-ginnokaze/intelliscroll",
     "version": "0.2.12"
   },
   "interactive-calendar": {
@@ -47820,13 +47949,13 @@
   },
   "jdoc": {
     "files": {
-      "main.js": "sha256-+bUPkZNXAhIofROmdWxNO2tJFwJnb99PSbUAOmh2QQk=",
-      "manifest.json": "sha256-44A1H5hLvg63Vi1mW8OMR596VThVpepe7JBPgF9JLE8=",
-      "styles.css": "sha256-sG+U4lWsWfqgy/LK4D6cNAvYkUiAsW7knDGZiISh9vU="
+      "main.js": "sha256-OLCicmovkdglZx0Aj6vR7D35Gow/5UwhUHkLW3BvoYQ=",
+      "manifest.json": "sha256-IQWS8k6TzZ18AmbJ2s0fiR0CpxGBsZ+ZaJ989lsKRw8=",
+      "styles.css": "sha256-9/jwp5M90Onj83cOHhY6F3UhmLIm5TdwyhItD5UwndY="
     },
     "name": "JDoc",
     "repo": "jacorycyjin/obsidian-jdoc",
-    "version": "1.3.2"
+    "version": "1.4.0"
   },
   "jelly-snippets": {
     "files": {
@@ -48067,13 +48196,13 @@
   },
   "jitai": {
     "files": {
-      "main.js": "sha256-GnOYKEGultEDRht5BudSh/ILmvZieqkOt0E0W6bO8jc=",
-      "manifest.json": "sha256-uLsRqDNKIqHnnt46HLl0PHcIrE9uB30XtXXzK4tVIBg=",
+      "main.js": "sha256-yGcZ7+c35u+1elF9cqdq6nyMDJ3Lm8wgJxRQEGGdEPw=",
+      "manifest.json": "sha256-TdNJ3O3sgOOgQYNq6al8yqRAhjRw5oUIqbvAeedy+6g=",
       "styles.css": "sha256-h2QkPK4DUevbt253DE/v/LGVb/QkINTsFZIS3HqFNe0="
     },
     "name": "Jitai",
     "repo": "weitero/jitai",
-    "version": "0.2.5"
+    "version": "0.4.0"
   },
   "jmdict-popup-dictionary": {
     "files": {
@@ -48184,6 +48313,16 @@
     "name": "Jot Import",
     "repo": "yesokcool/jot-import",
     "version": "1.0.6"
+  },
+  "jot-memos": {
+    "files": {
+      "main.js": "sha256-bz0aK/8bxnjgu7KzEtUsYNiXzdVgyFf1RYK6L7lmTHQ=",
+      "manifest.json": "sha256-HWIuLkOVeO6/R8gePoM1QNsGR1pxRaPnpKSFeOnTdvs=",
+      "styles.css": "sha256-znb+PdJRRSSyp89ZHDLVfIhLaQTmwYCp0AkSNsCh5pA="
+    },
+    "name": "Jot Memos",
+    "repo": "rockdork/jot-memos",
+    "version": "1.0.1"
   },
   "jotback": {
     "files": {
@@ -48742,13 +48881,13 @@
   },
   "just-simple-slides": {
     "files": {
-      "main.js": "sha256-t7UfkibE1NQcNXvkm/6seIwWLRA/UOoe17IMaIOZ8a4=",
-      "manifest.json": "sha256-jyA+7apiBqE0VdH0myigNHAxdsK/v7KKjLKo1k70+9M=",
-      "styles.css": "sha256-J1iYjbnrI3VzKiRNrsqoXNpLZBONm5ieJbdcgsJaNns="
+      "main.js": "sha256-tjGSDxeMhqa7HS/rf++wwcYeq0xzfmvzQW9UwZsrVjY=",
+      "manifest.json": "sha256-AZ6ir1DbakkTYzWDghKapskM5dXkW5L7iv709cYee6U=",
+      "styles.css": "sha256-qTYyBCpsP5VxQBJ/DPexJApxvNd5VV9xjjOXYfdBDvk="
     },
     "name": "Just Simple Slides",
     "repo": "davidhurtadoai/just-simple-slides",
-    "version": "0.2.11"
+    "version": "0.6.0"
   },
   "just-simple-teleprompter": {
     "files": {
@@ -49118,16 +49257,6 @@
     "repo": "paivel/kanban-day-planner",
     "version": "0.1.3"
   },
-  "kanban-draft-vault": {
-    "files": {
-      "main.js": "sha256-tf0iNOXIN2uAmlCoHrF6dgdUxAv+ITXDOtDeHhB0sjE=",
-      "manifest.json": "sha256-Bb0M0GGFBAtSGjzczoky15dlpPHfDOj+z0IPpbLWv5c=",
-      "styles.css": "sha256-ECITU1BEWJs77/NdVtKSVHtCHZXXvuWPo2zT44DDtPg="
-    },
-    "name": "Kanban Draft Vault",
-    "repo": "theluckystrike/kanban-draft-vault",
-    "version": "1.1.11"
-  },
   "kanban-expert": {
     "files": {
       "main.js": "sha256-Juhe6D+xBUMuHM/J/EiAafvd0R0v7gxLnMuVep5aPyA=",
@@ -49140,13 +49269,13 @@
   },
   "kanban-extended": {
     "files": {
-      "main.js": "sha256-1Uv4DJRowUkFpRRj5WVw24+WQNxwNsyimwTFAveURc8=",
-      "manifest.json": "sha256-Y5vrWGYYRFIHPXs64rwvWUrsWrbY7QN52YxUx/zs7Xw=",
-      "styles.css": "sha256-3uylfLbsMneoK67Qz1jTU7DcgOfpBL6+JuNPkVDp64A="
+      "main.js": "sha256-pDJuXEtNV2wS8sO/mQcn4D7vQ6/ZgglO++diKHk5ExY=",
+      "manifest.json": "sha256-3S+HGa2nQEXFbH2nX9lWIruy49i/dWJw86mpkbh3MSA=",
+      "styles.css": "sha256-M87ewLv4jD3ptnFboI1EuDUUKpgjgvHrZi7Zl4GroCs="
     },
     "name": "Kanban Extended",
     "repo": "yzforge/kanban-extended",
-    "version": "1.0.5"
+    "version": "1.1.1"
   },
   "kanban-level-up": {
     "files": {
@@ -49360,13 +49489,13 @@
   },
   "karpathywiki": {
     "files": {
-      "main.js": "sha256-sbBc8U0+Pzy7Wm7+BZIAy4XSnuhT+x4dwpQDXVBWKDs=",
-      "manifest.json": "sha256-/rvtqsozgbnkOcUuXq/eqWHRzy6s0YgUu0Bja2PgEhs=",
-      "styles.css": "sha256-HIrX5RW2VZ4Wx3lgcZa7Be1Oe+v4QYxuqMUt/zE+LyE="
+      "main.js": "sha256-swyF/GFyZS8Z82qhvUigT7vBnY633KCHbp31iEiXbIY=",
+      "manifest.json": "sha256-BhTjxjneRr3hJHs870rZ4qp5DG+FjdyGPnCb6BuLngA=",
+      "styles.css": "sha256-hf87wDZous1vAlpveO4fDLyfC8RdMERqUM/yppNZKYE="
     },
     "name": "Karpathy LLM Wiki",
     "repo": "gd4ai/obsidian-llm-wiki",
-    "version": "1.34.0"
+    "version": "1.34.1"
   },
   "kasten": {
     "files": {
@@ -49967,13 +50096,13 @@
   },
   "klaar": {
     "files": {
-      "main.js": "sha256-+0Ij/YBiddj8KqxQdBL4URspoxTby0EZ6V5TzOMX88I=",
-      "manifest.json": "sha256-JDAR7I+4dcTsPYg3lr31d5KIta0kJ0m99pIzIDFtxNI=",
+      "main.js": "sha256-WuZFrTLRM6OK3GU6wc77uZbc8coc6qGS5Tpbb9AQty0=",
+      "manifest.json": "sha256-noWm+U/lxdvnziGV+PCzQ0lkRtWaCElYa4ABp9z5F7g=",
       "styles.css": "sha256-rGgIdlNScGrIcIGTbl9+RfFC8Kypv3S4KumLqPphaVs="
     },
     "name": "Klaar",
     "repo": "i-am-fran/obsidian-klaar",
-    "version": "2026.12.4"
+    "version": "2026.12.5"
   },
   "klomimory": {
     "files": {
@@ -50146,13 +50275,13 @@
   },
   "knowledge-graph-smoke": {
     "files": {
-      "main.js": "sha256-DcIOhMtZzVRuTrDyX4p1CH7bGzMZ/8eW53lynpldLuk=",
-      "manifest.json": "sha256-txX3NqG0ikAKrWoNmKSKUAPaiEnLGVfQnaHfETw62tE=",
+      "main.js": "sha256-pXwCeT1eJgZzBAy9/pMKJ5inGMUmKM0dEKcPS+IYX+U=",
+      "manifest.json": "sha256-E/DCQeQoz0MBnNdwScZw7zTtNnJ78v+JII4x8P3HyTk=",
       "styles.css": "sha256-Zmx9Kgnjrz/9U0EM7SVwvsR2+7CS8o9ZPIpG6A3xfSY="
     },
     "name": "Knowledge Map",
     "repo": "xidianhush/knowledge-graph-obsidian-plugin",
-    "version": "1.0.8"
+    "version": "1.1.0"
   },
   "knowledge-heatmap": {
     "files": {
@@ -50490,6 +50619,16 @@
     "repo": "dldisud/obsidian-korean-spellchecker",
     "version": "1.10.1"
   },
+  "kotaracal": {
+    "files": {
+      "main.js": "sha256-P5+7VM4q4viFkZBOBZYpdtiKCNPGpi/j0bXv38G+fIg=",
+      "manifest.json": "sha256-O20ods5etkKUx3LeGDcYWz7uVS+6mXC1ECuKPsCDqjM=",
+      "styles.css": "sha256-8CoC2XtdoU6mWqhYSLngWu9aqQbozDic6wepybWK+JY="
+    },
+    "name": "KotaraCal",
+    "repo": "little-by/obsidian-kotaracal",
+    "version": "0.10.0"
+  },
   "kotoba-insert": {
     "files": {
       "main.js": "sha256-nZfx2L0e8YAT04ZETYiTPXWvHPihjx4FHcq6tOcIdWk=",
@@ -50669,13 +50808,13 @@
   },
   "lacan-translation-helper": {
     "files": {
-      "main.js": "sha256-bOC1zg7YXpBob0zZFXQRwbFYpmxTZaqJIMl38rwcqVM=",
-      "manifest.json": "sha256-j8cYHaPqFtDr7N17uuMGJr7SN/bIKGaeiuZtNLeVsWc=",
+      "main.js": "sha256-o72zuj8mQELdyioE4KOB0MzPrEw9S9Xhn7KK7rGRE4g=",
+      "manifest.json": "sha256-pjtFq3tL5BXyUfJu8EHpIR1NKcI2gB5YWGjME8F92AY=",
       "styles.css": "sha256-9VkXEQ704Iq+mKutWkBXbuiUkfB8mUiR7ZYwmoQaMXs="
     },
     "name": "Lacan Translation Helper",
     "repo": "kotoba-rin/LCTPlugin",
-    "version": "0.2.9"
+    "version": "0.2.10"
   },
   "lacewing": {
     "files": {
@@ -51118,6 +51257,16 @@
     "name": "LaTeX autocomplete",
     "repo": "yanis-gerst/latex-autocomplete",
     "version": "1.1.2"
+  },
+  "latex-autofill": {
+    "files": {
+      "main.js": "sha256-54kE+ZuRj4ueAlY3goT/KTTelAag6MA/ohhHgGjqu4E=",
+      "manifest.json": "sha256-sOvcyPBZdsK5tK6Z/dg3jOXDyw1Ef7+DvUmQe8oT13k=",
+      "styles.css": "sha256-aXNRvNzM/eKQhfEIRaWgHplJ/3XVdeyefVi9/6shoGk="
+    },
+    "name": "LaTeX Autofill",
+    "repo": "yikhan519/latex-autofill",
+    "version": "1.2.0"
   },
   "latex-bridge": {
     "files": {
@@ -52231,13 +52380,13 @@
   },
   "lexweave-lookup": {
     "files": {
-      "main.js": "sha256-TsfrzIaMKc5Auu+PTm3Y1NFVTi1YZEgeaG1YqVa9fJo=",
-      "manifest.json": "sha256-1gAt8M0XUwsWsxHsma6ftkh780JNkoQq62AiJxwSSk0=",
+      "main.js": "sha256-5h+HcFy7Yo+QASY2GlEKAmOa6x+NhjnmZIjqozxyOhc=",
+      "manifest.json": "sha256-BrtsHsuUXHqbBKCS9ciSXc018UcbMGaVp6ViLcIltQ0=",
       "styles.css": "sha256-m01oAXwTW5jsGEsafKijB9jyb3M08Smx+k6RrlGwLBE="
     },
     "name": "LexWeave Lookup",
     "repo": "lexweave/obsidian-lexweave-lookup",
-    "version": "1.5.2"
+    "version": "1.5.4"
   },
   "lhak-pokedex": {
     "files": {
@@ -52518,6 +52667,16 @@
     "repo": "pmgwork/obsidian-ligature",
     "version": "0.1.0"
   },
+  "light-board": {
+    "files": {
+      "main.js": "sha256-qDUCgDKgDapk6plOqCihcunUSEgeTiUH5qDXxS0Qwmk=",
+      "manifest.json": "sha256-dFB5Na8QOBIhxXeZVZzXmFKzse67dhLwCsTbObBZIm0=",
+      "styles.css": "sha256-/E5lYah/iPdD/NHLTcZ/G3SJMliGjHRygpTQpvMI+Jc="
+    },
+    "name": "Light Board",
+    "repo": "rockdork/light-board",
+    "version": "0.1.1"
+  },
   "light-mindmap": {
     "files": {
       "main.js": "sha256-lZaIfSjGorOSKDfnq2jfQJTUJ+NLs7GJfh1YVk3nJa0=",
@@ -52667,13 +52826,13 @@
   },
   "line-actions": {
     "files": {
-      "main.js": "sha256-Kmf53fJamUVuBg3ACnkoU02FoerSkBmVn8rM5zE/ypc=",
-      "manifest.json": "sha256-Sn06h4nDyrNZoSi5R8LDnh3wbcdw213f96JwG0G+XsY=",
+      "main.js": "sha256-zCN4XEPmMjBBdBi197pGt34aWcF/7YU5wSdkLKXPwj8=",
+      "manifest.json": "sha256-0OZqHFAdD8LhNsEOc+TYfOslRj+1jeurYJydCDuiJlg=",
       "styles.css": "sha256-zz5oWwCoX4m5ID6FaWllQ0oiD2RJXv4CpCvNl5475e4="
     },
     "name": "Line Actions",
     "repo": "ichris007/line-actions",
-    "version": "0.6.0"
+    "version": "0.6.1"
   },
   "line-arrange": {
     "files": {
@@ -53103,13 +53262,13 @@
   },
   "link-library": {
     "files": {
-      "main.js": "sha256-iKJRB6j7DxB9nWrm67mOmnT6XIu2PZtlQCvMvZCaDpQ=",
-      "manifest.json": "sha256-xqqC1A02FYp0xi9I/cUWAOpLRKuPomHk813N3FSuH5s=",
+      "main.js": "sha256-GEJVLlV3SDlAmEHL2blZNsjPUIRSov9gYK/vb1ioJzk=",
+      "manifest.json": "sha256-9nlvcliIDkhrM822R5Ye49ATQMc58Yy3/QLXshIbI7M=",
       "styles.css": "sha256-A3zuZHltL+xTl2U2u8IVTVqfN10mJigVT9q7udD/wLs="
     },
     "name": "Link Library",
     "repo": "wwinnz/Link-Library",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "link-link": {
     "files": {
@@ -54236,16 +54395,6 @@
     "repo": "mewski/obsidian-live-share",
     "version": "0.6.0"
   },
-  "live-template-results": {
-    "files": {
-      "main.js": "sha256-zxAONPeUXeSku3J3ryZlKAEtio2ck5m238JRjgD/0Sg=",
-      "manifest.json": "sha256-Ae73jzvLTQ4C7szsvcf0SMmO/UxNuLkS05pIKyqwMDM=",
-      "styles.css": "sha256-M7tPvMsD4aKWgc7dgj/QmyPegk6Wx7W21H87R49sPTQ="
-    },
-    "name": "Live Template Results",
-    "repo": "theluckystrike/live-template-results",
-    "version": "1.1.11"
-  },
   "live-variables": {
     "files": {
       "main.js": "sha256-Sx0XSO/EtYFGBJxAILGr8I6oa6yXyOixKkd3nz94px4=",
@@ -54415,13 +54564,13 @@
   },
   "llm-hub": {
     "files": {
-      "main.js": "sha256-HGE22vU1YiggCxcrBDLqBxMpNJk+67JXaZg09GRig8M=",
-      "manifest.json": "sha256-Z4wEDJPy+qLbMJq7LUhYqjy8yoKDJi1zDstmEXUlRu0=",
+      "main.js": "sha256-kiyBeB9g3g+bkyLeck9jHoB4RDiDRzUD/2WC57Fm7LQ=",
+      "manifest.json": "sha256-p9Zj7TgPM3Ok37hC1lmNGk+pNDTdxyjLsMvYdj/ZhxE=",
       "styles.css": "sha256-fAFEfFwdAOS0KCVEKRelI40QADTXrwn/fJQh5m9qNO8="
     },
     "name": "LLM Hub",
     "repo": "takeshy/obsidian-llm-hub",
-    "version": "0.45.2"
+    "version": "0.45.3"
   },
   "llm-lab": {
     "files": {
@@ -54748,7 +54897,7 @@
       "styles.css": "sha256-6pyn2SgdcH2CAp/BwRxBhpg4JKKyBrrlBpoxxyv4tDo="
     },
     "name": "Local Font Loader",
-    "repo": "lmce72/obsidian-local-font-loader",
+    "repo": "sliverwind-ginnokaze/obsidian-local-font-loader",
     "version": "1.7.8"
   },
   "local-fonts": {
@@ -54801,13 +54950,13 @@
   },
   "local-harness": {
     "files": {
-      "main.js": "sha256-pTiMEqRr74f3c7FyUnwX1TsNAPJMYsRTPFWbIWQ34nE=",
-      "manifest.json": "sha256-lTUECDGBSc6OsoJRoG7gf43BkPYuB7cz+5uUItYUvNY=",
-      "styles.css": "sha256-GJJFkpJ7QR7JD4H0zGRMeFcIXpNRrs3GRQ3FcpY167g="
+      "main.js": "sha256-VQAHTIZQ0Mvj8UDTvC4hOxINC3ad2SnXwfDuRWdDPxU=",
+      "manifest.json": "sha256-tX0CAtzS19bYcKDix4syoAuxKnxsmTMAdhq8M0PhYhI=",
+      "styles.css": "sha256-gEZfDz16C10ctXPQdcFoFHzNSwhpIPUtPN+bLGiFC1Q="
     },
     "name": "Local Harness",
     "repo": "liankang0/obsidian-agent",
-    "version": "0.4.2"
+    "version": "0.4.8"
   },
   "local-history": {
     "files": {
@@ -54840,13 +54989,13 @@
   },
   "local-image-compress": {
     "files": {
-      "main.js": "sha256-C85inDE9k6XBJwsI8ZLlHnS483fYK4ecRTrcDbQyy8w=",
-      "manifest.json": "sha256-bNXmVeJ9EMKscde5+hPVDPdW+yXbo6cKdUJ74DdrMAo=",
-      "styles.css": "sha256-DCSk0aY9FpAyloVZw/cljj/56vDs5pzSeVQWxxSXmFw="
+      "main.js": "sha256-5EBJN4lXt7GVvmKuRlnBzN25qhrrnHpzMmtwsgDJ29U=",
+      "manifest.json": "sha256-bri7I1iPPQBG+5ztweGfoSVv3Sx05I8p4iPaN9LymLU=",
+      "styles.css": "sha256-yRVBEPWRj0XelpBKlUEwabwJNxB+ZkNdFmCtXnWccJA="
     },
     "name": "Local Image Compress",
     "repo": "haperone/local-image-compress",
-    "version": "1.1.1"
+    "version": "1.1.2"
   },
   "local-image-generator": {
     "files": {
@@ -54900,13 +55049,13 @@
   },
   "local-llm-hub": {
     "files": {
-      "main.js": "sha256-Ufz5eL0bPYxQg63qOPaHWR3pTO+UxdDXQ8zsL53dNT8=",
-      "manifest.json": "sha256-W/D18nB9yAWK6eJ2pTnyjxyA+cm8II2y9CNOQpE49Gw=",
+      "main.js": "sha256-oAs4MJw0XKJA4We+xoaMo+TV0idU51Xa0hbGScBgJ/0=",
+      "manifest.json": "sha256-Q4j88bBUyt2pTGUuLPcTrppdoAbMlAGQ+fxIh9qVfwk=",
       "styles.css": "sha256-5dPtCZTFq9s7PCNwUJXhq02CpHgiXKbKQcvJrnWl4l8="
     },
     "name": "Local LLM Hub",
     "repo": "takeshy/obsidian-local-llm-hub",
-    "version": "0.25.6"
+    "version": "0.25.7"
   },
   "local-media-embedder": {
     "files": {
@@ -55406,13 +55555,13 @@
   },
   "logic-tree": {
     "files": {
-      "main.js": "sha256-KNNWCOKmjRQsTNUPhjwJpWW0+AjLpStFdxwTs4PJ8Ig=",
-      "manifest.json": "sha256-YfePkGRr6SQyxA4Jiem7Eko2txrvU3FPatzNSq5aKps=",
-      "styles.css": "sha256-31siyUV2hrJNIPesV16E4L/hGOpgUaONlHdkFndZr9g="
+      "main.js": "sha256-60TuBAUT5h1uwQ3nWcA9HtqJ0HghYIEhS6KQS9S4K40=",
+      "manifest.json": "sha256-LrqeUttMe/Eemk5hSvkeQM9YinbM0RfWBcBTv5oCUwc=",
+      "styles.css": "sha256-Nd7osEWxylK+HzJ1+UN+qMoL/PS+ROanB5jg8cDP4CY="
     },
     "name": "Logic Tree",
     "repo": "jenishcross-max/obsidian-logic-tree",
-    "version": "3.0.1"
+    "version": "4.1.0"
   },
   "logically": {
     "files": {
@@ -55624,13 +55773,23 @@
   },
   "loom-personal": {
     "files": {
-      "main.js": "sha256-ow2NgL9QjJkPWFyY/5X5YNGBW5cEAJJkatJxL5gZoPI=",
-      "manifest.json": "sha256-9tPzm9Ifn66dkBQNVpbMp4gLQEKS4GBU8yFdPqIwew8=",
-      "styles.css": "sha256-WZCrroh5cL4WMZ7tzfnvue47SWk0VOWC1lb+JfJrBpg="
+      "main.js": "sha256-pPzZ4I7f3hy0dCtdJdkADD4Xb1c6odrbXx84c9RCebQ=",
+      "manifest.json": "sha256-CkUHO3SnWgOgNTZxOjq6SV+6f20MtPRROgmisAkA7RQ=",
+      "styles.css": "sha256-TJ+m8TjNz/azqed2LUGXCmGNw5xbOPpWFgYkbh8sao4="
     },
     "name": "Loom-Scroll",
     "repo": "bigmamachocolate/loom-scroll",
-    "version": "1.0.3"
+    "version": "1.0.4"
+  },
+  "loose-ends": {
+    "files": {
+      "main.js": "sha256-diRu2FHheu/OKFqeH2dNXK7kIfHSzVuOQ41Qj9rtE7E=",
+      "manifest.json": "sha256-HgaWYIHMXphbADKJldfaXvaj4O/+t025PfJ/E0+GTNw=",
+      "styles.css": "sha256-ne3bsTmUn/6Y9+2TXqM7u2ZEvLImEskysu0U/8LoXcM="
+    },
+    "name": "Loose Ends",
+    "repo": "jorritvanderheide/obsidian-loose-ends",
+    "version": "2.3.0"
   },
   "loose-json": {
     "files": {
@@ -55799,13 +55958,13 @@
   },
   "luatikz": {
     "files": {
-      "main.js": "sha256-CrEGi8IwzuUvea2it//fB7yTmwPqCngHtI7uZ7DQrNM=",
-      "manifest.json": "sha256-O3kGFWs8Sitv03ZvjQ93XvqhbWPN21oT/n3crn0YCoU=",
-      "styles.css": "sha256-rJtcFxRgpui3WEKcH5PITZK95Za5tRA1YiX5LFaj2mU="
+      "main.js": "sha256-jS/5f6tR0F5CnfEeOT4tDbg4V2YApkjkGWph5x9s0Uw=",
+      "manifest.json": "sha256-pCoEiLKBPYb+U5u6BNmxXOfLdAlzow70OaZl00vPIJ8=",
+      "styles.css": "sha256-0f6fg2de8eNG9ZkdO7t1LvB41IAPg87CHFs0bBD7+9s="
     },
     "name": "LuaTikZ",
     "repo": "sharbelmarshi/obsidian-LuaTikz-plugin",
-    "version": "1.10.0"
+    "version": "1.11.0"
   },
   "lucanise-vault-assistant": {
     "files": {
@@ -55919,13 +56078,13 @@
   },
   "lumina": {
     "files": {
-      "main.js": "sha256-/B93T2tfcaW3J0RQnXXzIdA3VHYix9h/DpqZ0Fo/VqI=",
-      "manifest.json": "sha256-eMkLK0gKfPh6l94CLTVxcZI2tjKHHIDmw3lz+GmigVM=",
-      "styles.css": "sha256-88NXXleQXC+Ll9YoEoDDw66nF2noyL6oXJfRE+FlxF4="
+      "main.js": "sha256-hf5rPdC1IMRF3+Qnkf0wtDKKS/RwUORCfvgoJQz5p/Y=",
+      "manifest.json": "sha256-oRmy3p5arPBQinMYC25QFhAoLykYeIsiUNQPci/klIQ=",
+      "styles.css": "sha256-B+uN6X+oL+LbnYND61K1ZUR/H9cO7Dv4l7zjwGxh/7g="
     },
     "name": "Lumina",
     "repo": "lumina-apps/obsidian-lumina",
-    "version": "1.6.4"
+    "version": "1.6.5"
   },
   "lumina-gallery": {
     "files": {
@@ -56381,16 +56540,6 @@
     "repo": "makespdf/makespdf-obsidian-plugin",
     "version": "1.4.0"
   },
-  "mamekeynote": {
-    "files": {
-      "main.js": "sha256-oK3UXsmhBJGSf71zKGnw0DJ8VWhbsIszYho3ameVc4M=",
-      "manifest.json": "sha256-XXgKx/TQMqnoCSjYMBQyrGuoiVRTKyaXJmtK1foNgE4=",
-      "styles.css": "sha256-dBjEvRGM5641LwAFnudP1G0gPqlr10BSA8pr6lPJUGU="
-    },
-    "name": "MameKeyNote",
-    "repo": "mamekokwai/MameKeyNote",
-    "version": "0.2.5"
-  },
   "manabi": {
     "files": {
       "main.js": "sha256-QFT3Ps3q8RP6V46TPVa11HYZbweHTKIZrSu7l/ODKEQ=",
@@ -56698,13 +56847,13 @@
   },
   "mapsmith": {
     "files": {
-      "main.js": "sha256-6Sfj3GG+fDD7d350sPKBbBzHxbNdxfXaoPmo7xzRghk=",
-      "manifest.json": "sha256-+gq5OStWVihvuecMyhX3dESQbZJzmpm+ZXzxv5IVdYc=",
+      "main.js": "sha256-+rDtJ+WAIKIbqvayxBbR09Nm9OY6LmHY5vtBcEWvsbY=",
+      "manifest.json": "sha256-CBeCIEMDOrBm3XwQ7ierpzeXnom7JdURPVfI0RNWs/o=",
       "styles.css": "sha256-2eRGm7Tf47sPX1kKxAKqFbfCcGV214PK3h8svC5i6I0="
     },
     "name": "Mapsmith",
     "repo": "wickedcreativesystems/mapsmith",
-    "version": "0.13.2"
+    "version": "0.13.3"
   },
   "mapwise": {
     "files": {
@@ -57487,13 +57636,13 @@
   },
   "marker-highlighter": {
     "files": {
-      "main.js": "sha256-wE51j+f7dT5fryX5iqK8Y+hYypXZHe9t+GpaFADY6mM=",
-      "manifest.json": "sha256-PYMIhjH/CKlO5o1DzBc1EvJOXeSgMzLPPdbzcNIbW40=",
-      "styles.css": "sha256-hYQBCCdUMCebxvZw54ski6ht83qUog7UBEXjYGZ+Tq0="
+      "main.js": "sha256-usWSaoyJ0FnNGB7CKmdxRPqs4tJUHly4UHJS4no+b24=",
+      "manifest.json": "sha256-Hi+nyp1YHOE2QswF2fvndhJc2AcYE9eYZhebNZAXjBY=",
+      "styles.css": "sha256-2TDYMKPF+F3Wxy9tyQ7/NEBclDFdS7xgn1b8XRwKedA="
     },
     "name": "Marker Highlighter",
     "repo": "perisage/obsidian-marker-highlighter",
-    "version": "1.15.1"
+    "version": "1.15.3"
   },
   "market-zh": {
     "files": {
@@ -58012,13 +58161,13 @@
   },
   "math-inline": {
     "files": {
-      "main.js": "sha256-yx69iZ+gBYISnnEqOJ5h07mSPul4dnC2yEvLSCEa+UY=",
-      "manifest.json": "sha256-uSNeXs2DtAET6PHuJOvLb9X9Vtu8eSnb9CU4sl+m+LM=",
+      "main.js": "sha256-9Rws3TicX3KUTvYOLBlC8dLRz/XBV/GheDinyociqzI=",
+      "manifest.json": "sha256-+krzBkKWFrCxxJVLPARjYbV35c/QEJOPvnKGqC0a3zQ=",
       "styles.css": "sha256-C6QpezONpPC7RGWKObOa/+e2MgIE8NCO99YZt1yhOP4="
     },
     "name": "Math Inline",
     "repo": "extrodash/math-inline",
-    "version": "0.2.1"
+    "version": "0.2.2"
   },
   "math-mirror": {
     "files": {
@@ -58236,6 +58385,16 @@
     "name": "MBlog Publish",
     "repo": "kingwrcy/obsidian-mblog",
     "version": "1.0.0"
+  },
+  "mcp-bridge": {
+    "files": {
+      "main.js": "sha256-bP/UPhpWl2K1OMsxuFWZAvpKgzN6wBhOjweC4z2QvNI=",
+      "manifest.json": "sha256-vfPsQCH9Ravlqb+urAnwoeZYMaZA4fZRJZFblHF1Yyw=",
+      "styles.css": "sha256-+GtNxwBOvOkvA1txODkLcEE+XkJYssxzuW3AlEZS9ZQ="
+    },
+    "name": "MCP Bridge",
+    "repo": "hardes11/obsidian-mcp",
+    "version": "0.1.0"
   },
   "mcp-notes-tools": {
     "files": {
@@ -58470,16 +58629,6 @@
     "name": "MD Reader",
     "repo": "mrrepac/obsidian-md-reader",
     "version": "2.1.0"
-  },
-  "md-study-engine": {
-    "files": {
-      "main.js": "sha256-avuyhEpngQHTUK57ZJ6hMWeVyMSStDTJGQIPoXjFYMc=",
-      "manifest.json": "sha256-nHSyg6uQKGHUCsNw9ss0x4sO3cCEpEA8A4ySFWsjt3o=",
-      "styles.css": "sha256-+VbKiyymbl0z7lQ+18puFnw3HwR15tm+3tXPYDHeeyY="
-    },
-    "name": "Mockdown Exams",
-    "repo": "kenanwienberg/obsidian-md-study-engine",
-    "version": "0.4.1-beta.9"
   },
   "md-table-checkboxes": {
     "files": {
@@ -58915,13 +59064,13 @@
   },
   "media-engine": {
     "files": {
-      "main.js": "sha256-3Wh+rJSxPgnBgQcRoTuiGOv3ZJghrDVLcbc7Rx5EjmY=",
-      "manifest.json": "sha256-ZXLcvYAgzJB+MFQIZddXGojswsYEOZBRdwW57Yk3sAA=",
-      "styles.css": "sha256-29d+0mDBSVVR994YVWGL2Qjm2UzTutQlUBDOxKZWYfE="
+      "main.js": "sha256-ybbQ+AeBs4x4Ls3S3rZAz3/1LJIApRPfBZfnXQQjA/A=",
+      "manifest.json": "sha256-gyWxoKMEhqKbJW2tTQJqCw8njihvaRNwUax6lDNL35o=",
+      "styles.css": "sha256-bmFh2dnBuz6XsRPXmKC1XCBeMABSAp31YK2cvZ9M348="
     },
     "name": "Media Engine",
     "repo": "whoisyonaa/media-engine",
-    "version": "1.2.2"
+    "version": "1.2.3"
   },
   "media-extended": {
     "files": {
@@ -59699,13 +59848,13 @@
   },
   "memos-view": {
     "files": {
-      "main.js": "sha256-C+cTcc2lt35h5VPSvU9O2FtHwD3QsOVrB/gnk+2uQsM=",
-      "manifest.json": "sha256-WgDIUYl50Q4I/LEQxHSsodA5pekYuDULKfZNDxpqvZk=",
+      "main.js": "sha256-1SfZIMgsFEvqIucTrMSEPxihKSLclT91MH0zow2xVK4=",
+      "manifest.json": "sha256-UWGE64OtXAqtvNZDV18ojCEYnwYrJVwNOkhgt+Obf8A=",
       "styles.css": "sha256-YzgviQDVvzlUZCxiHWqw3qTRRkqf5DI38IZ6rAZ8uPs="
     },
     "name": "Memos View",
     "repo": "likemuuxi/obsidian-memos-view",
-    "version": "0.5.3"
+    "version": "0.5.5"
   },
   "memvault": {
     "files": {
@@ -59927,13 +60076,13 @@
   },
   "mermaid-beauty": {
     "files": {
-      "main.js": "sha256-bb0zjZwYSc2CnuePJQs+LdBvjQ636GRaVYc28QnGlX4=",
-      "manifest.json": "sha256-IKNN6Vt2M39cH2gniyjJHZjphpznPJQlmJLpyBzX0+4=",
-      "styles.css": "sha256-FT7LwDBeHv/8YPfH8V9ppPZggQXspS/WbOF+dXW/q/s="
+      "main.js": "sha256-v5taacigwJNk/vhVR+7qfbYPbtmPTyh2sQjnXStmscU=",
+      "manifest.json": "sha256-otFR4hZNLudCzJDzeM3ZUIEYokzMuM7/JsN+hrkk6MA=",
+      "styles.css": "sha256-FlwW/Vt3Wf/TV5lpo+WWs7n611tnlOTENfR5YlWF9Fw="
     },
     "name": "Mermaid Beauty",
     "repo": "thechildinus/mermaid-beauty",
-    "version": "1.5.2"
+    "version": "1.6.0"
   },
   "mermaid-block-to-image": {
     "files": {
@@ -60282,13 +60431,13 @@
   },
   "mermaid-scribe": {
     "files": {
-      "main.js": "sha256-Oyi1mveZHYpeEUuzAP36GLaq/6ZEhDG6ZIQYSrI1nfk=",
-      "manifest.json": "sha256-EjezAgHGNqXLGJCMp5yAXYfWxR/mEeQyKduCS/NcYmo=",
+      "main.js": "sha256-Bh+YvTE0qf4OwgCILPIp4aAZpP7UHR8hr0id9eK5Oyw=",
+      "manifest.json": "sha256-Zq1WoDr/wObfrzSp/JFN4CKHXzPWJsavD36MWDzXYgw=",
       "styles.css": "sha256-Uryfxie+DxYEUxRfjs5GfDtOjyNy1g/dY+0onxbCCiQ="
     },
     "name": "Mermaid Scribe",
     "repo": "kulei007/obsidian-mermaid-scribe",
-    "version": "0.0.35"
+    "version": "0.0.36"
   },
   "mermaid-spacing": {
     "files": {
@@ -60629,13 +60778,13 @@
   },
   "mica": {
     "files": {
-      "main.js": "sha256-MCuqzinov/1mJI4bzug6qSEsRQh49zsMz9pDK5tq5Ys=",
-      "manifest.json": "sha256-pe6xrl3eXtSxtYoi805zckhmBamP1tyCiufWDN8vASg=",
-      "styles.css": "sha256-phQx+J+O+i5XSe3tl6+WmlwoXcK9jorMnR05K/jDLeM="
+      "main.js": "sha256-EolHz+YBjSbIu+9lz/lXFBnyf/dApUDfj3t9KRKmuyI=",
+      "manifest.json": "sha256-u6Qv8EckJ+JWFT6TtFiHdgAv+hM56NiN0GJZ+eMCMp4=",
+      "styles.css": "sha256-OqJZcebRGqqFcj0pbSY3GM/wZ7o+wC2EKSn2tB3NBUE="
     },
     "name": "Mica",
     "repo": "devguyrash/mica",
-    "version": "0.4.1"
+    "version": "0.4.6"
   },
   "mica-webp-optimizer": {
     "files": {
@@ -60824,23 +60973,23 @@
   },
   "mind-map-embed": {
     "files": {
-      "main.js": "sha256-kCVDKCyHUkP9c9s2g5APosj7jw7GxFUR+PzZZ/EIrgY=",
-      "manifest.json": "sha256-rPdzE4GyfMTR9k8HHdOrPfEELFKqa0UOXb7SUx1ii+Q=",
+      "main.js": "sha256-n5NRS9XfkJoYYz91Tg8bwQ0B5WtALcf6ZiNG/Lm3bkE=",
+      "manifest.json": "sha256-UHFUS+kDO7rwAaPvZJsGhd9kG31d9Gn0BhWC3wydj+o=",
       "styles.css": "sha256-tfB11SMDEKCOVCV57W4BFkqWbpxfv57WtaGCVdXhn4U="
     },
     "name": "Mind Map Embed",
     "repo": "automaton-revenue/mind-map-embed",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "mind-outline": {
     "files": {
-      "main.js": "sha256-cXwt2unMKN3H2TaiwKhb721dCynvPy+kWds+a6ez/QI=",
-      "manifest.json": "sha256-3LAcq7XIu7swbU/mv/9+IOpDcP3MnZi7DDqjBI9I/28=",
+      "main.js": "sha256-W3DDCgfNeKgSPAFt9qGrcPMkpInjqVkONTck88vXV5Q=",
+      "manifest.json": "sha256-nUEOHMGghpApF422Uk3mYhobeNb9ShiOaA2x3WMD26I=",
       "styles.css": "sha256-MgQCa/v2EeEhOgcf4p7olRzra9+WKaDd+MTY3+9ZRj8="
     },
     "name": "Mind Outline",
     "repo": "rockdork/mind-outline",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "mind-tree": {
     "files": {
@@ -60931,6 +61080,16 @@
     "name": "Mindful Focus",
     "repo": "nooshinjava/obsidian-mindful-focus",
     "version": "2.0.1"
+  },
+  "mindgraph": {
+    "files": {
+      "main.js": "sha256-gSRK1XE0WPIXWbqIIHcJUkOvZAugCPOnHOateNI1m5U=",
+      "manifest.json": "sha256-xACLJhlXJykHHFtdjyMWd9Y4E7Oj18kFNm+TMrjLjXM=",
+      "styles.css": "sha256-79qgO/s7QgXbKvgI/t9igXaajvD60u4cnqtpZcB+bo4="
+    },
+    "name": "MindGraph",
+    "repo": "shuruheel/mindgraph-obsidian",
+    "version": "0.2.2"
   },
   "mindmap": {
     "files": {
@@ -61172,13 +61331,13 @@
   },
   "mini-world-map": {
     "files": {
-      "main.js": "sha256-qExcvLsZOL8+cdKSGIEYiSX+Rwl2avoCGKlaSQ0Gho8=",
-      "manifest.json": "sha256-GF7Y/az6Y7lqG8q2LB1YfLaTST014zyoQfR1pG74fBU=",
-      "styles.css": "sha256-6VEVC1nLx0DxZfA4eh/w1Ecyy07BG7klt6IS6iiJkGk="
+      "main.js": "sha256-2Gw+yrXpe6ii5KEerGbYlLTCZsWAuSgD/feXLUlQ27w=",
+      "manifest.json": "sha256-L2jfQRRxxjhbi25CEjennhRdmXSEukg9w6yE1ZCs/Fk=",
+      "styles.css": "sha256-SHK9JNZfI7hotevVX9S4lWL/OxS36gDoz1SnZX7V5Is="
     },
     "name": "Mini World Map",
     "repo": "miro0o/miniWorldMap",
-    "version": "0.5.3"
+    "version": "0.5.4"
   },
   "minidoro": {
     "files": {
@@ -61241,13 +61400,13 @@
   },
   "minimalism-ui": {
     "files": {
-      "main.js": "sha256-Lqoz1xVFzIvE0hIMd1R14Fm08Z1pONxzGYFfZnBwsds=",
-      "manifest.json": "sha256-8pUdgjPGISojBJDsxavpmsaGTQNslUhyDUqe3bMxuTE=",
-      "styles.css": "sha256-KsHd5g9FERKaEhi6J6f0MD0Kw4VA5xgsX9Uzzc5xlr0="
+      "main.js": "sha256-H73gb0ivtBuvO94SFMIGNo11g0+8Z/PYOi72euppgSU=",
+      "manifest.json": "sha256-0i33+7bm9e66JUihFyvvAfKcLbXnd8EPhwAKa8rpOU4=",
+      "styles.css": "sha256-j596jSTDR+Wla5b/74X3DwVEbtl7XRSpg79QkpyO44U="
     },
     "name": "Minimalism UI",
     "repo": "tcyeee/obsidian-minimalism-ui",
-    "version": "1.3.34"
+    "version": "1.3.35"
   },
   "minimap": {
     "files": {
@@ -61689,6 +61848,16 @@
     "repo": "nnyj/obsidian-mobile-tab-bar",
     "version": "1.0.2"
   },
+  "mobile-tab-switch": {
+    "files": {
+      "main.js": "sha256-PZhtT2zLqZdqSOISZ8qDgbFus+hksvwYNDQUjVhbFL4=",
+      "manifest.json": "sha256-YkjTz1iSrw+N3aJRxr+nCiQwheT0gKR189sObrqYpzc=",
+      "styles.css": "sha256-7SRO336YrqB0dGgdPB3U3+CB0So6Eaa+K2swtgcP/AA="
+    },
+    "name": "Mobile Tab Switch",
+    "repo": "dnarts/mobile-tab-switch",
+    "version": "1.1.0"
+  },
   "mobile-toolbar-utilities": {
     "files": {
       "main.js": "sha256-LaJjWlIEd0xfLDk5q6GHv2Ekpn16UpDBSkfCQcDM2SE=",
@@ -61956,13 +62125,13 @@
   },
   "molbio": {
     "files": {
-      "main.js": "sha256-4a9c8M2l+m7P+PXZGBDRf0A5RLkZZMjjV4L2Q3lmSXE=",
-      "manifest.json": "sha256-jYfMBFeb84eYO4wTGoCj3js/6Tgynhj+q0v1/ElX9Uo=",
-      "styles.css": "sha256-y5Vpjv1TxmK3Srdu6WDJNyT+2sZ/m/oFVi8rQzrX+i4="
+      "main.js": "sha256-ypNhM9mblr7z2OewoupuYjhYplSklfcrAlns0k3JOis=",
+      "manifest.json": "sha256-ZtRVi4baVWTGNNZgMeNdYzYa3aocUrWUL3CEiCOR0Dk=",
+      "styles.css": "sha256-cWksuD3GGYnU2pCMrratMOPtSO9GoHU4dwLgxtrd168="
     },
     "name": "MolBio",
     "repo": "jvogan/obsidian-molbio",
-    "version": "0.1.4"
+    "version": "0.1.5"
   },
   "molren": {
     "files": {
@@ -62026,13 +62195,13 @@
   },
   "momo": {
     "files": {
-      "main.js": "sha256-U6dHhPYi+VkrLrVtWX3znrbIQ6Z5bSv3qGlYBQUbk58=",
-      "manifest.json": "sha256-BC3U/kOB1FSWS8wkzvWTHGi73nTqW2SESRjo8h1d7fI=",
-      "styles.css": "sha256-xF0QX5WZqs4BA7vt6VjrVKDtOpeCvhG7FrMkxXw+NxA="
+      "main.js": "sha256-1boWQzQnyCVXtqmJs8EacsahvWcslgU3XvK4YLmF48k=",
+      "manifest.json": "sha256-8RWlh5qVN7u3ZhBsMH2WUI1GCG0a9yOrdxKsw6Kh+vk=",
+      "styles.css": "sha256-rTNx2LWhrzZabiSLEUjN16D+1/kipGYBTjNWnMVo9J0="
     },
     "name": "Momo",
     "repo": "iamxiaobing47/Momo",
-    "version": "1.2.0"
+    "version": "2.0.0"
   },
   "momoan-todo": {
     "files": {
@@ -63022,13 +63191,13 @@
   },
   "multi-window": {
     "files": {
-      "main.js": "sha256-H1B8HscG2QVDLQz6UbUubU98Vz5aLs0Vbt3A38Ad2qs=",
-      "manifest.json": "sha256-HQrj1r3nnBERT0l6EawyoMklOMoSZ6yb3zwb4ZoUf0w=",
-      "styles.css": "sha256-G4qh+GIgv47VMN6eOJvc3WThJ9zatyqXGlAxc8aST24="
+      "main.js": "sha256-QdIkbZUELpJKoUW9zjk+j+WbyBu3ycp6Y2C9lF+dbA0=",
+      "manifest.json": "sha256-FJEIsuTladhKDF2yqGFjNlC7F/Vrd9Kye6qp6l5mjUk=",
+      "styles.css": "sha256-uYnE3lFDgTegfS26+IoGg16lz540Vn0OZWocxjpScoE="
     },
     "name": "Multi Window",
     "repo": "drivera0/obsidian-multi-window",
-    "version": "0.10.0"
+    "version": "0.23.0"
   },
   "multidim-virtual-folders": {
     "files": {
@@ -63249,13 +63418,13 @@
   },
   "music-practice": {
     "files": {
-      "main.js": "sha256-ooYBb1u7OybLvVm2zt+NjO2IwT0PkKXJWcKWufyt0d4=",
-      "manifest.json": "sha256-kzTP+YeGGRHVXQyhfSlzOghJn0+dJR7cbLD8CkKYn8s=",
-      "styles.css": "sha256-EfdTeAa1803mzoolRfnmBl1FQbOLOGiVhaMF2urFAzw="
+      "main.js": "sha256-0ii5omAQhsv5nS/l6tm3swG8pFwT3YaBPf0Gmvv1ess=",
+      "manifest.json": "sha256-mxCqN8T+4t60Hw5PJW6k1KVgne5mogpoat6iJ35DEzw=",
+      "styles.css": "sha256-aY466LdmRA9kUcowd/OqBh62mgAaFWgC4zWLrpGJWFo="
     },
     "name": "Music Practice",
     "repo": "dsebastien/obsidian-music-practice",
-    "version": "0.30.2"
+    "version": "0.31.1"
   },
   "music-search": {
     "files": {
@@ -63366,13 +63535,13 @@
   },
   "my-life-calendar": {
     "files": {
-      "main.js": "sha256-PI3ml8Bap63+iO8hXv+iWGZqJ39sKqb+T+dmH/0BtJk=",
-      "manifest.json": "sha256-m1VAbUKpjAnd30Nx0TldoKp9D2rjOpnFLQQaPCDknyw=",
-      "styles.css": "sha256-2Lx9V15lnln6hC167Ka7o+hdz1mz7dU/knlr1+3KQhQ="
+      "main.js": "sha256-AMgRGccrkQbifGG7+kUnISCdFkFY3z/xEivWumExqDY=",
+      "manifest.json": "sha256-8WZPVNQs4ncs5FAiRPCSefOgjReuyJA2bM/tkn6qrkI=",
+      "styles.css": "sha256-olmm5F+F6QcuOasmnJ8oV56oA4CnNa+eddSVRwRk8u4="
     },
     "name": "My Life Calendar",
     "repo": "preval85/obsidian-life-calendar",
-    "version": "1.7.1"
+    "version": "1.9.0"
   },
   "my-menu": {
     "files": {
@@ -63541,6 +63710,16 @@
     "name": "Mycel",
     "repo": "johnnyjack123/mycel",
     "version": "1.1.1"
+  },
+  "mycrypt": {
+    "files": {
+      "main.js": "sha256-mTGbpnz4lE1BnUee0xGuUYsKvBv/IsSWrhNn/c/HcCY=",
+      "manifest.json": "sha256-MLv/KWeKxcUf6fxf1P8dU8TOExkkWir8xPJQL3ELi7w=",
+      "styles.css": "sha256-Tx8omrA4w7RnkGK7JKqS4cOsolUFqzZEPyJ5G18RZOQ="
+    },
+    "name": "MyCrypt",
+    "repo": "zhiyzheng/MyCrypt",
+    "version": "1.5.2"
   },
   "myhistory": {
     "files": {
@@ -63859,16 +64038,6 @@
     "name": "Native File Copy",
     "repo": "javatoai/obsidian-native-file-copy",
     "version": "0.1.0"
-  },
-  "native-file-drag": {
-    "files": {
-      "main.js": "sha256-I88pCQ/ydkGwG9lay6HkKB7zHcPS2Jk51+g3WZt1t44=",
-      "manifest.json": "sha256-/tb3TGVugYBvTRRc5m5GKsbZz778tu7f7mHYNByEe2A=",
-      "styles.css": "sha256-WZe+/aSvuH7dBOBZzgr4+bOUx8m0rwAfpZsm+h59dis="
-    },
-    "name": "Native File Drag",
-    "repo": "crisxuan/native-file-drag",
-    "version": "0.3.0"
   },
   "native-git-bridge": {
     "files": {
@@ -64604,6 +64773,16 @@
     "repo": "fivol/netwik-obsidian",
     "version": "1.0.3"
   },
+  "neural-brain-graph": {
+    "files": {
+      "main.js": "sha256-SLW7N3SAck892N5FOoIJj0sZBVRbD0vHBXZ9eQVVADE=",
+      "manifest.json": "sha256-Ph9MX0n/flqXPIY8x1UIDHOas0SB5E7kR6X2euuLMR0=",
+      "styles.css": "sha256-88AZhqfX5W7iKTRYBL+lno2Tiw8JmrsERz3GfGbPoa4="
+    },
+    "name": "Neural Brain Atlas",
+    "repo": "malonginshanghai/obsidian-neural-brain-atlas",
+    "version": "1.2.0"
+  },
   "neural-composer": {
     "files": {
       "main.js": "sha256-W41Rm88xnPMacAcxL0Ru394JIiqN+xeBLGjL6dWXRWs=",
@@ -64907,13 +65086,13 @@
   },
   "nextcloud-sync": {
     "files": {
-      "main.js": "sha256-Ig4KMZ7r9ZANXpqhVfsFLgHOEcB+VfZ1d3EIHWEBbuQ=",
-      "manifest.json": "sha256-pbFj6o/hGs1jX/Rh9Up167RRbr+l27jbYpm317ekDno=",
+      "main.js": "sha256-ChnKO/OmKeOws61omQiCJT9jN8P93eA/bOEsNHR0oK4=",
+      "manifest.json": "sha256-/HbYbO71DoBUug2M7Kl/+XindWbHyhvHejWyB4KAfX0=",
       "styles.css": "sha256-AI5y06XJcxgBj8IZ1PUrEn0XRVVeEL6boiO1E/prc1U="
     },
     "name": "Nextcloud Sync",
     "repo": "siosig/obsidian-nextcloudsync",
-    "version": "1.0.19"
+    "version": "1.0.20"
   },
   "nextcloud-sync-yanc": {
     "files": {
@@ -65388,13 +65567,13 @@
   },
   "nodra": {
     "files": {
-      "main.js": "sha256-qnSe3g91JmIHDOw6Tj9ZNcclGzCMajjIWWblK6dHCAA=",
-      "manifest.json": "sha256-FlWms0pce2rZt+ZfyNWBffRi/loBUsCe7TTqXwRe2Hk=",
+      "main.js": "sha256-ktV0iK7RfnOSHMZaXBeT5PIuCI1kZuzmnLTVigqXox4=",
+      "manifest.json": "sha256-eRi+u0nM6EabrerABWjlOFiJz/NmuuI0mw/Xp8O17zE=",
       "styles.css": "sha256-pB9f1kFVRyZ6EDi2IAayXZD0gndn3y5X7dGlJvJVm8E="
     },
     "name": "Nodra",
     "repo": "tomaquet18/nodra-obsidian",
-    "version": "0.8.7"
+    "version": "0.8.8"
   },
   "nodte-translator": {
     "files": {
@@ -65822,13 +66001,13 @@
   },
   "note-cli": {
     "files": {
-      "main.js": "sha256-XQ/1r3LI4HyS8xxO+GbqvXypavPbgelxc0JKeg6gq/0=",
-      "manifest.json": "sha256-AxN5OMJcvYn/BovTytAbH77h/v8KnmCDpaJeRwxwFTM=",
+      "main.js": "sha256-yfiogTk4B6W4OI9d1Zxeh4BugctWRfQRprSbf4ijN8k=",
+      "manifest.json": "sha256-cKp5WoFnvd1JEn4WeSg5/qI2tyAGjwK4j3HVc8j7ujE=",
       "styles.css": "sha256-uLN8dqVvNDiBM7MFgK8yY/1AcZ1WAjBXE8F28HKca6g="
     },
     "name": "Neurodian",
     "repo": "matthew-pot/neurodian",
-    "version": "2.68.0"
+    "version": "2.69.1"
   },
   "note-codes": {
     "files": {
@@ -67065,13 +67244,13 @@
   },
   "notelibrary-kb-sync": {
     "files": {
-      "main.js": "sha256-EjynVA4psJ6Nqnf7hfsBO0RH4AETxoRxIqmze2HUsj0=",
-      "manifest.json": "sha256-kGaXCaPWZcfYLhHkne8mpXfq45D473dej1KGI7o1LEI=",
+      "main.js": "sha256-UfDce1Gx5GO7KRTGbAVHHv8H0PGGtYPu3ACEGKbqUA0=",
+      "manifest.json": "sha256-U5KRT3FsQ4EKmWklNTJHkGA3l5A/KOn/gS2FcRtjJZ4=",
       "styles.css": "sha256-xHhmLeLcwId31ApT1EUDl3yx7ovDdDKQWm9OaNoWE0w="
     },
     "name": "NoteLibrary KB Sync",
     "repo": "finfantasyx/notelibrary-kb-sync",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "noteline": {
     "files": {
@@ -69070,13 +69249,13 @@
   },
   "obsidian-custom-attachment-location": {
     "files": {
-      "main.js": "sha256-P4VbWzYrfZP2drRst3LPr5w8FBo5pOuzl8liVK3E3qE=",
-      "manifest.json": "sha256-yGb5EDR/cFipYxSvKkScDycLoC2nufHYYu05jtZAnew=",
+      "main.js": "sha256-/r5ouAZTFjFgT4Y499b1a8PYgTX3G2mImw3t716y5Zw=",
+      "manifest.json": "sha256-6jHtzcPYKQo49cSA4BKCAWhG2BMZ4EndydpkWQKxVck=",
       "styles.css": "sha256-JeG5KeWzAStfOcmdaml82Sz67WJkCqRZQ+f2GguVznU="
     },
     "name": "Custom Attachment Location",
     "repo": "mnaoumov/obsidian-custom-attachment-location",
-    "version": "17.6.0"
+    "version": "17.6.1"
   },
   "obsidian-custom-file-extensions-plugin": {
     "files": {
@@ -69652,13 +69831,13 @@
   },
   "obsidian-git": {
     "files": {
-      "main.js": "sha256-lVE0LFn66uO5uZEifly89sPjvI3bj2V2+1TJYDr1fXQ=",
-      "manifest.json": "sha256-XgCpaTu41bjU+PFvhhkv3/gst5+GLbNGFeWdH+K8sGk=",
-      "styles.css": "sha256-DP0tJQzpeyibxXzVjevO70qqjdaacayabWv5sFNi6B0="
+      "main.js": "sha256-UlTrAOA0C8UQQOw12QvbtWsKg40y0Qe9JZyp1qic79c=",
+      "manifest.json": "sha256-eyrRjL134Ze5g+ZDodhQUu2DHmciWYBaZdZG81dI4uM=",
+      "styles.css": "sha256-+6XViRWwNPmhZmLHXr6o7h3xuh1EQa8LAimB1ZgnuzY="
     },
     "name": "Git",
     "repo": "vinzent03/obsidian-git",
-    "version": "2.44.0"
+    "version": "2.45.0"
   },
   "obsidian-gitlab-issues": {
     "files": {
@@ -70027,13 +70206,13 @@
   },
   "obsidian-jira-issue": {
     "files": {
-      "main.js": "sha256-aStigFBItJG4+S/gK7mXp/KiItJvc1y6zf2sfu7MSyg=",
-      "manifest.json": "sha256-Et5K6HeqPrb5B91rcsLgGfXgJwg3MhBazECJcwC/0Oc=",
+      "main.js": "sha256-UsqVt/xqbaLpWAvQJYeJ0l/NbDwaUIEWDCBkf7VuzPk=",
+      "manifest.json": "sha256-DYmpgUMWQlXd2eSbNnTB2RVpdghGIb2NkrHVEqHWz9U=",
       "styles.css": "sha256-7Dj6IbDbk83Bss0l945qCNNmNtBidGpLb4tatrHKgyk="
     },
     "name": "Jira Issue",
     "repo": "obsidian-jira-plugin/obsidian-jira-issue",
-    "version": "2.4.0"
+    "version": "2.4.1"
   },
   "obsidian-journey-plugin": {
     "files": {
@@ -70423,13 +70602,13 @@
   },
   "obsidian-memos": {
     "files": {
-      "main.js": "sha256-Lf5gBRuqTo5LZf5xJnWmqh1T7lpP00kPy6Ohr6u+5uQ=",
-      "manifest.json": "sha256-pTgNoDkZlRLZCJqDoegD1U6S/1CtRyCiMOglqi97jcA=",
-      "styles.css": "sha256-KjneG9KeS+KwDfIrx4DYYah3b/xZAeB4EFUdsJFF4jE="
+      "main.js": "sha256-Cq3mbgv6FXcwkFcTkPJrtb30KQnNwBWtDfmqF06/5j4=",
+      "manifest.json": "sha256-GmSTqm/tqLvud5GNcbYsSiOsZZNjVj+CRoo9znCIMtQ=",
+      "styles.css": "sha256-gkRMPshYVAeVl1nWZuqeunEw5npWu2L+pmY8SxtUqJY="
     },
     "name": "Thino",
     "repo": "quorafind/Obsidian-Thino",
-    "version": "4.0.2"
+    "version": "4.1.0"
   },
   "obsidian-meta-bind-plugin": {
     "files": {
@@ -70646,13 +70825,13 @@
   },
   "obsidian-outliner": {
     "files": {
-      "main.js": "sha256-nWcOzgxzE7wZCTp+//5CSqK6S+zi4rmxPyaU8VNi+Y8=",
-      "manifest.json": "sha256-ZtO4A34OkUY0jrkH0Xs+4kQf0N6Aj4NfyXVV32FeX8E=",
+      "main.js": "sha256-+0dUOV2CoFTVTiqu6WETdlXLeFcidentZm/GcQ3cbjk=",
+      "manifest.json": "sha256-MExkEp/gJeONk+OUmQO19aoGDM8fZHeQo1tJo76NKfI=",
       "styles.css": "sha256-Vyjm1/rXfEwvOcSrlEg+emBJA1FgThMX/1C06buMSJc="
     },
     "name": "Outliner",
     "repo": "vslinko/obsidian-outliner",
-    "version": "4.16.4"
+    "version": "4.16.5"
   },
   "obsidian-overdue": {
     "files": {
@@ -71879,13 +72058,13 @@
   },
   "obsidian-view-mode-by-frontmatter": {
     "files": {
-      "main.js": "sha256-I9gh6vV9jiihOVEy7ZpSWOQ4bD6O2fMWHwhuFluxEtQ=",
-      "manifest.json": "sha256-B0hZho7Q4POin8OLYBe9HpsLNpZITjReFQxN3uqwmec=",
+      "main.js": "sha256-pa0npmToSSLt5/h2DlwvNvx3xAABSyM5S01CVSQ9Kaw=",
+      "manifest.json": "sha256-mI7Iwa8xznqMbhPgL1vtbhJrFT+MKOMqCFtOH9+NKjE=",
       "styles.css": "sha256-M7u3fl1PvMkytaFuxpcw4quONKW9y+qW+l/V0VWStSs="
     },
     "name": "Force note view mode",
     "repo": "bwydoogh/obsidian-force-view-mode-of-note",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "obsidian-vim-multibyte-char-search": {
     "files": {
@@ -71955,12 +72134,12 @@
   },
   "obsidian-weread-plugin": {
     "files": {
-      "main.js": "sha256-O/toxJe9GJzOl6PRrLbLRgjEaSWUMa9MbFx7U20409Q=",
-      "manifest.json": "sha256-qklbeZFUxPzBCWL3ig2Kh97ot78Nx7+YTODDZAdMS0U="
+      "main.js": "sha256-JHJKH0MdysvuopkLT6kGlqBBcFFr3sP+ppnPVnPvVQI=",
+      "manifest.json": "sha256-RcyLltb0SUp2a6ZykOGq2Qi28N7Yb/DM25gU7umOFuk="
     },
     "name": "Weread",
     "repo": "zhaohongxuan/obsidian-weread-plugin",
-    "version": "3.7.0"
+    "version": "3.7.1"
   },
   "obsidian-wikipedia": {
     "files": {
@@ -72246,16 +72425,6 @@
     "name": "Oppsyncer",
     "repo": "lownamlee/Oppsyncer",
     "version": "0.3.0"
-  },
-  "obsyncian": {
-    "files": {
-      "main.js": "sha256-knR37bwUzeh8PCDbwGL/lSaoeyYtrsUGOuIIGfflvmk=",
-      "manifest.json": "sha256-uotWsIIHlTErCk9A3gnzdQvnmvpmCAsD1Ch5PtMa0L0=",
-      "styles.css": "sha256-nGu3EKp4aCtSw83RK4uOCbD0S/GNo9wsEQkTZz2YpTY="
-    },
-    "name": "Syncian",
-    "repo": "aabulkhairov/obsyncian",
-    "version": "1.0.52"
   },
   "obtion": {
     "files": {
@@ -73047,6 +73216,16 @@
     "repo": "jeffsteinbok/obsidian-onedrive",
     "version": "2.2.0"
   },
+  "onedrive-vault-sync": {
+    "files": {
+      "main.js": "sha256-5Pg1Kx/mMTc6rFBTT4XZNMAsHBRoTRqD0h9gelAihZ0=",
+      "manifest.json": "sha256-KYpHamGrEu5P25iYNTDeulj6DQklJCr7MsBWxLgd5UE=",
+      "styles.css": "sha256-iYBPnSBEggIN5NzAxaWw9SOYBXEaVK/Uh1UQEabs29U="
+    },
+    "name": "OneDrive Vault Sync",
+    "repo": "myplugin/obsidian-onedrive-sync",
+    "version": "0.6.34"
+  },
   "onegayi-smart-tagger": {
     "files": {
       "main.js": "sha256-s/srcmRGpYW0nPfAxau61r382A7HW0GTlzwM7bRANCo=",
@@ -73059,13 +73238,13 @@
   },
   "oneline": {
     "files": {
-      "main.js": "sha256-Ms1cKhjgYmA03neS0jz27fMahT6zBrYQSgVP6lzts0w=",
-      "manifest.json": "sha256-BaWCjUzHtzkhfOCHtxrnuZt9OjqPQvTebKll3PMgsG4=",
+      "main.js": "sha256-Ml7eAqmbYZ5U4KjQeDDsEg+tQjgfXbLxQjpNnGvRk/g=",
+      "manifest.json": "sha256-9yi0UoeFzUtf0tCGTp+KBZkSxu0USDwtWP4qXxqV4F8=",
       "styles.css": "sha256-pfWl3e7KKbmGRN+S5nKkA3xfHD/qzGI+VsnmCRi6LpA="
     },
     "name": "OneLine",
     "repo": "phangky/obsidian-oneline",
-    "version": "0.2.2"
+    "version": "0.3.0"
   },
   "onenote-ferry": {
     "files": {
@@ -73119,13 +73298,13 @@
   },
   "onenote-style": {
     "files": {
-      "main.js": "sha256-YLvXlGGm7VVmnFzwqvActvLgaiXK2bh0Q7B3mHGGI9s=",
-      "manifest.json": "sha256-nZZMPtcov2Y04ZJrAv3VEcBM7EUjNcZfu81aZprgQYQ=",
-      "styles.css": "sha256-ijIEfqlqWu2Uuzkq+8QDj7MO2dL6t/9tyDqp30jhtNI="
+      "main.js": "sha256-zIref20Hx0+KdjUh/RbbB86sIyrzadtE1QhdZBZaO98=",
+      "manifest.json": "sha256-jnrW/kNeP2dau4JXxgnDw2FBqZvyQDT8KqUs2UE58po=",
+      "styles.css": "sha256-AUujH3QUFnXbgIeH0tWzyZXFqC2dJpiwKju1Z9FbSNg="
     },
     "name": "Ribbon Toolbar Office Style",
     "repo": "sundowna/obsidian-onenote-style",
-    "version": "2.4.6"
+    "version": "2.5.1"
   },
   "onlyworlds-builder": {
     "files": {
@@ -73585,13 +73764,22 @@
   },
   "open-or-create-file-command": {
     "files": {
-      "main.js": "sha256-bUcvVgyG66E9ZXQk2ZVflHjS6xsHWVqeZ5JV7EmTUYE=",
-      "manifest.json": "sha256-rndnI2GJ1rzJzasjTYwefIi31zSqV915yZTEdt226EM=",
+      "main.js": "sha256-FtLP7pj3Q6lN3nbMx++H/hox7QT8tqppJpmrOj2YdxU=",
+      "manifest.json": "sha256-wDq/qmxeZBebPViQApkBTO6B4jjUEOp0c/epDQcWiXc=",
       "styles.css": "sha256-8HfjltFoG1TvR2vWdgLLjWDRB26eHWAlC2h0YYglKPI="
     },
     "name": "Open or Create File",
     "repo": "iparips/open-or-create-file-obsidian-plugin",
-    "version": "0.5.6"
+    "version": "0.5.7"
+  },
+  "open-pdf-external": {
+    "files": {
+      "main.js": "sha256-4xy1dnEUbyAIi83cx5Rf2MEfkQvYdCcOGHEG78+5N6c=",
+      "manifest.json": "sha256-qAC3lM4U+5U5j2MFGzWmwVtvyaLAOeYR3p5EWvYFVYY="
+    },
+    "name": "Open PDF in Default App",
+    "repo": "sjeon87/obsidian-open-pdf-external",
+    "version": "1.0.4"
   },
   "open-plugin-settings": {
     "files": {
@@ -73978,12 +74166,12 @@
   "opentodo": {
     "files": {
       "main.js": "sha256-7no2tyiws2xe++3KvVFZSQr24j/bjLKvkAJRZA4FtxI=",
-      "manifest.json": "sha256-9iVdUZ/xNRBRKuJ2i5qzB5+Rh1y3GHV4vAVwXAgL5sI=",
+      "manifest.json": "sha256-UZmQEate8Hbigno1ZseQDS3/OodNGZBluhq25seYv6M=",
       "styles.css": "sha256-FbwNP0bd5iXP0WvlNa8EKILjK7y6erevXhxrI5Cx734="
     },
     "name": "OpenTodo",
     "repo": "opentodoapp/obsidian-opentodo",
-    "version": "1.22.2"
+    "version": "1.23.1"
   },
   "opentodo-shortcodes": {
     "files": {
@@ -75344,6 +75532,16 @@
     "repo": "milubxaq/obsidian-pangu-cn",
     "version": "1.0.1"
   },
+  "pano-design-references": {
+    "files": {
+      "main.js": "sha256-kDWPUQ4J6P1VRN2opN3nCHWCsnnPI3vVygl8sXms8iM=",
+      "manifest.json": "sha256-JdA9L/BIKy/Mi6DDfT9lldrh/4BmLFoLwmxN2EumhpU=",
+      "styles.css": "sha256-+KBVvJ87/IYRwJvto7T5wo5dRAaEhRAEMGbR+wgfL1s="
+    },
+    "name": "PANO Design References",
+    "repo": "huseyingayiran/pano-obsidian",
+    "version": "1.0.0"
+  },
   "pantalytics": {
     "files": {
       "main.js": "sha256-iJydrxOBShKfrtXovSNwuSs/hTuqdpOHG7hT4RQ05JM=",
@@ -75496,13 +75694,13 @@
   },
   "paper-plus": {
     "files": {
-      "main.js": "sha256-o9sWldszh7hAWlGalMUsjJiANEh0nGPRFAhecYOFINU=",
-      "manifest.json": "sha256-k9mqrgURgoWjfg1QIx+UkSBgB6qLQsJaFyUjoG0FEMw=",
+      "main.js": "sha256-uMIvfvB6AoOoTasXkogsxFuqMSqL6YJfRRr9iqghBdw=",
+      "manifest.json": "sha256-2DqR4SDvvmXY7pinkRZXCtw4YBBuWycP/DlBSbcr/nQ=",
       "styles.css": "sha256-kcjXi13IzmwWop3ScXMRUX281Nb/5PierEWCTMQEqe4="
     },
     "name": "Paper+",
     "repo": "duoan/obsidian-paper-plus",
-    "version": "1.2.0"
+    "version": "1.2.1"
   },
   "paper-reader": {
     "files": {
@@ -75585,13 +75783,13 @@
   },
   "paperforge": {
     "files": {
-      "main.js": "sha256-cPIifH7+QyvMf1tD1l7FvMDpHbe//5a53SKjVDUAoGA=",
-      "manifest.json": "sha256-lCgEboBdX9wjoLuE4BTFqYxZtI7du3ujcFnWZm8ezsM=",
-      "styles.css": "sha256-IelW/5YkVZW/1kyCUS1LBjna4U9H1nbwv0O9wJA1kuI="
+      "main.js": "sha256-uJWp0ieNYA2bdFNHWAKzA0Bwlw8VRwdIFn8VLAqU9Ls=",
+      "manifest.json": "sha256-YwKtmXQqewsXtMfz7qK3wWcS9ZZCpI+l7N2eWIiz9Ck=",
+      "styles.css": "sha256-FXN3ozgfPn5/4WIFPZ6oa1d9zHp1oUVxMkV8AtUX/rg="
     },
     "name": "PaperForge",
     "repo": "lllin000/PaperForge",
-    "version": "2.0.37"
+    "version": "2.0.39"
   },
   "paperish-presentation": {
     "files": {
@@ -75934,12 +76132,12 @@
   "parleyport": {
     "files": {
       "main.js": "sha256-1957bR8Y9qyqC+0LMiCqVgsugCw1XPFdc3IovTF4RHA=",
-      "manifest.json": "sha256-iT89IF4pJ4aS1uJ6gkQJ9WYdWONniy2KsC6iKtpCThc=",
+      "manifest.json": "sha256-wysQf2dEp18xhV1GiyTvDMoV7yq0nPQS4D9hDfKI3TI=",
       "styles.css": "sha256-HLxlcrMKRygA5IdKGwQaT2/xmu2+s6JcWdcoBPdoZsU="
     },
     "name": "ParleyPort",
     "repo": "junkerderprovinz/parleyport",
-    "version": "1.5.4"
+    "version": "1.5.5"
   },
   "parsi-docx-exporter": {
     "files": {
@@ -76115,6 +76313,16 @@
     "name": "Paste ASCII Table",
     "repo": "arkounay/obsidian-paste-ascii-table",
     "version": "1.1.0"
+  },
+  "paste-doctor": {
+    "files": {
+      "main.js": "sha256-ekTUfoK5i/zuk/7vSD1+znIcDaP9MpDLgShEesgpIV0=",
+      "manifest.json": "sha256-8GLX791ETrxE1rQs6YpHWY42oPZf/D4SZaitN5OqFYE=",
+      "styles.css": "sha256-DxiimnYbm44GIZMQ7S7qGp2WgtGUKguyMeiol46pGwA="
+    },
+    "name": "Paste Doctor",
+    "repo": "taigakoizumi/paste-doctor",
+    "version": "1.0.0"
   },
   "paste-for-research-bridge": {
     "files": {
@@ -76334,12 +76542,12 @@
   "pathfinder-session": {
     "files": {
       "main.js": "sha256-O2HdfaIhtaY9p66KYTlehH6nQhNY4DLRUgFgaK0Q8bw=",
-      "manifest.json": "sha256-c57uwOJQS+Q2EoG+0Fno1mPLdVLTVDZkRMLPUVOanw0=",
+      "manifest.json": "sha256-TTxunHsuuzOMoflDdpjEg+jpE1wc5cNiGPX69LHnsEM=",
       "styles.css": "sha256-N6gBQ0aJjRhEqM+tpSkbKrtJRzhtM351ssOwWEUNdaM="
     },
     "name": "Pathfinder Session",
     "repo": "mustafmst/pathfinder-session-obsidian",
-    "version": "0.3.1"
+    "version": "0.3.2"
   },
   "pathlinker": {
     "files": {
@@ -76639,13 +76847,13 @@
   },
   "pdf-pager-hz": {
     "files": {
-      "main.js": "sha256-UP+eEg9fkUcJWaicAYuq+Chy1LPIUZHdsgGe2GwCV08=",
-      "manifest.json": "sha256-tb/bcnZwY7NJ4gFb7K2pQ1Ww9nRLSXAhqs5EzRlf4Ac=",
+      "main.js": "sha256-oWp6XrSkZO1779f0rnOZl9lijWB9aYALwiTuNC3hqZY=",
+      "manifest.json": "sha256-8eBn5SHV7qvIDqdC8pCfAR2FeO80Amr3xBM885r98TE=",
       "styles.css": "sha256-ha9DaPjdT3bQXakw1p+P2+BfkpYtvcB/E4sEroYG4W8="
     },
     "name": "Pager HZ",
     "repo": "heptazero/obsidian-PDF-pager",
-    "version": "0.1.22"
+    "version": "0.1.23"
   },
   "pdf-paste": {
     "files": {
@@ -77090,6 +77298,16 @@
     "repo": "zhuff99/pen-ink",
     "version": "1.19.0"
   },
+  "penbook": {
+    "files": {
+      "main.js": "sha256-MXpfypYPwXrVk67jn3hYIvx+BrLy9f8ozuzozI4/okA=",
+      "manifest.json": "sha256-Yqr69mHTCqdoOfaLYFGYoecXdoMpwf5KHYGExj0VUcc=",
+      "styles.css": "sha256-rqi69ZlF1c3LTJXEOxq0SBoR9kLntG1fgjhy6QXWVRU="
+    },
+    "name": "Penbook Notes",
+    "repo": "wangcccccct/penbook",
+    "version": "0.3.84"
+  },
   "pencil": {
     "files": {
       "main.js": "sha256-oqdVbU1RCG9nRN9cGOiU+te5qG8XXQc1sTEXTFtJejY=",
@@ -77476,6 +77694,16 @@
     "name": "Personal Development Plan",
     "repo": "artemkorsakov/personal-development-plan",
     "version": "1.0.8"
+  },
+  "personal-file-markers": {
+    "files": {
+      "main.js": "sha256-MJSbyxQBtqdCu69BJxukU0svGZKLo7p0a2pM5kEUyDw=",
+      "manifest.json": "sha256-hzqQ+7spQ45MTMkIY+WdcYX+eELmYP8LdGWoEdVdcOQ=",
+      "styles.css": "sha256-I8n9pENGIQV4xuuXjioPHA6mKLRrkUoOKYQ1L3jEEM8="
+    },
+    "name": "Personal File Markers",
+    "repo": "dnarts/personal-file-markers",
+    "version": "1.1.5"
   },
   "personal-finance": {
     "files": {
@@ -78129,23 +78357,23 @@
   },
   "pineapple-cantonese": {
     "files": {
-      "main.js": "sha256-dALeh4MO+MPPWPxIN+7hw3S9I4p5+GGXqDVg7Cq1TIo=",
-      "manifest.json": "sha256-pOAI3z8GvHtj8ORn1c1QR7noLNmhW5TnzLTyIAD4I+w=",
+      "main.js": "sha256-Op8G9PRfIKw5v78X4TxYKUA9aBKSsMSMyauZ3YkM4eA=",
+      "manifest.json": "sha256-zz3YzClNXJb47qmdYf9jE4anHlHnXBUZAD7V60Nn2Ac=",
       "styles.css": "sha256-1AKonRh7a5natLJs6qAlSsD8KkNojMAPi+rSe4jtNok="
     },
     "name": "Pineapple Cantonese Listening",
     "repo": "louiseleeai/pineapple-cantonese",
-    "version": "1.7.2"
+    "version": "1.7.3"
   },
   "pineapple-english": {
     "files": {
-      "main.js": "sha256-UTnhm9xbWR9pLwioLMwV1UBivc4wh73tUzdv37dYtio=",
-      "manifest.json": "sha256-ziPAHb3tYsWB+BCHiZnStt1m7sdUU3JIdAyndgQkryo=",
+      "main.js": "sha256-CHDFx86D09LZw20dr3g9egyZkfzeGzJ9C8j7A8BfQLQ=",
+      "manifest.json": "sha256-jVUcNVtz8o+n5Pthx1JoXq52XIg4cBwTrUSC4iJcCys=",
       "styles.css": "sha256-Ph1C75zgAQVNTXaaGpWSG6ol6oKC9DC78y4v7RvggMg="
     },
     "name": "Pineapple English Listening",
     "repo": "louiseleeai/pineapple-english",
-    "version": "1.7.2"
+    "version": "1.7.3"
   },
   "pinit": {
     "files": {
@@ -78395,23 +78623,23 @@
   },
   "pkm-assistant": {
     "files": {
-      "main.js": "sha256-ZbQ9nHSi7bHVW9PUZ/CWDC9YxIb25LiggcOiCIgB3UY=",
-      "manifest.json": "sha256-zDUKpU50haBPN8zwF59sf+mMOdpWGaOu/1FTu9zvOZw=",
-      "styles.css": "sha256-CpYRxK+Wdd5SfchYlDnh9jyFEF1s5Njb9ROKk673Dn0="
+      "main.js": "sha256-aD6BjOOfPcLD6k/JhHd+qvi3K1EKXjhntoLHUR30zsE=",
+      "manifest.json": "sha256-WzxyaOMAlTM8tfCbdrxHg+qLyUBgdaMSAzlM2N+CIzg=",
+      "styles.css": "sha256-okEE1QaVwN0sOO9AZxUFHZRah1Iwpjz6SvXLD91R+tc="
     },
     "name": "PKM Assistant",
     "repo": "jdhole/pkm-assistant",
-    "version": "2.5.0"
+    "version": "2.5.1"
   },
   "pkm-suite": {
     "files": {
-      "main.js": "sha256-m35DSC+AbZynemGicfKCF2tVUPiLywnPhY9oX/HIxMw=",
-      "manifest.json": "sha256-GxX5b/ZWzF4JxPk3nx7BzSvtxxgT4fVblPaIpN0Gy8U=",
+      "main.js": "sha256-UMF4XlVQcHK9QJSggAtpqBtX8zMnJm7s5mhqCgqlV1k=",
+      "manifest.json": "sha256-hMPHn7VMpnZSkT1QunyJcqMyG8++oDW/zMKCjXyrcx0=",
       "styles.css": "sha256-jw/Ju+aXy31qjAZb+vApVZmfpNH2BukL/I0gwmBFZJQ="
     },
     "name": "PKM Suite",
     "repo": "visual-notes/pkm-suite",
-    "version": "1.0.58"
+    "version": "1.0.60"
   },
   "pkmrag": {
     "files": {
@@ -78765,16 +78993,6 @@
     "repo": "marcomandy/plain-text-kanban",
     "version": "1.0.1"
   },
-  "plain-text-tables": {
-    "files": {
-      "main.js": "sha256-Agu8qTgrBA37Iogo7UmF4W5mhaQwkSzEJyS42tktCLI=",
-      "manifest.json": "sha256-ojnh/lu9t8ePQIAjw5XMIHNsjnpurJRKnCdnPxTf1yA=",
-      "styles.css": "sha256-uiP6fyfnwgwjlz4jWQTpRB6FjcIOwhAFYvOTbYdOR1A="
-    },
-    "name": "Plain Text Tables",
-    "repo": "theluckystrike/plain-text-tables",
-    "version": "1.0.10"
-  },
   "plain-timeline": {
     "files": {
       "main.js": "sha256-l60h9eNfrU4CyeDIIFBTs+D3ScaVoTtNbuo4y0atlgE=",
@@ -78943,6 +79161,16 @@
     "name": "PlantUML Local Editor",
     "repo": "xingkonghhc/obsidian-local-plantuml-editor",
     "version": "0.1.2"
+  },
+  "plantuml-scribe": {
+    "files": {
+      "main.js": "sha256-xH3EJT3UmAdRXu5/qruEMU8v1Y3gJ/rpuSDrOJGI66w=",
+      "manifest.json": "sha256-SxH/79VNVA4jPgqWzuudJy7FjG5TpdpJLEdmWd4re5Y=",
+      "styles.css": "sha256-l5MA7gT6jKckHU7CrgILn3EozkVNBWivkdV8nxKAKfE="
+    },
+    "name": "PlantUML Scribe",
+    "repo": "kulei007/obsidian-plantuml-scribe",
+    "version": "0.0.3"
   },
   "platform-ready-check": {
     "files": {
@@ -79476,13 +79704,13 @@
   },
   "podnotes": {
     "files": {
-      "main.js": "sha256-UOO/8H5mVxlVbocSzviQ/8CBrA+5k1zoBg8Jtidb1n8=",
-      "manifest.json": "sha256-YcZAhFTj/IC05IZS7MekAZquoMYg96qPXsiJ6EuDjxI=",
+      "main.js": "sha256-1oVVq7xPDIRFL/QubFz4D4ckmW58w9HmyA2FCdF9+/Q=",
+      "manifest.json": "sha256-TB/W33GVjY/U84yfQwD6x/EaPCgGNh6h87uBoiR9Q1s=",
       "styles.css": "sha256-ErTWjxOqj/7saubWpWVwNjQFyDrqoK5qhZ/RgXdmOK4="
     },
     "name": "PodNotes",
     "repo": "chhoumann/PodNotes",
-    "version": "2.29.1"
+    "version": "2.29.3"
   },
   "podwise": {
     "files": {
@@ -79804,13 +80032,13 @@
   },
   "portable-markdown": {
     "files": {
-      "main.js": "sha256-+VBCRk5mpaV8X4In2K69ivYCSyQYN0oHHqFK69cP1yo=",
-      "manifest.json": "sha256-jAaZ5F3cvcKc2Hw4pCyaMDKrfkXAp0bwvHeNEczzcqU=",
+      "main.js": "sha256-Ji2hoAN4PQi8WnpBrQVLmekI+VKs3yaxDPUSbMa0LnY=",
+      "manifest.json": "sha256-HrdaoWEDQYZQGTN1cWn8OprnbVP0WaZvrI0WN5wawTs=",
       "styles.css": "sha256-nuveYQv83oKSH85IIU49srBD+kAsziwvcgnXMFsWtgU="
     },
     "name": "Portable Markdown",
     "repo": "netscr1be/PMD-Tools",
-    "version": "0.1.6"
+    "version": "0.1.8"
   },
   "portals": {
     "files": {
@@ -80263,6 +80491,16 @@
     "repo": "meljadyn/obsidian-pretty-paragraphs",
     "version": "0.2.7"
   },
+  "pretty-properties": {
+    "files": {
+      "main.js": "sha256-468nH8Ph6iSmbZIMezliwR5XbTL38PSRMqI7UMWY0H8=",
+      "manifest.json": "sha256-KKQoBDJ+chQkzZCZK2/VvuTEVrSJTOpl3teUjMnzIGo=",
+      "styles.css": "sha256-ib/VC1slZDTPZ5M+HdPUiuz4UHReg64spzdr7Rztiis="
+    },
+    "name": "Pretty Properties",
+    "repo": "anareaty/pretty-properties",
+    "version": "2.3.8"
+  },
   "pretty-punctuation": {
     "files": {
       "main.js": "sha256-Z+hoqdmCEEQiTh9obkwqDaIxJ19ttlnjOf+gw0qRzD8=",
@@ -80343,13 +80581,13 @@
   },
   "primecore-search": {
     "files": {
-      "main.js": "sha256-kr8kDSHBnhNG5WuMBMzDAq/8PhDS52wGqbeHipBQAOU=",
-      "manifest.json": "sha256-Ee3jDnAHln2Dwjf/988sJkVYKL4MAia2I0RFBPxwDhw=",
-      "styles.css": "sha256-Np51xz/Vb8yBr6VrpYZ4r56EFI3UY1YxZGlT8vw/c/k="
+      "main.js": "sha256-nBewRtgyTaHkNQKjNF7y1ZMm/g12N/ExvQiN33Nf3Zk=",
+      "manifest.json": "sha256-RirmZ8gHwtCZCKJgPkrlDkU3X/UjSFmp0FLbH3kHL5Y=",
+      "styles.css": "sha256-pWwQNpHBeP5LedaCMq8zhSA3KwlfT5gwQHMTuM+7krs="
     },
     "name": "Radar Search",
-    "repo": "lmce72/radar-search",
-    "version": "2.2.2"
+    "repo": "sliverwind-ginnokaze/radar-search",
+    "version": "2.3.0"
   },
   "primetask-sync": {
     "files": {
@@ -80987,6 +81225,16 @@
     "name": "Prompt Shelf",
     "repo": "milad-s5/obsidian-prompt-shelf",
     "version": "1.1.0"
+  },
+  "prompt-terminal": {
+    "files": {
+      "main.js": "sha256-yH3NZPA/zUBCInnusHDEY2Xy57Fz3G2CfRpENN1LdwQ=",
+      "manifest.json": "sha256-lqNZ2zkLfp3LLeB27Yl0MNtI6Y9bGj87ML6P8FALMf8=",
+      "styles.css": "sha256-OBv1UD4jBaEIZMi9qB77Xvh+Okg1jt8dFfG2SQiDstY="
+    },
+    "name": "Prompt Terminal",
+    "repo": "demo-kode/prompt-terminal",
+    "version": "0.1.1"
   },
   "promptbox": {
     "files": {
@@ -82482,13 +82730,13 @@
   },
   "quick-drop": {
     "files": {
-      "main.js": "sha256-jqRUI+grRY1GBX4sMUxFaADjy+2b1oBXWLPe0zD0xKA=",
-      "manifest.json": "sha256-BfjHYR/eRBOTYHV4fEEwF/4tU8zFrGIBsHvC0bxZ158=",
+      "main.js": "sha256-4V/6ztdInV2wPlY549l6ALqDdx9TucmXUqN1eu77lu8=",
+      "manifest.json": "sha256-PGXnYMRVgLyMdCxAZp3QjX0AH9Nd4jkBakRu8zZ4qvA=",
       "styles.css": "sha256-7IeRIOMxUiq5S9WTGb793RtzQGwqSQAFOuhlPD6xyEQ="
     },
     "name": "Quick Drop",
     "repo": "matthew-pot/obsidian-quick-drop",
-    "version": "0.2.2"
+    "version": "0.3.0"
   },
   "quick-editing": {
     "files": {
@@ -82550,12 +82798,12 @@
   },
   "quick-file-name": {
     "files": {
-      "main.js": "sha256-HFjKOr95Yix3shl61PQV5/5UAKahgQWzrG+ZwMe7hBw=",
-      "manifest.json": "sha256-BCujwI1u6+abnh2YAdFgI4yjDOgYF5KDSRORwbY2igo="
+      "main.js": "sha256-8MWwhN+tMmA8CUPfH8aKJKTH3rqWfRQWmWsM9PKr3Ok=",
+      "manifest.json": "sha256-gF0L9kxkd8CRkYezvZZ7TMi1AbdiXEdZc9zt/lvxpWs="
     },
     "name": "Quick File Name",
     "repo": "wapply/obsidian-quick-file-name",
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   "quick-github-sync": {
     "files": {
@@ -83157,13 +83405,13 @@
   },
   "quran-hadith-fetcher": {
     "files": {
-      "main.js": "sha256-Km79lT/v5Xf+9zmytv+nHTyYUXdG/ze8jqEf8n+0tIQ=",
-      "manifest.json": "sha256-t/3wdQ7QVWf1KNEsegoo5z85GQGQ2bzYVgHUti6qrCY=",
-      "styles.css": "sha256-iHH0FqlOnK7RjFFkKC6UvkoJcovubjshZrMm1sH1pRY="
+      "main.js": "sha256-Gwm36VLTFTqMslP45kDpuFR9AD7jL54oEsfOTfuyosg=",
+      "manifest.json": "sha256-q2qfNjWgqQQNCx9A9/4KtsPGG8kA1mZqe7t5IF/Yjus=",
+      "styles.css": "sha256-mV4IzP2NA6o5oqrOHe5RprYf3BrH3boAMMnDGmaEFjk="
     },
     "name": "Quran and Hadith Fetcher",
     "repo": "afzgit/Obsidian-Quran-Hadith-Fetcher",
-    "version": "2.2.5"
+    "version": "2.3.0"
   },
   "quran-helper": {
     "files": {
@@ -85197,13 +85445,13 @@
   },
   "related-view": {
     "files": {
-      "main.js": "sha256-3uRUWrs2OyjBPEm6s3RfQq5mrItTOE6t8og9mqQoI/U=",
-      "manifest.json": "sha256-SuugTiBqVr+fJNT8nJFHP1FkjcvGDv5OjmgzFaj2ptM=",
-      "styles.css": "sha256-w7YsoDkcUdDMhM4IsuzmRn1g8so659R6z2e/v7/2YqY="
+      "main.js": "sha256-tT386a46kXIvN1JWNHhpFxmgVu9oNKKo2DLBnA+oasE=",
+      "manifest.json": "sha256-F2qXw4Q9ogpyC3s4W5nfpoqzP3JfzEacKiD8F5XRNW0=",
+      "styles.css": "sha256-q/P1soVgW0H2h1VVkVSuLBFNIad6E1mGSYW8C1tlzjQ="
     },
     "name": "Related View",
     "repo": "carlb01/related-view",
-    "version": "1.1.14"
+    "version": "1.1.17"
   },
   "relatetime": {
     "files": {
@@ -85392,13 +85640,13 @@
   },
   "remark-my-words": {
     "files": {
-      "main.js": "sha256-6DKRHgKPyOJQbBwdnf2+qK1S0qsbynaiPz46F3rfikc=",
-      "manifest.json": "sha256-E1x1yRX0erIhx68lxUPSOT65b4pgTR8awCXmcXaATOI=",
-      "styles.css": "sha256-8oJMH6zWa5gC7NCSd88HqQ6+QIWjgKHZmGZn1j+EDl0="
+      "main.js": "sha256-wy2YCcAEdbtH6juWRQaTR/mpNx2Fn5fmoukpRH9st3s=",
+      "manifest.json": "sha256-s6G7PlBCxXVTsYREhPHsrpFel9oD29Vm7ydrY857EhI=",
+      "styles.css": "sha256-1HkjpyXcs1vxtgbQvv1k2W23eTMiPqCPBim6Rk6GMmo="
     },
     "name": "Remark My Words",
     "repo": "hoelk-f/remark-my-words",
-    "version": "0.4.2"
+    "version": "0.4.3"
   },
   "remarkable-bridge": {
     "files": {
@@ -85442,13 +85690,13 @@
   },
   "remarkable-tagged-sync": {
     "files": {
-      "main.js": "sha256-nhmUfOxWWcnULfA0ReyuPz9fwyUAzWbDbga/KTpSJ1Q=",
-      "manifest.json": "sha256-zjKYBMmGMYTytvigcEbc2ImBMr3ueNn5bjrx5YYrcB4=",
+      "main.js": "sha256-xHLJ/Z9lIyOR3h0Rhrq32BBcli00smniPMsLUG1pbvg=",
+      "manifest.json": "sha256-juKsAdUOD3SvXcVjriwmRYGETLgzTlDTCk3EgZgGHmE=",
       "styles.css": "sha256-ZD6c3RVN9SAIOoFPgo2Hm+Q/VIMyzR/AIGfh6cptEiQ="
     },
     "name": "Tagged Sync for reMarkable",
     "repo": "thomas-hochbichler/obsidian-remarkable-tagged-sync",
-    "version": "1.12.1"
+    "version": "1.12.2"
   },
   "remarkable-two-way-sync": {
     "files": {
@@ -86098,6 +86346,15 @@
     "repo": "proflead/obsidian-researcher-library",
     "version": "1.1.0"
   },
+  "reset-checkboxes": {
+    "files": {
+      "main.js": "sha256-DjRz7pjoVUsU+fJwVO+DFYWBjD62WkhqQoebThbXSXE=",
+      "manifest.json": "sha256-JdyoTb+jO9OJ0umi7QMSIPfY3pqPyktFzPGgC+zcSrg="
+    },
+    "name": "Reset Checkboxes",
+    "repo": "axl2026196/reset-checkboxes",
+    "version": "1.1.0"
+  },
   "resize-pics": {
     "files": {
       "main.js": "sha256-SU68VqgcIgCHEO/yxGET6ZRiXx+7+jGx6HN2qjqN+W4=",
@@ -86159,12 +86416,12 @@
   "resume-atelier": {
     "files": {
       "main.js": "sha256-YooAR7yfleKpQI1zhyC07IUbZMn1LgeygUaQwWMwpwA=",
-      "manifest.json": "sha256-vFkYssReW8aRajxO8Opw0a0XwmS8X9eL6IGLDvIGhlU=",
-      "styles.css": "sha256-T9aBFeAaXh5DihpBP2ryZEVaT2osX+7pQisksspT+ZA="
+      "manifest.json": "sha256-qnNaky/gtTdlXISXsYC03HTokpFKnNZy8tsereRLTnk=",
+      "styles.css": "sha256-H3XMSPVnALamuA6dottzwRQ9IL7hoK2faUfGqvNKP8s="
     },
     "name": "Resume Atelier",
     "repo": "chick26/resume-atelier",
-    "version": "0.8.5"
+    "version": "0.8.6"
   },
   "resume-editor": {
     "files": {
@@ -87242,13 +87499,13 @@
   },
   "rowstitch": {
     "files": {
-      "main.js": "sha256-5mCmBf3UAQXiYEGstkS64Z6PqAOd1WdSyKSU3lpvdKc=",
-      "manifest.json": "sha256-3FuHBEuiOH49HXN2gIJDJ/qOFo2lo1BMz32XBsgFtn4=",
-      "styles.css": "sha256-695NB8a9k4yiEXpvJ2NRy5FJoHJHlaDvOigMH05IK98="
+      "main.js": "sha256-+nQ2M21mgruuaqtBa+v3pcMIlJOQlmB+KuPhxuusfpI=",
+      "manifest.json": "sha256-19jpPLSnld+AQOmhrV7t9ZEj9bDeqnj/I5zsdnTWfd0=",
+      "styles.css": "sha256-mOcqs3gROWjgMtsUIqC9vIVZM8TGQ3SH3FAtsnf0qGE="
     },
     "name": "RowStitch",
     "repo": "tanjialin-labs/rowstitch",
-    "version": "1.0.1"
+    "version": "1.1.0"
   },
   "rpg-detect-dice-roll": {
     "files": {
@@ -87292,13 +87549,13 @@
   },
   "rpg-publisher": {
     "files": {
-      "main.js": "sha256-WbPJ1yVE97eFKjAqMgr7cJsmAQMLaLI57mo+qaH2mEM=",
-      "manifest.json": "sha256-CD1QPLhF60hUTBvOCbgyM/pkLhxOS38zWh1m0K2yaN4=",
+      "main.js": "sha256-NPkOBqayG3XwKzbiGc9YwZrbPQbC2rtbCRRBkeMxZIM=",
+      "manifest.json": "sha256-o3ztP/bzfaMAbEYALZYV51OoH1BKaBhWUqzZboqpOXg=",
       "styles.css": "sha256-LJnSJS+2njOvU0NjHd+f08Sg2ajrzTIEJ6sjGKm6Jgc="
     },
     "name": "RPG Publisher",
     "repo": "jollyorc/rpg-publisher",
-    "version": "1.3.0"
+    "version": "1.4.1"
   },
   "rpg-scene-maker": {
     "files": {
@@ -87638,13 +87895,13 @@
   },
   "rutypograph-ob": {
     "files": {
-      "main.js": "sha256-f1trQEgNPctufusxoSvSsMJkrdPvLSkWzW1R07rnz9s=",
-      "manifest.json": "sha256-KJTe02xcBtOeVVB6r2sLyzq8VjmwtjSu3gdO4dtOY3M=",
+      "main.js": "sha256-rxcMQi7vHhmXklr8rOTh4UNRtQ0pDOiZ9llqLpzUjl0=",
+      "manifest.json": "sha256-L46OUb5obMqeflBbCtzHC1+lJFXh4yBqh0PMSar+FMw=",
       "styles.css": "sha256-s6T+8Mlbu8bNpB1rFvkxRxt9T1lhiv/p8C09QYpKnl0="
     },
     "name": "ruTypographOB",
     "repo": "ruv64/ruTypographOB",
-    "version": "3.0.0"
+    "version": "3.2.0"
   },
   "ruune-sync": {
     "files": {
@@ -87998,13 +88255,13 @@
   },
   "santi-younger-tools": {
     "files": {
-      "main.js": "sha256-Hk2cvVs4mnkPzh0d6dF4daEEJkwCg03xLjYWPztb/fE=",
-      "manifest.json": "sha256-N1VFACFdoW0JQccNKCkXInw0/T5TST4LDrFx66S66DA=",
+      "main.js": "sha256-v1U6P0zv/8RQRhA2Q2ZQNgV65gLdptcYjSRRy6xqdCs=",
+      "manifest.json": "sha256-HzUYPXN06LzzMfI8tJ9Eaa7GKu+qTkf75xjo+JAQfFM=",
       "styles.css": "sha256-2K4Ag9myWh4qzsAVrHOUzqcnz/lfBPuVxkKDf0ZGKJ4="
     },
     "name": "Santi Younger Tools",
     "repo": "santiyounger/obsidian-santi-younger-tools",
-    "version": "1.0.25"
+    "version": "1.0.26"
   },
   "sanyuan-context-router": {
     "files": {
@@ -88454,13 +88711,13 @@
   },
   "scribe-ai": {
     "files": {
-      "main.js": "sha256-8ybb8bi21ednejfwVv9KruTIXlG5NH3T1nQOAbvWugs=",
-      "manifest.json": "sha256-+1qXIPZ5uugy6g+kxUXwjzusL+bWOGrZT08Z6nYJvw8=",
-      "styles.css": "sha256-V693mICfd/Le+U7ox4QPz0sgUEKGKjvF0sL1m7M1oA8="
+      "main.js": "sha256-yNCSpU8h0hLq7tGhRwP7zRECWMcHo1rkI0Huzg5IgR0=",
+      "manifest.json": "sha256-Y2mA9tsa8j7di/PbTAwAGBOE439HRIffEOLRiZglQVs=",
+      "styles.css": "sha256-oQdGi0VaO2h+VxKu99cZTep+5f/3Ha9sdBdBUmqUC2k="
     },
     "name": "Scribe Ai",
     "repo": "itsdalk-lane/Scribe-Ai",
-    "version": "1.2.3"
+    "version": "1.2.4"
   },
   "scribe-of-lagash-focus": {
     "files": {
@@ -89384,13 +89641,13 @@
   },
   "selection-assistant": {
     "files": {
-      "main.js": "sha256-Iyh6+AzZdDUsjP1K/UQ987sLWY66RoJ8csqEdv0JYgM=",
-      "manifest.json": "sha256-mngTHpKGi6uaB/CF9kRZya0Ezp1RrhsGaDC92TRI68s=",
-      "styles.css": "sha256-UmNQa8rW0fed9vdt87dKPkCbbKKVXdT7dm1UOjvMEeA="
+      "main.js": "sha256-l4NHKMKhGdFsqGP2RBMd9WFNrCXYRgd7uvH/Evo7nWQ=",
+      "manifest.json": "sha256-KWS0+Mib1/eaDg0Ku7D8Fawnv4kDiGAA8xphNH4lexo=",
+      "styles.css": "sha256-BwS0E/Fibi7WB4/UVSqkS7ZEsG9CYkGCMEN8bTm34oc="
     },
     "name": "Selection Assistant",
     "repo": "lambda9527-a11y/selection-assistant-obsidian",
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   "selection-comments": {
     "files": {
@@ -89482,12 +89739,12 @@
   },
   "self-contained-markdown-exporter": {
     "files": {
-      "main.js": "sha256-iCPjI6sRIpdGoGKOLUv8gWeI2AOl88YRF////RSEg8g=",
-      "manifest.json": "sha256-L1mvB4NPBrLez5VENNt5eQ09mA2MLYhBHBeVSNhLuKM="
+      "main.js": "sha256-mw8N6uM4AivZMHEzfCyXinEpafeB4cGmVou1lKRGVJU=",
+      "manifest.json": "sha256-ZBqg8TO9P0EpNnPu1QERUHK10PE/IV+PHBWqRNT4Uxo="
     },
     "name": "FlatMD - Self Contained Exporter",
     "repo": "frxn4f/Obsidian-FlatMD",
-    "version": "0.1.1"
+    "version": "1.0.0"
   },
   "self-hosted-llm-vault-agent": {
     "files": {
@@ -89736,12 +89993,12 @@
   },
   "send-to-keep": {
     "files": {
-      "main.js": "sha256-FrlwTKftOELMuev56ly5j1AYFom3+PelBJdsNiKPkQw=",
-      "manifest.json": "sha256-xKxa6UZK68kZP9ABGXQUXqZFbP5pQbthqbQxjRmq6zM="
+      "main.js": "sha256-MXy89grZ0CWD0LzcfhYYMdNAGSyHM2vygAkjeNB1cMQ=",
+      "manifest.json": "sha256-E+NkHsbS+Y0vHozT332ocR1r7tJCbHu9gsmWIQfBmDA="
     },
     "name": "Send to Google Keep",
     "repo": "ikkp/obsidian-send-to-google-keep",
-    "version": "1.2.5"
+    "version": "1.2.6"
   },
   "send-to-things": {
     "files": {
@@ -89920,13 +90177,13 @@
   },
   "session-atlas": {
     "files": {
-      "main.js": "sha256-sXFNTtGC8T+Hi3ConEdrgmBB8IOkwaYKm18/DWTcKUA=",
-      "manifest.json": "sha256-KXxqejVWRt7ixN3Y7XFgF7H1ITFOQcR/ooOBdqVpMPc=",
+      "main.js": "sha256-4bdaLeYTOL6VSXe3S4LG+10vT/4yyoyuLCDG7w6V8Iw=",
+      "manifest.json": "sha256-sr3dsBLAAE0swbzbYEL9r5FnjUFKKYxsWlTm+xaOvuY=",
       "styles.css": "sha256-jOCibI/b0xaz2gz9NjXxQkJ8BDA0WbtdC/j+eZe7OAE="
     },
     "name": "AI Session Atlas",
     "repo": "olegtestov/obsidian-ai-session-atlas",
-    "version": "2.27.0"
+    "version": "2.27.2"
   },
   "session-link-titles": {
     "files": {
@@ -90255,12 +90512,12 @@
   },
   "share-to-notionnext": {
     "files": {
-      "main.js": "sha256-YT/20agbYVcae/qC3m4WOX59vvwlTxUMmna8N5AsflU=",
-      "manifest.json": "sha256-RwYWhFwDXs746RhwjsBqgl22V+lLgt0ZWs3b+X4V/H0="
+      "main.js": "sha256-BGTQZzvK8SnYV+XL3nc63BStiZGUUVSwlE8tF9vw/kc=",
+      "manifest.json": "sha256-uQVggTJPgT9d84vu67OIwStayXFuaDZaW/zzvBFRc38="
     },
     "name": "Share to NotionNext",
     "repo": "jxpeng98/obsidian-to-NotionNext",
-    "version": "2.8.4"
+    "version": "2.9.0"
   },
   "share-to-save": {
     "files": {
@@ -90363,13 +90620,13 @@
   },
   "sheet-plus": {
     "files": {
-      "main.js": "sha256-OdDZALZqo8Ws4VspY6YgRDqRMJC3l08Cw5VKhrMvT1Y=",
-      "manifest.json": "sha256-zGbCHwxuwb7hsEQLZ+hZxYzBH44ojMjpD+Z7PdAagq8=",
+      "main.js": "sha256-DABa2iJMB6dAhDfHkWl0Tr3PRaEFYEceB0Oa4405ICY=",
+      "manifest.json": "sha256-pyl4J3Xhh488ASJ3xh0Voxsf6u502/26Pg4FK19F1z0=",
       "styles.css": "sha256-bz3QRgI5LeLz2TPH+3PR/myWlk8y5UB3kXzQ84NsHxc="
     },
     "name": "Sheet Plus",
     "repo": "ljcoder2015/obsidian-sheet-plus",
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "sheets": {
     "files": {
@@ -90383,13 +90640,13 @@
   },
   "sheetsmith": {
     "files": {
-      "main.js": "sha256-88Wr/kP/54z4RYZSTBBCENPsAF3xJhnA+0Qzj0Gd+jA=",
-      "manifest.json": "sha256-kf/lkTC2BGmZG36So5pulXeHmhuGBetkSp4GtfvFu7Q=",
-      "styles.css": "sha256-K84zpPrRO4FTytqj2yZ0rS0XDklhsLL8jHJKnUcNLgA="
+      "main.js": "sha256-6EiJkVgUdGEO3UPY6GES6h1+9BjwWFsTb+mXyb4vRCo=",
+      "manifest.json": "sha256-mFiNyuNRR9l1wdDGWxq0cJmDbe+yHASAy8HG+5QwWnY=",
+      "styles.css": "sha256-sfSjHux1E5BzQLh+nqppdUQEl6D23guZ24hLUaj/UGM="
     },
     "name": "Sheetsmith",
     "repo": "richie735/obsidian-sheetsmith",
-    "version": "0.12.0"
+    "version": "0.13.0"
   },
   "sheetwise": {
     "files": {
@@ -90610,16 +90867,6 @@
     "repo": "jsmorabito/Obsidian-Command-Shortcuts",
     "version": "0.4.14"
   },
-  "shortcuts-bridge": {
-    "files": {
-      "main.js": "sha256-eLNfLEcyboI2WmYDI2KBJlR9qcV8KK3+HJco5Hy3uOc=",
-      "manifest.json": "sha256-Iiv/usrLNpbjY5pI2jehUa7TuEi+2Lzm+96dazj7TJI=",
-      "styles.css": "sha256-vaodvQDGPzzBqHKx7pKTCFRYTEVzCuY5gL07feYYPZo="
-    },
-    "name": "Shortcuts Bridge",
-    "repo": "theluckystrike/shortcuts-bridge",
-    "version": "1.2.13"
-  },
   "shortcuts-extender": {
     "files": {
       "main.js": "sha256-hkR+TUTA2t12m0GRPZqOfc2DwpbKz3idpMs4h+Gt9yk=",
@@ -90799,13 +91046,13 @@
   },
   "side-by-side-diff": {
     "files": {
-      "main.js": "sha256-7xrprI94iNIOxgHTAGBdzKUikZLa9FgqIj2WFJFcTZc=",
-      "manifest.json": "sha256-3Yd1gYntNHxn+eDbU5ADJcpERsAaWLwMt6YvzL2wNYo=",
+      "main.js": "sha256-eY3htDek7F2o3TMEEdGb9tlPwa+M7Qxfvx4bR/Zeic8=",
+      "manifest.json": "sha256-7QHzmO/TyZknUFlQ8cApXKM5HL32ymhg+GgJQ1ytCjQ=",
       "styles.css": "sha256-TJB88pku6fHBoIS/Ygl8X3Va7DRdbpcJ4ziO5E7JCmY="
     },
     "name": "Side-by-Side Diff",
     "repo": "nblum/obsidian-side-by-side-diff",
-    "version": "0.14.1"
+    "version": "0.14.2"
   },
   "side-comments": {
     "files": {
@@ -92241,13 +92488,13 @@
   },
   "single-file-section-cards": {
     "files": {
-      "main.js": "sha256-Qh2t62HmLhCGsMmcVPZY3kl2OKY0SnFRI6u4RwQMqEc=",
-      "manifest.json": "sha256-29sln9xT9d9dGnHpPSFXWshDu32wxcmrLumEctLJ1wA=",
+      "main.js": "sha256-wB+ndpuH7ZgOT6/Aw363u1gG6qgPC1zZfU/IqPHE6+M=",
+      "manifest.json": "sha256-G/0wd7vfh3WIDLSwkEOCoXMpA6YPt+HFC7FiWXbgbyU=",
       "styles.css": "sha256-dW0pXbbuCKMuH5Nxfl8P1S0VDA7NQQT7f6kmu+uLIXc="
     },
     "name": "Single File Section Cards",
     "repo": "jordanlong121/singlefilesectioncards",
-    "version": "2.7.0"
+    "version": "2.7.1"
   },
   "single-html-export": {
     "files": {
@@ -92381,13 +92628,13 @@
   },
   "sketchnote": {
     "files": {
-      "main.js": "sha256-lTmfmjPawF7Ga/i5CPjFvuvxVq07TL+cvt6Gbm58YkE=",
-      "manifest.json": "sha256-DiwPUnEp1bdH7LSxXzKRQasSzcG0ZybyEai+im42zqk=",
+      "main.js": "sha256-z3ZyB1ZQwSAImqRpsSgZ656VJP6fo0OIgrsOJIG2SPU=",
+      "manifest.json": "sha256-hM9CxnYxvnH6ddInF/4NebYz8UzdKSs36EzEmpIOSbU=",
       "styles.css": "sha256-5P5u83wPj6kXC01Cer0cqFh7jTvwqGaOUNhz7Ohd5rM="
     },
     "name": "Sketchnote",
     "repo": "bigorneau15652/sketchnote-obsidian",
-    "version": "1.2.1"
+    "version": "1.2.2"
   },
   "sketchpad": {
     "files": {
@@ -92419,15 +92666,24 @@
     "repo": "minybear/obsidian-skill-insight",
     "version": "0.10.4"
   },
+  "skill-matrix": {
+    "files": {
+      "main.js": "sha256-UL4vWn4H8gL7SZplchiIHU+6qTJafWZqRQE4oNtGxPE=",
+      "manifest.json": "sha256-BLxHhABNY4hfbAPsLcjBi4sTUQmotsjuDk4+jfTQmHQ="
+    },
+    "name": "Skill Matrix",
+    "repo": "descomanian/skill-matrix-for-obsidian",
+    "version": "1.2.0"
+  },
   "skill-switchboard": {
     "files": {
-      "main.js": "sha256-LFetqzawMWCZQwN9b07IOd6ixKSYCZXiXrLJ5B3UeH8=",
-      "manifest.json": "sha256-76N55BrfFkXVGMuXILYLMk5M28hNy3Zet7kgrySQFX0=",
-      "styles.css": "sha256-w3bSNn7RR7/snNx/zZ+e4ncTmlTWZpyQ2MQsvOwL32o="
+      "main.js": "sha256-A3GQ7C/avcJu8WLaVRSbyR2qE5B+pIrmk+qnwQLdP7U=",
+      "manifest.json": "sha256-jeLCkqD0vMN9/OAP4Uf9CuZr9R1J1PtMTyRejWnOllE=",
+      "styles.css": "sha256-h/H9j94QlK1gRCIV6fZpiT32ZpIKSl3zEbwCOA9z2ig="
     },
     "name": "Skill Switchboard",
     "repo": "ouatis/obsidian-skill-switchboard",
-    "version": "0.10.1"
+    "version": "0.10.2"
   },
   "skill-symlinks": {
     "files": {
@@ -93740,13 +93996,13 @@
   },
   "songfolio": {
     "files": {
-      "main.js": "sha256-S9FbhFGkjwdFZF2EmzOj5hkalkwU2CpZuCyuojlfNic=",
-      "manifest.json": "sha256-CzWvsml7v6QgvFsX1/MtC6dj/FiaCq1u0NaFPGmJZRg=",
+      "main.js": "sha256-DVXM1JQmPLvm05UbSSBvXpjrpaTontvzCHFR4KL9aWA=",
+      "manifest.json": "sha256-kaPXR5FEd3Dr6KBgxgi8YPST6p9GqWI0ozfmzT+PvHM=",
       "styles.css": "sha256-7V8+TpwxQy2ITt3nMmVBDw9BMuTkhuZQ2UzrCXUOPTE="
     },
     "name": "Songfolio",
     "repo": "nastase/songfolio",
-    "version": "1.3.0"
+    "version": "1.3.1"
   },
   "songwriter": {
     "files": {
@@ -94673,13 +94929,13 @@
   },
   "sprout-map": {
     "files": {
-      "main.js": "sha256-KbRQ2zEkaGs7F4xSdK0Z+lDnDN7V8LaQAk1uFeOUQiE=",
-      "manifest.json": "sha256-NxQhlUiaVlqSBqvupvtTWKcNdXW+Z2EFrN0uFIyBOjk=",
-      "styles.css": "sha256-+kVoZOP1x/sfzj6Z6Eacb9NsVQIdyrbbPsi4dP7VYHg="
+      "main.js": "sha256-GoqszpskOEEDG2qODoUvtqihf2lzkktWOOdoANq6zfc=",
+      "manifest.json": "sha256-5+RMhzxNnbX40qhNJIpxtdMWa974bBQCfVgXLnJcOP4=",
+      "styles.css": "sha256-sEBAdMPrVh2mi03N5FRAUI48JcSxg4TUXk259JcrAQ8="
     },
     "name": "Sprout Map",
     "repo": "zengkaimin/SproutMap",
-    "version": "1.1.0"
+    "version": "1.2.1"
   },
   "sql-viewer": {
     "files": {
@@ -95431,13 +95687,13 @@
   },
   "stickyflow": {
     "files": {
-      "main.js": "sha256-oHjVnKsH1JewUgFelYfJsUPdUF+UAE8s+FstyLfD3PY=",
-      "manifest.json": "sha256-lkvnNPFPcJ0OCugIo0VQN8Ou8+h6WSGTph5CzwbB8/c=",
-      "styles.css": "sha256-WARbv+BCLZeS5zBy64wHXpo4/ORS8bjdSJcfWrUkC1k="
+      "main.js": "sha256-h1LXXfU4Oh9ZVME0n6UwzqW3xSEryS/zcYhYIqmnCUM=",
+      "manifest.json": "sha256-1Vabs6q1SE2D4mQkvSxBfGkAk0Fv0+TL2g/jFFbcmGs=",
+      "styles.css": "sha256-B2jHj8uJ9kbh0sLZ90+py2RLFbl0woNGYIBuhG0kAfo="
     },
     "name": "Stickyflow",
     "repo": "stickyflow/obsidian-sfl",
-    "version": "1.8.0"
+    "version": "1.8.2"
   },
   "stickytop-notes": {
     "files": {
@@ -96554,13 +96810,13 @@
   },
   "super-duper-audio-recorder": {
     "files": {
-      "main.js": "sha256-ZLTGn3cytWh4Mzmfv1/87VceubeQRvMi7TrW2Gjuifs=",
-      "manifest.json": "sha256-odQx4Le3Cz7WdiHDn/eeIfiwoSpadyLZxCV22KNSZB4=",
+      "main.js": "sha256-GNoW4bTZbiLAHH9p84Zm5SMRrlYsYLKj+iv3qQ6NemM=",
+      "manifest.json": "sha256-H5NZmm2I2CKF/TCkBfcgZgK0CWpvFQyJFrgHH49SZaU=",
       "styles.css": "sha256-eNqnHYZn6KikD4aD0Bs/CLmjqAHao8m13suIIijj86c="
     },
     "name": "Super Duper Audio Recorder",
     "repo": "madpin/super-duper-audio-recorder",
-    "version": "1.1.1"
+    "version": "1.1.3"
   },
   "super-ical-export": {
     "files": {
@@ -97725,13 +97981,13 @@
   },
   "syncup-notes": {
     "files": {
-      "main.js": "sha256-eJ3W5v/jeddDknKzl+i4E+rBLFh/GEaJ8sTi03ikKFg=",
-      "manifest.json": "sha256-5FYWUyrlRYTh0wuWmLW0lLCirxSZzjmY6tT9hxYbofE=",
+      "main.js": "sha256-fiWz+JF7lUwgPOsZK8VFppGloB0a/AjdsEElkhJNevY=",
+      "manifest.json": "sha256-PbgeaO6z85h+Aem8cz6eRP8HQAzR3gGRqulmBY20Hec=",
       "styles.css": "sha256-aHI+fkHlN0k16+5VVvJcjYLgHTqDVNMwwwPnkWWL/4M="
     },
     "name": "SyncUp Notes",
     "repo": "lexycore/syncup-notes-obsidian",
-    "version": "0.2.12"
+    "version": "0.2.14"
   },
   "syncvault": {
     "files": {
@@ -98444,6 +98700,16 @@
     "repo": "moranrs/table-master",
     "version": "0.3.0"
   },
+  "table-merge": {
+    "files": {
+      "main.js": "sha256-0IDkaP3k9hhakSJKDcJTJ/Hl6RD75Becv+o9OWoeSCI=",
+      "manifest.json": "sha256-C7wlOGnUKyqqyJNCVMXN7f3qgz4Pz9nMf5JGyPvJOIo=",
+      "styles.css": "sha256-w/bvVT19XmT49mPT3+yUEavpGYLVIpM0vCz6xxJKXF0="
+    },
+    "name": "Table Merge",
+    "repo": "taigakoizumi/table-merge",
+    "version": "1.0.0"
+  },
   "table-of-content": {
     "files": {
       "main.js": "sha256-KCWlrtXV9zuk/6m9YHhr8kwY6MhJVNAXLv9xfUiLUHQ=",
@@ -98614,13 +98880,13 @@
   },
   "tables": {
     "files": {
-      "main.js": "sha256-PHZFJUrZ+ffOdXeT6rJ2ZFqo6TiD24KLvUnltGOqhh4=",
-      "manifest.json": "sha256-bTnD+0FiBUZklKTtvXgbYB+8xZDvXZoMh6Emvfz8W2k=",
-      "styles.css": "sha256-qEn2VarbYHBvVPNdC0fTmZXVujma2WrVjNX7cu5oqlg="
+      "main.js": "sha256-35w0lWNqn4RPz43X4ndsZU8fxxf8ZnL8H69SkyKmrws=",
+      "manifest.json": "sha256-Bt6VcoriICB7vmH/oxrtMGmF530sKu2geOLG5Xv1VWM=",
+      "styles.css": "sha256-SFUyQSyKOo7ElJdp1ChmtbaETumUrVXmWeAkpA13GGo="
     },
     "name": "Tablecraft",
     "repo": "aztekgold/obsidian-tables",
-    "version": "1.6.1"
+    "version": "1.6.2"
   },
   "tabletop-clocks": {
     "files": {
@@ -98754,13 +99020,13 @@
   },
   "tag-along": {
     "files": {
-      "main.js": "sha256-zY+8jL4vAOeCyAXFghl2iII++nSSgB1tyc3C50+AWIw=",
-      "manifest.json": "sha256-/naxh3TV5FEoJBH9wtTlfF7kXDkbbFOToWavtZAEMpw=",
+      "main.js": "sha256-4FbxyRIr7rKYy1XNgpE5g8rjScxtTpQCo4eJ0Qt/dXs=",
+      "manifest.json": "sha256-KckeOX+0eyHbrj/SR2dSJu1W1TeRLMTOaEYjHEbrTaY=",
       "styles.css": "sha256-2vl4pWhp16QihjXqw/8Ll9IK5zMuN4k3gSLRvwDMsRE="
     },
     "name": "Tag Along",
     "repo": "jorritvanderheide/obsidian-tag-along",
-    "version": "2.6.2"
+    "version": "2.7.0"
   },
   "tag-and-tally": {
     "files": {
@@ -98977,16 +99243,6 @@
     "name": "Tag Project",
     "repo": "odaimoko/tag-project",
     "version": "0.12.4"
-  },
-  "tag-properties": {
-    "files": {
-      "main.js": "sha256-KNpC0C+pg7ehkBukWX7/5B7bcDPHfMpgwJg8RsjqL1A=",
-      "manifest.json": "sha256-BIYd/7/opX7fJ9qpuXxkvt3jKRFlkH1iFfbqPCRJhUA=",
-      "styles.css": "sha256-oUJj+7PSeh9KxOLyZ+aFTf+Gk2TrStsH8Sn4Za78dxM="
-    },
-    "name": "Tag Properties",
-    "repo": "theluckystrike/tag-properties",
-    "version": "1.2.12"
   },
   "tag-relation": {
     "files": {
@@ -99226,73 +99482,73 @@
   },
   "tahoe-code": {
     "files": {
-      "main.js": "sha256-2BaSqyBpvM3XHoPqPCtkNUXCWIsX0eukd3RE6nBxzXk=",
-      "manifest.json": "sha256-CyiIhvhKuZt8eU0cBRSEi0pg78d8nXhDqA5VHdF9t84=",
+      "main.js": "sha256-ENApKh025PU/hkEMertJSmX/CeYkhKttFxvvtHf/Dfk=",
+      "manifest.json": "sha256-3YgggLUKupaLLei8MWI7vtQ4+9PJfjwYubHp4BG60xU=",
       "styles.css": "sha256-1gKddFNt1Utc9MK6oQUcSf4cM+Z+pOi2YX+6Z24H25M="
     },
     "name": "Tahoe Code",
     "repo": "krishnanefx/obsidian-tahoe-code",
-    "version": "1.5.9"
+    "version": "1.5.10"
   },
   "tahoe-glass": {
     "files": {
-      "main.js": "sha256-/iHFSFfkzJo5xJHBlDvTTYhgy/SDSvqMmQgLnMRUVeg=",
-      "manifest.json": "sha256-9EVqrHQjArjYWdoOFRlu3fDj/7mHcbQKf9Z9aWEehn4=",
+      "main.js": "sha256-NJ+bNfyOnWorH0ydI2Los07/2iRUuT4WPOMd1Jsd7Hk=",
+      "manifest.json": "sha256-OeibkAyE6HrJy/WMha3qPPW8CjcGtMLO2+rJLweq10E=",
       "styles.css": "sha256-l5+XxiGJi8SrHTxq6L/ojrPT1zLaXE2Ka1zk00b5F3o="
     },
     "name": "Tahoe Glass",
     "repo": "krishnanefx/obsidian-tahoe-glass",
-    "version": "1.5.8"
+    "version": "1.5.9"
   },
   "tahoe-intelligence": {
     "files": {
-      "main.js": "sha256-VbpG1oANrGjpYJKvX0Xaklz2KR3iELT4DqiLDmUQgDE=",
-      "manifest.json": "sha256-wIKPc46LsymLH8yrUltJnaAZAZP9KZWUfN4S8zQnQGE=",
+      "main.js": "sha256-w2P9tK1W5oCIlLlvxYXVYxO50fvvsd3CeHTT+9Ft5v8=",
+      "manifest.json": "sha256-uzI/M5npueFvTGMYKOwaLiytnq/Qf5ccqXGTV3WuN74=",
       "styles.css": "sha256-LxdiUFP+eZSPjnvryyyRWlKSsdPQMqzn87BsfMFS4f8="
     },
     "name": "Tahoe Intelligence",
     "repo": "krishnanefx/obsidian-tahoe-intelligence",
-    "version": "1.3.9"
+    "version": "1.3.10"
   },
   "tahoe-math": {
     "files": {
-      "main.js": "sha256-ZLQCj+yq1k71ZtVdO5mtQCY+MQBSpJXeKwMOvVBh8yE=",
-      "manifest.json": "sha256-CpH57XFPTPsuncaxi01+w+ksKVorPJhFnD5yAqU0xGU=",
+      "main.js": "sha256-hn5ayBx3dOfI7KcZv7J7MsD3CPuzDLMzam4c/M1z0lk=",
+      "manifest.json": "sha256-VffAqrkxB6nMbmLGYjnpElKhqS+yyIfP+ICfbSY947A=",
       "styles.css": "sha256-h1mlKrxDDXI1c2J6whpWrfXEg8ApTBdOJnIQxz2Jn3Y="
     },
     "name": "Tahoe Math",
     "repo": "krishnanefx/obsidian-tahoe-math",
-    "version": "1.2.8"
+    "version": "1.2.9"
   },
   "tahoe-ocr": {
     "files": {
-      "main.js": "sha256-xEWzyeP4W7SO1urNhl+Svq9iybV8wZM4d5O1NSU7WWg=",
-      "manifest.json": "sha256-RPnQEuJFZd+h63rnj7GA6ocf48yMu/b7oqIGkbxcFf8=",
+      "main.js": "sha256-VaqV2fVFWHgduInwRAefVa+aJ5KyddrdefZGc/jliBk=",
+      "manifest.json": "sha256-pqVSkGb8gXf+QuZ35MOUJvVJjq8CSIi4Oru2WJcuxc4=",
       "styles.css": "sha256-PWSgqhUPjQDu1U8zkJcL+F4UlwqlBkGqNe5IYvPOYu4="
     },
     "name": "Tahoe OCR",
     "repo": "krishnanefx/obsidian-tahoe-ocr",
-    "version": "1.2.9"
+    "version": "1.2.10"
   },
   "tahoe-organize": {
     "files": {
-      "main.js": "sha256-jMhkY2BBAHcDNFuYvbqHROCBLHaM3dQIgSlyE/iJfGU=",
-      "manifest.json": "sha256-gS6IihI8kdCJ+fsnoj1n5FMu+r8zbcSAeyI0qxGAzIo=",
+      "main.js": "sha256-hq3MZzx88h0PhA6uN4O8vbTjc88HI39Fu/oKTQP0mSM=",
+      "manifest.json": "sha256-r+Ifqd0yGDAY6tIjx/SS+aVwqBP6QQyGXUAA9SRpPmU=",
       "styles.css": "sha256-PU2N41uZ7uHreGBksvcQOPjxoJ/OZ9pqFcut/6RZr7A="
     },
     "name": "Tahoe Organize",
     "repo": "krishnanefx/obsidian-tahoe-organize",
-    "version": "1.4.5"
+    "version": "1.4.6"
   },
   "tahoe-pinyin": {
     "files": {
-      "main.js": "sha256-Bap8vhqeur5B5rF4MiARDepDzqJXDNfrK6uAlB0qBOA=",
-      "manifest.json": "sha256-b5fBoc2UbMxrs+KZW3scowyX1EXAnXq1BWn05uFQMeE=",
+      "main.js": "sha256-6X3zW6IdEKA1+Re9BPuHSdZex+3LNGnRkBAAZcbCuHw=",
+      "manifest.json": "sha256-sn3PgQIHY5zpw+rx5h1oTOPsA/xSOE4F5NXL+aYuOiQ=",
       "styles.css": "sha256-e3KjOF/PE0TjpSdMPw4NT9P9n+HblqoL3yKHNa4oUeg="
     },
     "name": "Tahoe Pinyin",
     "repo": "krishnanefx/obsidian-tahoe-pinyin",
-    "version": "1.13.8"
+    "version": "1.13.9"
   },
   "tahoe-run": {
     "files": {
@@ -99333,6 +99589,16 @@
     "name": "Take the Floor",
     "repo": "jorritvanderheide/obsidian-take-the-floor",
     "version": "0.7.1"
+  },
+  "talk-to-vault": {
+    "files": {
+      "main.js": "sha256-F+bCbq8Ystj2r1DinwRl2C15EUq+cJ4f2kwww33iRSw=",
+      "manifest.json": "sha256-4bAVnt7lO/h/uGEQJEFzoF0Q67dUGi/Vj2dbEvPktq8=",
+      "styles.css": "sha256-5h5jYe5yzYL03BH8fWX0ZiyGPrW9hC/UcODAnSiScfM="
+    },
+    "name": "Talk to Vault",
+    "repo": "robertttbs/talk-to-vault",
+    "version": "0.1.1"
   },
   "talking-cards": {
     "files": {
@@ -99435,13 +99701,13 @@
   },
   "target-copy": {
     "files": {
-      "main.js": "sha256-A8XwlJvUJNkg28zn9fRnVYYk6ODRr7FwdfvFjinxt2w=",
-      "manifest.json": "sha256-t6mpfSKq8JX1RPl+5RuO18xoNObM/dGCXjsyDW9ATsg=",
-      "styles.css": "sha256-B3C5MA5W/r/XHmZUkRrkBC74Wje2ObQnrHmHs4kfWxc="
+      "main.js": "sha256-c5qRb/dCwMu4kklhFlTffIsuapkJYzNoGWSxdEHSG8c=",
+      "manifest.json": "sha256-pESKTV9UmWM+H7jScg6NsGvGKch/Zlel5Po1loZmii4=",
+      "styles.css": "sha256-6XSDEUN3UO6tmOO2SuxqJfYX6XMmJlaIuyNot96VsKo="
     },
     "name": "Target Copy",
     "repo": "tanjialin-labs/target-copy",
-    "version": "1.0.4"
+    "version": "1.1.0"
   },
   "target-pane": {
     "files": {
@@ -99682,16 +99948,6 @@
     "repo": "tailormade-eu/obsidian-task-export-plugin",
     "version": "1.0.5"
   },
-  "task-field-labels": {
-    "files": {
-      "main.js": "sha256-VCil6pzw4hVDUpuqS/D4Bag4Q4zD/PI0/DKDL2YOPt0=",
-      "manifest.json": "sha256-px297FVvdfokVgLY/4PMOeAn8Q/ENrJmLdxkJpqeUdw=",
-      "styles.css": "sha256-nHb+k5F0hVcqsASDlIF3x0nxsfxHMtrqpuyi57iiFdc="
-    },
-    "name": "Task Field Labels",
-    "repo": "theluckystrike/task-field-labels",
-    "version": "1.1.12"
-  },
   "task-flow": {
     "files": {
       "main.js": "sha256-SzF/iusU12bc31ImJaCgkUSnqvx4FRSb13d43Je9PHs=",
@@ -99794,13 +100050,13 @@
   },
   "task-list-kanban": {
     "files": {
-      "main.js": "sha256-6e4bcSuQzFZzxogkjDMxX42Cf6TeB8sUqGDG4HpFnuQ=",
-      "manifest.json": "sha256-51/1vVuAwIQ5YSJQ6tor4+Ou7GGA6sXTTAtNAgnfw/c=",
-      "styles.css": "sha256-IApX3hX62V9oeguuC5GYQW9MSfzoje02rIOOFK85muY="
+      "main.js": "sha256-a3d53fUw5bc1bRnFeY+rxmUCSMxjgBeYfn7LyG/szcc=",
+      "manifest.json": "sha256-Ci0fMl87T1CF9MgcD0Q6sjiYr4QpNYspREgStpxke2U=",
+      "styles.css": "sha256-G3LxNagPuVkuEmzidjuIdM1TtWigsVabhhVfYj7Q5QI="
     },
     "name": "Task List Kanban",
     "repo": "erikars/task-list-kanban",
-    "version": "2.33.2"
+    "version": "2.36.0"
   },
   "task-manage": {
     "files": {
@@ -100747,13 +101003,13 @@
   },
   "taxonomy-constellation": {
     "files": {
-      "main.js": "sha256-z2S0znvhNon0OAJuC560qxS39ouj5MTRr08MIo2JNWI=",
-      "manifest.json": "sha256-NTRnGbR2rXykBWyw1PQOUiRChxiBUREemznpRGSD2vY=",
+      "main.js": "sha256-5/gviUieg+aq5ThQ4TjG25VwlHvZJsFVNvXyNuJ78eM=",
+      "manifest.json": "sha256-WuqfvMASjNpSe7p06T5VaATDV6TEg38pgkfUn5wZ2q0=",
       "styles.css": "sha256-8z/gu2MGhatERtalcLUqPHIAlBapjpwheGYvZJg8720="
     },
     "name": "Taxonomy Constellation",
     "repo": "asstrole/obsidian-taxonomy-constellation",
-    "version": "1.1.0"
+    "version": "1.3.1"
   },
   "taxonomy-notetaker": {
     "files": {
@@ -100767,13 +101023,13 @@
   },
   "taxonomy-pdf-triage": {
     "files": {
-      "main.js": "sha256-BH9ow4WgzJL3//nK6dlI3Jvy98kzRyezeMd6FQX4azY=",
-      "manifest.json": "sha256-txziDBTj8vHYzWT34PW/JA7dp3NWgHL7r3irUtJlDVQ=",
-      "styles.css": "sha256-Ro/onzSABv4x2DsOKMzDWqXfl07bVcVcaB0gb5IcRCQ="
+      "main.js": "sha256-i/t7GDytZ4oDpGzG4z39zwEZURyFPjdSvTBaSOkqAeQ=",
+      "manifest.json": "sha256-vPBDcFmnXoziMSvW9MzqmKcdsXM2kHVu6ECPawVBSqY=",
+      "styles.css": "sha256-+VHbbWU0F/M7MyOxy8VevDVydZLGWx6gIYzUMYFcofs="
     },
     "name": "Taxonomy PDF Triage",
     "repo": "asstrole/obsidian-taxonomy-triage",
-    "version": "1.12.0"
+    "version": "1.18.2"
   },
   "tbdl-lucide-icons": {
     "files": {
@@ -100857,13 +101113,13 @@
   },
   "team-core": {
     "files": {
-      "main.js": "sha256-Ssdc5YJrAAp1lPdh2Qg5A6WSSH24Nn+kXFu0jXKkxic=",
-      "manifest.json": "sha256-ToWbQfCzZV4zzo7n8TNR5HI20QpHbzyiTo0Ytd9mDaE=",
-      "styles.css": "sha256-ml6HQQ+amhkFVW2ooVAqsprdN+E9YNrEeiJSNWp64ew="
+      "main.js": "sha256-eYrjJIASHPZNOH69Zc7v5OFoXAU8e8236PvIB+KXC2M=",
+      "manifest.json": "sha256-Sv1cDXiSI8b6q4zr4kvaGGqjxBx6P8xOOmUH6eIGSDQ=",
+      "styles.css": "sha256-sOVZlYM3pYGZgchYem6dhsPBzw90zt9lA0LetmY/vMU="
     },
     "name": "Oldeng Team Core",
     "repo": "zhewana/OldengTeamCore",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "team-manager": {
     "files": {
@@ -101206,16 +101462,6 @@
     "repo": "totok22/tencent-docs-publisher",
     "version": "0.1.14"
   },
-  "tend": {
-    "files": {
-      "main.js": "sha256-C70Dw8sVNfXMCiiQJ0JEd2IxE5ilSmdQt8s+kGYTTF4=",
-      "manifest.json": "sha256-3TxadsyLt4iMV2MvyNqAZcvTV+iB7miABmkArSAcc/g=",
-      "styles.css": "sha256-1uSriuf4sczOvWCLxxVQz8vV3wdUZ94b18PfffSSch8="
-    },
-    "name": "Tend",
-    "repo": "staringiht/opentrend",
-    "version": "0.7.1"
-  },
   "tengwar": {
     "files": {
       "main.js": "sha256-M1s76sTvUeW7CcMIcMlDp5hPWdrlu0Iap8KW84omfvk=",
@@ -101327,13 +101573,13 @@
   },
   "terminus": {
     "files": {
-      "main.js": "sha256-8ANu0wCSCS/wc1GuHbj8xFZjNq9/2UTiFeZcky9Iprg=",
-      "manifest.json": "sha256-NOmcO5vRAg7lxZ+C9yDtweG8GYpsIQsUmGqne3qgxBE=",
-      "styles.css": "sha256-oINJO5lI8NqE2Uv8KGPL8AFdqgD0xmSoTgdZWzR9QUE="
+      "main.js": "sha256-DDqai8AQy9pzTrq7RmcVIVqswYrTeNt4jn7aKqXD5uk=",
+      "manifest.json": "sha256-SDy0+Kj9du7Ut/xnxSscBZvwKitee89uGryIWQkEgxk=",
+      "styles.css": "sha256-AqTOTd2P605OeFRpQ0+TbVOjQ+Z0sF/7geNOEpMH55M="
     },
     "name": "Terminus",
     "repo": "notenerdofficial/terminus",
-    "version": "1.0.64"
+    "version": "1.0.65"
   },
   "termsidian": {
     "files": {
@@ -101622,6 +101868,16 @@
     "repo": "cimuyang/text-reference",
     "version": "0.15.4"
   },
+  "text-replacer": {
+    "files": {
+      "main.js": "sha256-Yj0jWvVCjoSc9DMQ1z7W2dGY+/mdzKUZXf1j6GzyOHY=",
+      "manifest.json": "sha256-w4azX22cFKMBHsI/Mv9jdQT6Mxp2pUomsiQLoA8SetI=",
+      "styles.css": "sha256-v4SC3nDTbibBcC7KvbQl/RBBTLNkxmlRZ+Rj+6MxH3s="
+    },
+    "name": "Text Replacer",
+    "repo": "wapply/obsidian-text-replacer",
+    "version": "1.0.2"
+  },
   "text-to-map": {
     "files": {
       "main.js": "sha256-YquHcc13/ETmzP/v7Dbiz+fP0gN3kgQEFslLYyHzft0=",
@@ -101782,13 +102038,13 @@
   },
   "tgsync": {
     "files": {
-      "main.js": "sha256-NhY7++mmHStfj8k6sp2B0KorqJu1VnRhIHoMzqtzE0w=",
-      "manifest.json": "sha256-vbrRO5+iA+4+MCrpyq2YqIthqbPnrTR39P5n6DvNcSI=",
-      "styles.css": "sha256-sZzx4UAU4iQ+WzKZeDbOvF8VhfA1uo1h/mrteczDVQ0="
+      "main.js": "sha256-3uCV5jKxUyUyxVPuZXrLqTisssJIKh8gFnUy9n2LJ/E=",
+      "manifest.json": "sha256-Qs9UisyNfZ/h2zFt5jmTOVl4kFpsnERZLiypFapAifg=",
+      "styles.css": "sha256-VSLft+/nzQ/hlSj+4ib8hAIKN/CfCJ5IGVjGBK1tGL0="
     },
     "name": "tgsync",
     "repo": "f0x1en/tgsync",
-    "version": "0.3.26"
+    "version": "0.3.29"
   },
   "thai-bracket-remap": {
     "files": {
@@ -101977,6 +102233,16 @@
     "name": "Theme School",
     "repo": "michellegdyason/theme-school",
     "version": "0.2.1"
+  },
+  "theme-studio": {
+    "files": {
+      "main.js": "sha256-BvO9Y/WjpikhcBN1os7m6ES/4YBMLGkMj95+iChEp4s=",
+      "manifest.json": "sha256-RMIWR/8CLnC8D9gXKMCKNMWyCMNdrxEDXr9R8PuSivA=",
+      "styles.css": "sha256-raqpFKaMjQdyer9FflpN/DAgZgq3qWJp/DOlTUKcL6A="
+    },
+    "name": "Theme Studio",
+    "repo": "zacry8/obsidian-theme-studio",
+    "version": "1.0.5"
   },
   "theme-view-studio": {
     "files": {
@@ -103451,13 +103717,13 @@
   },
   "todo": {
     "files": {
-      "main.js": "sha256-Ra0F0ovAdQYcEvGcr27A2b9EA+IfataWOtC+0SzxqE0=",
-      "manifest.json": "sha256-vuFCMmm3I0Hg45WD1h0YBB9GxP/l6tHAC1njdLYN3o0=",
-      "styles.css": "sha256-PWKBSeODtqJvbnaTPnCcXRWcLsnjK3wGi9Tp2Otd5vw="
+      "main.js": "sha256-SsCLKHWIoaMi2OCHDTJDJ4DYL6JyGeTRfP7kJ3+WOzs=",
+      "manifest.json": "sha256-JpLrmQA9y8A4jT8y4gLVghqXW0kSuDXTKLI5I44fGuQ=",
+      "styles.css": "sha256-G9YgKwKMe38rxFXY61anXsIZLUzb1MRd6nGkcfhzri0="
     },
     "name": "TODO",
     "repo": "zhuzhige123/obsidian-todo",
-    "version": "1.2.2"
+    "version": "1.2.4"
   },
   "todo-calendar": {
     "files": {
@@ -103764,13 +104030,13 @@
   },
   "todoseq": {
     "files": {
-      "main.js": "sha256-U6nSxfJVYdD9rDEZOFYe1yrIRpNi7Ik2LfdScb+5IZ0=",
-      "manifest.json": "sha256-B0GkohIiTi2nx1jgYYbn629J4MsWdr22ad8gzS5oRpI=",
-      "styles.css": "sha256-sg41N2fu/8YPf8n59YuTO4t2VvrVQl0cyOuucw1O2Ig="
+      "main.js": "sha256-W4AhXup0F6zQjJoJSC5miZ5a/DWOsBpGAGSFC9/QJ30=",
+      "manifest.json": "sha256-vm2NYNyeSnzJiXEiX6wd9ymGi9ZyBsaUKxHOZSOEw7I=",
+      "styles.css": "sha256-5UYQLwmK/DMS2Mvggcx2Dg6mzznNGI0W1bJzoCYO3a8="
     },
     "name": "TODOseq",
     "repo": "scross01/obsidian-todoseq",
-    "version": "0.23.2"
+    "version": "0.24.0"
   },
   "todotxt": {
     "files": {
@@ -103939,13 +104205,13 @@
   },
   "tome-connector": {
     "files": {
-      "main.js": "sha256-NdZUZ7BPSdckZRTeKVIe0MnqH8lE5WwIyYc4+N6RGN0=",
-      "manifest.json": "sha256-GleSw0zgVeGqaeCs32yjJ9tXY0d8JODJVvH49klaPI4=",
+      "main.js": "sha256-TWe78e5NduoerkClch1LY/7LECVAEOuUVVNA8o78xP4=",
+      "manifest.json": "sha256-TEcxmfHE86TL81A62miFPQfLP5jCnDjAhNCaUoYo6XQ=",
       "styles.css": "sha256-IjXDP3xq0z9eTE7lSFFbNwleu4NwDubbq6uKTnsfmmg="
     },
     "name": "Tome Connector",
     "repo": "tome-vtt/tome-connector",
-    "version": "1.7.0"
+    "version": "1.7.1"
   },
   "tome-reader": {
     "files": {
@@ -105406,13 +105672,13 @@
   },
   "twenty-eight-notes-mindmap": {
     "files": {
-      "main.js": "sha256-EQfvm1scBHep3Ht8MbJUoQol74osZsa+pilWRuFRz4w=",
-      "manifest.json": "sha256-02/6Pu7+3+WdY7F4f67yvnBl6JMtCUbRsIBCGztuM9U=",
-      "styles.css": "sha256-l3OlvxRlxYGxf99nxGrBzvz7+v9pec9ZbxeUw7KB1ao="
+      "main.js": "sha256-EXFa2QfXQ6JrJLR2H/oiZdaHDVMw20ZOVMIY8ML1Ei8=",
+      "manifest.json": "sha256-jNtVPfvcnG0olr2nwbuS/JEyiQoucyObHEbNdY2f0PU=",
+      "styles.css": "sha256-yUZb2h0ao2DttvWpnI60kHCp28eL04EnJuO/8WYlnOY="
     },
     "name": "himap",
     "repo": "ollwow/28-Notes-MindMap",
-    "version": "2.1.1"
+    "version": "2.1.3"
   },
   "twin-calendar": {
     "files": {
@@ -105819,13 +106085,13 @@
   },
   "tyto": {
     "files": {
-      "main.js": "sha256-QgUr/U1TfMWnLyH97ZXZ/X6hMIW9xSS24fKcwcWCa5A=",
-      "manifest.json": "sha256-0tjOhbmtKjsJBaIxFDqoxPJmGz0drXyzy7Mqfkn3b2E=",
+      "main.js": "sha256-teE5jvpmNRT3zf85LfeSl8ZcC+9yBstzuhPJtZ0yIaA=",
+      "manifest.json": "sha256-Xr8XM/KKqYW1HzlfjlQr6XtvHaq/YYpSQmMWVd1vJiA=",
       "styles.css": "sha256-AHAYgrNAR49zZtttk+9yhdA4THC5KvaYioxc8/qpSo4="
     },
     "name": "Tyto",
     "repo": "iparips/obsidian-tyto",
-    "version": "0.9.0"
+    "version": "0.10.0"
   },
   "uct-notebook-sync": {
     "files": {
@@ -106011,7 +106277,7 @@
       "manifest.json": "sha256-WQM1SZB1WWAHsKACeIQ6/brPZZ3r/paE9xsrUFfefk0=",
       "styles.css": "sha256-TYphqH+zMO5NyNtStT99w/NGiHX40onVNcijiDKAfU4="
     },
-    "name": "UNagent",
+    "name": "UNbot",
     "repo": "uncore-gh/UNagent",
     "version": "2.0.0"
   },
@@ -106492,13 +106758,13 @@
   },
   "unmemos": {
     "files": {
-      "main.js": "sha256-39rtJbiZLDXxCKWMn5RKqUXHn7hnLXHm4qY00HXTblg=",
-      "manifest.json": "sha256-suBUqh6RTGi9SRYN5TNNmw8AKDsR5U/RnKxr+NNDa7I=",
-      "styles.css": "sha256-uJctwG5V2xu1CEpXn++hW0iK2R3/QaNpU/MigCLHXkg="
+      "main.js": "sha256-DHa0LKgOPDHkkcFzq9FmxWAg5U4qU3xugjXv5RBTsFo=",
+      "manifest.json": "sha256-NNLyehnlsStfUAx11zSVvWldWWoE4gg4gDjEI9iPTHU=",
+      "styles.css": "sha256-BD8b/kXSswokeGOJHFo8KM/D6jrrXk9OpuJ8fySC1uU="
     },
     "name": "UNmemos",
     "repo": "uncore-gh/UNmemos",
-    "version": "1.0.25"
+    "version": "1.0.26"
   },
   "unofficial-fabric-integration": {
     "files": {
@@ -106562,13 +106828,13 @@
   },
   "unreader": {
     "files": {
-      "main.js": "sha256-CxFmxCMDRlSZIb4YFsGiyPbHMGeckSL8NcVCdNqmvsA=",
-      "manifest.json": "sha256-am2kbd2XhIf3ZiVsHZYGP/6IAzkK9Fs786zCNxS326M=",
-      "styles.css": "sha256-OFqSy/EjjNIG09n9e7Lci5sbcG8T8YV1ZHDcH8CeM2s="
+      "main.js": "sha256-NPl/Q20OZdt9nHHoYORGua59efUnvij4yIJSiwQkAtU=",
+      "manifest.json": "sha256-bbzC1oZ65cF8nVtId2ct/YRcDpdB4OGHt+tRw08+MKk=",
+      "styles.css": "sha256-UeOh+TZ+AlX8ygDF3CQb0lp+prrigwjWn9IHVmx5wUU="
     },
     "name": "UNreader",
     "repo": "uncore-gh/UNreader",
-    "version": "1.0.13"
+    "version": "1.0.14"
   },
   "unresolved-link-helper": {
     "files": {
@@ -107627,13 +107893,13 @@
   },
   "vault-fleet-sync": {
     "files": {
-      "main.js": "sha256-F4v4c8WNzUyTAMhsrGzhVXnviTmWSj99DVuiv9eo3/A=",
-      "manifest.json": "sha256-PiD8gi64brwziGTHEtCw7wjjHJPJWojABDq9g39k56w=",
-      "styles.css": "sha256-VeCurXjlpwT412yhhRbVUlLp1B0n4HmwJ1SOSTLorRo="
+      "main.js": "sha256-IGlPy+YLkUobz7+V0sASDASx6WNH9oqO2NLxcL5RI1A=",
+      "manifest.json": "sha256-y4VHunfj/8H7QAd5htYWA7ORsnkXyBBQGqY0N9+oLvc=",
+      "styles.css": "sha256-Tfzu7T9r8eGnUjkkuQyBaxCibKAc0VHbj1aHSUTj2sk="
     },
     "name": "Vault Fleet Sync",
     "repo": "asstrole/obsidian-vault-fleet-sync",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "vault-force-sync": {
     "files": {
@@ -107733,6 +107999,16 @@
     "name": "Vault Health Report",
     "repo": "bzucker4/obsidian-vault-health-report",
     "version": "1.0.2"
+  },
+  "vault-html-browser": {
+    "files": {
+      "main.js": "sha256-xCpZxK2+qWehB0z2ecNHmUMHZJBbzYMfoywiR5CE8Ag=",
+      "manifest.json": "sha256-BHInkIJA8jrm+9UHe7f9+O+VyROFDSmKFxuipne5Jrs=",
+      "styles.css": "sha256-yeIOs0u5iNKz7FC33F4nP9l3kXGgnaNTpsGUSyHqkVI="
+    },
+    "name": "Vault HTML Browser",
+    "repo": "dnarts/vault-html-browser",
+    "version": "1.7.0"
   },
   "vault-html-preview": {
     "files": {
@@ -108153,13 +108429,13 @@
   },
   "vault-relay-mix": {
     "files": {
-      "main.js": "sha256-sZqZpM1XxNAgBg3REARUL9W4yZQPrO9PBVJxTQKXhLQ=",
-      "manifest.json": "sha256-O2CmDm2rQeMvxKKQEx1KWZiDnDMH8+uqgPEEmd6W2JQ=",
-      "styles.css": "sha256-IwyDWCe7TMq9Hi1QPcE5w2JH9DCyH6RQ9NjRIwz7uws="
+      "main.js": "sha256-NT7F2wtohOZmZ1EyZF1THEubueBKePhm235ysG0uIYY=",
+      "manifest.json": "sha256-1RHTUn7fme7UUDezs5UldfifehfbIh6VQDs6G8f4R4w=",
+      "styles.css": "sha256-QfhbwGevnxo+xKEAyCZQ36Ivuhz6eb0dTpVczXGRTvU="
     },
     "name": "Vault Relay Mix",
     "repo": "ab11158/vault-relay",
-    "version": "9.27.0"
+    "version": "9.28.2"
   },
   "vault-reorganizer": {
     "files": {
@@ -108349,6 +108625,16 @@
     "name": "Vault Steward",
     "repo": "ibrahim1023/vault-steward",
     "version": "0.2.1"
+  },
+  "vault-stickies-bridge": {
+    "files": {
+      "main.js": "sha256-fkR/QDGahFSDa7OIsVQU4W2M9u10sTLG/nyILXCZp3c=",
+      "manifest.json": "sha256-jSM+ipdVqN6Oy6RjVCYctK6DTzhoHVr4sa7+cKDP21Q=",
+      "styles.css": "sha256-rZBT8SjRNcExHsnA7sop+wlFFNRH809dzMHsOJ4Mnck="
+    },
+    "name": "Vault Stickies Bridge",
+    "repo": "apoorvnema/vault-stickies-obsidian",
+    "version": "1.2.0"
   },
   "vault-storage-map": {
     "files": {
@@ -109076,13 +109362,13 @@
   },
   "verbex": {
     "files": {
-      "main.js": "sha256-XXw7gDeMOZ5fCQdjikhEIzrgM/aCPB6TO8eylFr4UG4=",
-      "manifest.json": "sha256-16FWIZ8xY7INe17g7vi27cUmrsPHpIW2dOfn3JOlNNo=",
-      "styles.css": "sha256-izCzMeETETjN3lYtf7EZwBiwfY91Mh1D4mig4vf1xHk="
+      "main.js": "sha256-ftLGv7lMFipnpRCUFgDuu/Nn9DiItoxkPDF+y5Ds4ak=",
+      "manifest.json": "sha256-ad1BLRx1cz2t4t+0fI8bqAnFTNA4Loehid2C7qKnqro=",
+      "styles.css": "sha256-U8nsDUj7jObLbxTi+w3VOES8EefSsx2tboNTHKhyAHs="
     },
     "name": "Verbex",
     "repo": "everydaymind/obsidian-verbex",
-    "version": "0.8.0"
+    "version": "0.9.0"
   },
   "verbex-dataview-bridge": {
     "files": {
@@ -109441,13 +109727,13 @@
   },
   "video-note-studio": {
     "files": {
-      "main.js": "sha256-jmqKuefb9EC+8XHv2u63w+oxcd6UVno158lrrq9EvFw=",
-      "manifest.json": "sha256-FnuZtBvHSKbEV6AR2OtOEanr0vBK4ll0Znkt+onJeq4=",
-      "styles.css": "sha256-4imGXnA2v+4yqNDvlpW5aLSUeubYLwboPEJCQHEpm14="
+      "main.js": "sha256-H2BS5312Gb/8rVwMX2oUDr1CAUXkW/7tw5hxnK3wt84=",
+      "manifest.json": "sha256-PDQ0HfqV1h4F5aVpgdu0RpBRgfVlNv4BjWO76MAVQ4E=",
+      "styles.css": "sha256-boi2efCfLQNSzvB26T8NfLGSTXA/4ke1MATw6ZzrU5Q="
     },
     "name": "Video Note Studio",
     "repo": "flowersea111222/obsidian-video-note-studio",
-    "version": "1.10.2"
+    "version": "1.10.5"
   },
   "video-notes": {
     "files": {
@@ -109579,13 +109865,13 @@
   },
   "viewgram": {
     "files": {
-      "main.js": "sha256-QRDJu2REylhEewWrwu4o9PjSja9VFzEe3BIuS2FFvp8=",
-      "manifest.json": "sha256-QjltmUHKLbhKL16KTFOYZlCaYwQhezShB+A1AEovNSA=",
+      "main.js": "sha256-bEuJRC+N/9Gcs/d8JcVgO7TPpjtoVZ+kV9rEXyt/KqQ=",
+      "manifest.json": "sha256-DP43/i0WIuLmgxmW3Lq8nq0eheZMOnyPBZjqsiqmhEk=",
       "styles.css": "sha256-8jbULzw2W1GS9roDM8ozvUvpldiq5ByXG3h9F36JTow="
     },
     "name": "Viewgram",
     "repo": "devguyrash/viewgram",
-    "version": "0.1.8"
+    "version": "0.1.9"
   },
   "vikalp": {
     "files": {
@@ -110179,13 +110465,13 @@
   },
   "visual-math-editor": {
     "files": {
-      "main.js": "sha256-KA/P65NdkJfnRvtxvMzZPMywKcqi9A9Pj+UPayynQJQ=",
-      "manifest.json": "sha256-VD0ozpsIQaYOsyKQdKoUOvKjF3wxMZFJe85UqFrCVss=",
+      "main.js": "sha256-WOlsW0nFDJYTxYaB/0KgnN5EefkiweNG/SYEyVe3agw=",
+      "manifest.json": "sha256-+nNzdNNboxGuERmygIGDt1QSivEnNIqLE88jb99ZQDk=",
       "styles.css": "sha256-9I/0TCAZbHzsbiP1/dERBXanQQuHLPC8ZF5ky3IXLy0="
     },
     "name": "Visual Math",
     "repo": "oranipost/visual-math-editor",
-    "version": "1.1.3"
+    "version": "1.1.4"
   },
   "visual-notes": {
     "files": {
@@ -110706,13 +110992,13 @@
   },
   "vps-publish": {
     "files": {
-      "main.js": "sha256-giB/HEZIagHfMJaI6To5C3AUCx5Y1GfJi1eCGUz8HG8=",
-      "manifest.json": "sha256-WhL2dtBDkiWDiwpYEFIPsWuggMHmHYRLzvLvknII7Fc=",
+      "main.js": "sha256-v9viDEFZ3btnMG3JAIompDYCBKMSAKZMajyPf7AImrM=",
+      "manifest.json": "sha256-cqcYSLDGHyEXcwi5Y2jUWlZJEj0AbqPkrPS7lERLGaE=",
       "styles.css": "sha256-pcsZtTyuG38F8u7KJ8zCB9R8kLeAl0afTCK1HXX9om4="
     },
     "name": "Publish to VPS",
     "repo": "jorouquette/vps-publish",
-    "version": "6.28.9"
+    "version": "6.29.2"
   },
   "vscode-editor": {
     "files": {
@@ -110845,12 +111131,12 @@
   },
   "wallabag-sync": {
     "files": {
-      "main.js": "sha256-zoJIqXe/3z+/IxySydvMYogIj3o/Anc3jG/8irTdkGs=",
-      "manifest.json": "sha256-fPipzPZn5bHL1n9/UjoXHm9jV7dQJpFBfEagGoIqV1k="
+      "main.js": "sha256-3HypqQAop0J7TxSXRtY8s2C7KgIKChPbFJejfQEsPwI=",
+      "manifest.json": "sha256-yzNjFZP767S0OLjV9Z/TBM3Cq8B6rVd3Kg45wAAKrsM="
     },
     "name": "Wallabag Sync",
     "repo": "agentoprimus/obsidian-wallabag-sync",
-    "version": "0.5.0"
+    "version": "0.6.0"
   },
   "wallet-blockies": {
     "files": {
@@ -111182,13 +111468,13 @@
   },
   "wb-web-clipper": {
     "files": {
-      "main.js": "sha256-2E+VVE8NZwXZTyV1xfgACB5XbqQ2Sa/birC9j8xVXKQ=",
-      "manifest.json": "sha256-XbiUoy4+BXIV4y5U8dbEZpmienHB/HnvUKgW/fpqI6A=",
-      "styles.css": "sha256-hKXlPhrX87jGPYr2BaGT0Vk6fAlSC155JS/axRBP8KI="
+      "main.js": "sha256-EXmg6nY6gvx2R56SstqfZrGWGKfxXOLxkEan03eK9fY=",
+      "manifest.json": "sha256-pbijuTcjNg/Lb9URyWXixR0iXOZCkRre4ccNi87e5GI=",
+      "styles.css": "sha256-m0peFoVzViSoc+882+KlfhWHKxx8AsgLTLQRxOthKk8="
     },
     "name": "WB Web Clipper",
     "repo": "awanfen-sh/wb-web-clipper",
-    "version": "1.0.13"
+    "version": "1.0.16"
   },
   "wcc-base-views": {
     "files": {
@@ -111209,6 +111495,16 @@
     "name": "Weak Link Auditor",
     "repo": "stef4678/weak-link-auditor",
     "version": "1.0.2"
+  },
+  "wearmuse": {
+    "files": {
+      "main.js": "sha256-2sNsnBbgWRwTu9/FHNPVInBSCIvKQPsXFGhzM3f1p2c=",
+      "manifest.json": "sha256-Qzw2FN3BQssGfDXMr0BPNUajrbI53LATxkjdWmtFA/Y=",
+      "styles.css": "sha256-lDp2N6BW4uu2aUj/C2S691S9zHmS8dY4xOyw6B7dR7I="
+    },
+    "name": "WearMuse",
+    "repo": "juicylele/WearMuse",
+    "version": "0.7.2"
   },
   "weather-bar": {
     "files": {
@@ -111262,13 +111558,13 @@
   },
   "weave-epub-reader": {
     "files": {
-      "main.js": "sha256-lcVQLe6DDlzVOFX36U6bi2v29KTXcJDzsB5JTpnpADw=",
-      "manifest.json": "sha256-sUSqdHQpast3Ln4SdzMMh7ohw9V4cbiRhZPY8wOOzRQ=",
-      "styles.css": "sha256-6xu68ZJeIH7/2a6bl/bdH34Ytkm8Wa408lHI47HUrWs="
+      "main.js": "sha256-vwawzNlNFRpqNmmLrB4fmIzJGtwI9iJZSanpjQ/6L14=",
+      "manifest.json": "sha256-GDqeOzCJXoi8bq6aRNU9eSL2+YjKx3fU5FlXZ6ZzrZE=",
+      "styles.css": "sha256-ZkdSGCiqMAjtiVYWU+cXD3mnDt1T29BKS35WnzG4ilc="
     },
     "name": "Weave Reader",
     "repo": "zhuzhige123/obsidian-weave-reader",
-    "version": "1.2.6"
+    "version": "1.3.0"
   },
   "weave-exam": {
     "files": {
@@ -111628,13 +111924,13 @@
   },
   "wechat-note-helper": {
     "files": {
-      "main.js": "sha256-2waNBNljVNnOz/auVpdFDftslYTLesPPaeLHiqRGgyY=",
-      "manifest.json": "sha256-FN4J/zE3m+kdIPiuIuU1TrumtjroZ1xxsXXUqhHsVxA=",
-      "styles.css": "sha256-p2SznwxNe9xJLfMBegTjbrCnvx/WFQmI8xWuFlUQN24="
+      "main.js": "sha256-kpCMLc8sUrSDv2r26QmDVLt9J84IrRasj8cmPwiqOSk=",
+      "manifest.json": "sha256-qj8CDRPESgECujBd/kF9w6osUk6D5Tcl2LkL0T//op0=",
+      "styles.css": "sha256-5m503fzXCjCpfXjkUn4U9w9/MIV7hqvcyMDI8SYJm3g="
     },
     "name": "Bi Ji Tong Bu",
     "repo": "notesynchelper/obsidian-notehelper-v2",
-    "version": "3.2.17"
+    "version": "3.2.18"
   },
   "wechat-obsync": {
     "files": {
@@ -111687,13 +111983,13 @@
   },
   "wechat-studio": {
     "files": {
-      "main.js": "sha256-08lM6zGdJO7AFMs1bVTckkoNiX/42Rl/gIBWV737iMU=",
-      "manifest.json": "sha256-u1QfLz0S0xJaFAXR2oZ58dpaGVZdBa4PlLMTkzZUjrc=",
+      "main.js": "sha256-PwoHqVd05llkOsGGfS/1Y/NC6Y8xOTXwsnpE74Bgji4=",
+      "manifest.json": "sha256-5BH1Nb5v5jr4wpPDtk99axR9Zn/zJVxfhPP9iViF070=",
       "styles.css": "sha256-AavKmBzdp7sBNHcjTSiqlLjYBF0CWfWDyHDs3cWdnlI="
     },
     "name": "WeChat Studio",
     "repo": "lqshow/wechat-studio-obsidian",
-    "version": "0.4.17"
+    "version": "0.5.0"
   },
   "wechat-workbench": {
     "files": {
@@ -111821,6 +112117,15 @@
     "name": "Weekly Meal Shopper",
     "repo": "arangutambo/weekly-meal-shopper",
     "version": "1.0.1"
+  },
+  "weekly-memos-sync": {
+    "files": {
+      "main.js": "sha256-Yx2PxWftEB4AsRPcP3aiUW8lZaKYg6oABvZO7+L2lUA=",
+      "manifest.json": "sha256-3Ob4lebFo4qpXxI67AAAoXanB/wbdjZRFcLGy34iIKk="
+    },
+    "name": "Weekly Memos Sync",
+    "repo": "baoyx007/obsidian-weekly-memos-sync",
+    "version": "1.0.0"
   },
   "weekly-notes": {
     "files": {
@@ -112338,13 +112643,13 @@
   },
   "wiki-paste": {
     "files": {
-      "main.js": "sha256-X9KO+erAKaahZMoJo2mw0hR51EyyVfOFbpPETo1ijmo=",
-      "manifest.json": "sha256-QEcl9ZFXSXBzHxUtwFDBvmj8paZ1gYqXKeYwcYzynpM=",
+      "main.js": "sha256-ftLnOUTd0VjM5q8EESm7w9+INtl2jOvNHikesBR0pk0=",
+      "manifest.json": "sha256-whue+efAM2aILOicu14C0V3QM8Cfru+aDQLUZsHlu7o=",
       "styles.css": "sha256-HwkXNQwEq9bTMvQvmvOmvV+vBFYxQ+s27/mVhZVx30U="
     },
     "name": "Wiki Paste",
     "repo": "hawaka6667-dev/obsidian-wiki-paste",
-    "version": "0.2.32"
+    "version": "0.2.35"
   },
   "wiki-summary-normalised": {
     "files": {
@@ -112456,13 +112761,13 @@
   },
   "wikipanel": {
     "files": {
-      "main.js": "sha256-34nAg0IxVr/FLASlYD/PPRaXtInlB7oaHXI+EmWHx9c=",
-      "manifest.json": "sha256-9NcpqJf1wj1XpCNs2IMgOgzasPpqd3PazuQi/JPyBRk=",
+      "main.js": "sha256-VtUjWc7xQ3Xyf5WtKk5T2K4jGfA5H+i47q2d9b1M7lg=",
+      "manifest.json": "sha256-tzb0IbTn5PW0lEdlfXvUF164fIKobjY8w5Zi5B7MtIg=",
       "styles.css": "sha256-VUN08FUyYYQyuZQqqcyhu1sTNCq+d9rrNIWATmpvxuc="
     },
     "name": "WikiPanel",
     "repo": "atelier-recherche/obsipedia",
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   "wikipedia-importer": {
     "files": {
@@ -113332,13 +113637,13 @@
   },
   "workspace-plus-plus": {
     "files": {
-      "main.js": "sha256-zFxxsvDuIyd4z4gG4Bhr0o0vUkErmoJZAl6KkfoF0O0=",
-      "manifest.json": "sha256-8sO0UeeGDv6NUv88xrmw6PCNmC8xyUM8ju5eFwtvd4I=",
+      "main.js": "sha256-wlPogT4hWDGAP9U3jG2hmKpsVCmoFhvoxhLhEpQE5eA=",
+      "manifest.json": "sha256-IZ826GNPs/wJhPWKzo3Bt2KKSKK+fD+v2lnFoPjTix0=",
       "styles.css": "sha256-H6n+Nr0QDywG7r4qR+nKmt0CC3b8q/YJl2QQKpYnQ7M="
     },
     "name": "Workspace++",
     "repo": "s1m4ne/obsidian-workspace-plus",
-    "version": "0.12.0"
+    "version": "0.12.1"
   },
   "workspace-preset-kit": {
     "files": {
@@ -113650,13 +113955,13 @@
   },
   "writing-den": {
     "files": {
-      "main.js": "sha256-mb0BqrJyIjk9CVZKSKyTqrljIcQtq2xFLSmNXejBJyM=",
-      "manifest.json": "sha256-6U4+PQKdKtoTfYPm+6Xm6RAqaau+kyyMDfvVST09vV8=",
-      "styles.css": "sha256-7dzFypsrxeTThP5mLA/mj+mu1YWSFASd9iS+0IQ9YBU="
+      "main.js": "sha256-FPGgneDphxt77cGSOvZo/pFPymUzVjQkRC9NJtnt7bA=",
+      "manifest.json": "sha256-MOLZnOgFquixKadtBfAWykvEwQSH52aY/ugXCbnHXDI=",
+      "styles.css": "sha256-tApiveSvc2WWiVzHC2DCM0hqjOfxWgNDxJD+qPMGwKc="
     },
     "name": "Writers Den",
     "repo": "erankatz2020/writers-den",
-    "version": "0.9.2"
+    "version": "0.9.4"
   },
   "writing-goals": {
     "files": {
@@ -114018,13 +114323,13 @@
   },
   "xiaozhitiao": {
     "files": {
-      "main.js": "sha256-e7IPWDj5WnS2c3NxrFznVR6xcH5m+9gpgMWkM7A/igE=",
-      "manifest.json": "sha256-UPoX+QEMn7rgFBscDqJTQJwa1qcfegDX8yeomxqULAU=",
+      "main.js": "sha256-XREjFe9kn6Z5m6N5lkFOJWbEKMy+z3O6FP9UVTNJveA=",
+      "manifest.json": "sha256-v3zTKN3AoBeJlt7TUBY4GY6/9X7xbDNVHZqTFDn3gPQ=",
       "styles.css": "sha256-iSnfKFBr+uqw/zJB0GB5NWBOkuaHhjfswVBqAqnyNxA="
     },
-    "name": "Xiaozhitiao",
+    "name": "Xiaozhitiao - Note to Image",
     "repo": "yuanfoudev/obsidian-xiaozhitiao",
-    "version": "0.5.3"
+    "version": "0.5.7"
   },
   "xibao-image-flow-gallery": {
     "files": {
@@ -114267,13 +114572,13 @@
   },
   "xwiki-publisher": {
     "files": {
-      "main.js": "sha256-N+QeVLx/hLH7HBRU2Ab+NFxDcpW15DAvg3za38V5Umg=",
-      "manifest.json": "sha256-T7mDI+3U4WnR57AvJgb+PoqkXwrgnN2ZwaLXNn8ag24=",
+      "main.js": "sha256-z8D6fgOff7WfHvyB368cBLQuuq0OhaQSgGr13YIlgU8=",
+      "manifest.json": "sha256-T9VfF+TEnE+61BiSb7ESuiFfyGurUHrgWw4laBO4UJs=",
       "styles.css": "sha256-IetPLwTINDsN5aTDcvDhw8YY+KvO2+ijm9hUiI5ksPw="
     },
     "name": "XWiki Publisher",
     "repo": "tunahanaltintop/xwiki-publisher",
-    "version": "1.12.0"
+    "version": "1.13.0"
   },
   "xxljob-flow-atlas": {
     "files": {
@@ -114634,13 +114939,13 @@
   },
   "yh-inklight": {
     "files": {
-      "main.js": "sha256-QsC/nDSHk6eKSzVbh0AvqeQJbaljlkp78kQVwQwZK3M=",
-      "manifest.json": "sha256-EZLm76oD7F+FuXbzRCODPaFRgKWBaDgIwYPkRSna9+U=",
-      "styles.css": "sha256-m5FBylTg4i/cXnRzULIyR6nxDvxUqeNK01c7N1W0gP8="
+      "main.js": "sha256-A5W2vz1rWlTmBVgIumuY7ezGlirkIYXHXF2kJvGONPM=",
+      "manifest.json": "sha256-UVfyKkEGsVBqpjd2X6XWH/P8dogmy+a0XehPcdxCbmU=",
+      "styles.css": "sha256-hY/V9dOhxkzi9qKxWe6xx7ZZ0TZhnnpPn9iiClW6KGo="
     },
     "name": "yh-InkLight",
     "repo": "rezonegame/yh-inklight",
-    "version": "0.23.9"
+    "version": "0.24.11"
   },
   "yh-mp-preview": {
     "files": {
@@ -114744,13 +115049,13 @@
   },
   "yoofloe": {
     "files": {
-      "main.js": "sha256-KnZhnuy/a8KsCnagiRVwiKtHK4PJmmqy5S8pZ0ZA6ZM=",
-      "manifest.json": "sha256-4hRvyRM5qs+fghJYl5SngnCGFpE+odiTXwUBrrbVNKg=",
-      "styles.css": "sha256-i5tfa8KrQgE66Q3uHY9ILKESyL8UPCkEbuRi0J3mq+c="
+      "main.js": "sha256-0Hh1SGwNYilFOGZfHy2vkq/YyifnhBHBY2vs+UEmLmI=",
+      "manifest.json": "sha256-h0maHLQmYh50v3o5pvGio4qJJ4hOruyAyU9+sxXC3uo=",
+      "styles.css": "sha256-p5ADibedqlVBUWdh+vrq3bjRW/ITJcYV+xw7DhAvzoU="
     },
     "name": "Yoofloe",
     "repo": "yoofloe/yoofloe-obsidian",
-    "version": "0.9.38"
+    "version": "0.9.49"
   },
   "yori-dashboard": {
     "files": {
@@ -114832,13 +115137,13 @@
   },
   "youtnote": {
     "files": {
-      "main.js": "sha256-pJv+2m1wKKESwYiGTQ2lPi3JeYZO/dnrHRqrswyoRro=",
-      "manifest.json": "sha256-aNsDee/K0oRsclN1mE8BdMHbH0K2Q0mgy8+WPFCe+R0=",
-      "styles.css": "sha256-DB4jBTUbs+V1Cxaas9Ie8oqnJRNyuv9PtzlSr4LyImc="
+      "main.js": "sha256-AWPraEdp3jPlYEgq8CYjxkViJJQAHAjDd6D+tYgzq3w=",
+      "manifest.json": "sha256-zHQZ/qRTzNV6p5smfaKZuO6CMSfwrnszspzJrfIyyIk=",
+      "styles.css": "sha256-EVHYNkUyXrvQWGt1itn6I1EIOehiK2dCx2SI93Ay7ak="
     },
     "name": "Youtnote",
     "repo": "khaldevmedia/obsidian-youtnote",
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "youtrack-fetcher": {
     "files": {
@@ -115283,13 +115588,32 @@
   },
   "yuque-sorting": {
     "files": {
-      "main.js": "sha256-PVzYVErZ+kb/t3OYq11J6m9amR04MqDxenHm6hUkDPo=",
-      "manifest.json": "sha256-kX3MTBujnr73JzzedWI+1F/WNgOz4QjOTTusUM3XwWw=",
-      "styles.css": "sha256-C6DYZ7lDDnGnTpi/Ohf8qZx8zuqVsuShylZF5Gmf6F0="
+      "main.js": "sha256-TgH0PElzIzUK4UM6E9jkZZH6W7mJuag6APZrqxrjm4I=",
+      "manifest.json": "sha256-W4I2vyq/VK8PMljKkBolTuBsvb5Q1lsJKdPngno283w=",
+      "styles.css": "sha256-ZgwJ8Lk9gWlxCNceeq90ldQ1rc2HTyJ3eNbLc/cBWyI="
     },
     "name": "yuque-sorting",
     "repo": "cyrusgpf/yuque-sorting",
-    "version": "0.3.12"
+    "version": "0.3.13"
+  },
+  "yutori-bullet-journal": {
+    "files": {
+      "main.js": "sha256-IpT2GUBYzY+rF87zF0lscu5/yfMgJMJkhWN0a9t8hR4=",
+      "manifest.json": "sha256-YJ2CbuYA3i687laxHLSsE+VUCpbDBc9ODskTzI6EXdg=",
+      "styles.css": "sha256-5rXxIj23k5HfR0qJ5SCixyvg6KccCuqZdik0mXei/Lc="
+    },
+    "name": "Yutori Bullet Journal",
+    "repo": "yutori-kun01/yutori-bullet-journal",
+    "version": "0.3.1"
+  },
+  "yutori-sync": {
+    "files": {
+      "main.js": "sha256-3FovupXqQmjIQU7lMcM/6nnpDzWB4raFjkI1yoa21YY=",
+      "manifest.json": "sha256-K9VzV0nU6c9CuiGiXGzLAdMbqb+8nmx5gE07lyaB+9I="
+    },
+    "name": "Yutori Sync",
+    "repo": "yutori-kun01/yutori-sync",
+    "version": "0.2.3"
   },
   "yuzu-bases-plus": {
     "files": {
@@ -115303,13 +115627,13 @@
   },
   "z-exporter": {
     "files": {
-      "main.js": "sha256-GQIxXFP5xhJrChms2Um/kW7b2xe/vbCgqZJ4WnJEnjk=",
-      "manifest.json": "sha256-WYArfKVAa1z8bF2rlKElWSJ9VgeBucamiEX84ra+Wbg=",
+      "main.js": "sha256-ICK9kPqzH1MIAkMXfHHKWvLWcsxCONmBkMwulgyFTlk=",
+      "manifest.json": "sha256-81FAqhKykE2NHoM1i8IAyK5TueKst4/Ofl0s/E8cupw=",
       "styles.css": "sha256-JwBVZy8Q/pAmc14DVUWlToMOrirz4Owe642v4ZvA064="
     },
     "name": "Z-Exporter",
     "repo": "eugenezimin/z-exporter",
-    "version": "2.1.0"
+    "version": "2.2.0"
   },
   "z-machine-player": {
     "files": {
@@ -115481,13 +115805,13 @@
   },
   "zettelkasten-navigation": {
     "files": {
-      "main.js": "sha256-g+dtuYONWgqxkdFnrQ/scBd8twbxt7L02zCBZJTRXnQ=",
-      "manifest.json": "sha256-qP9TdTlWTB9/NMGLjr9BgoaB/jiGsBnFGJ9XhUkzBrE=",
+      "main.js": "sha256-8KHTQ8qxulNOLee50kTgh4ZPNcTNjp7dEcMABx0nPmE=",
+      "manifest.json": "sha256-HeM7bzrjmMNUOpoQjg9TF7v4Oxd2t9ffMfwF41KB670=",
       "styles.css": "sha256-VQ/tyX9Q2k0D+XuOY+XpRgiV21dvbIg5elM1njVFteQ="
     },
     "name": "zettelkasten navigation",
     "repo": "pkm-er/obsidian-zettelkasten-navigation",
-    "version": "1.1.20"
+    "version": "1.1.21"
   },
   "zettelkasten-outliner": {
     "files": {
@@ -115626,6 +115950,16 @@
     "repo": "falling-anyway/zhushroom-calendar",
     "version": "1.0.6"
   },
+  "zhuzhu": {
+    "files": {
+      "main.js": "sha256-a+HMeJ/04DbeuwVe8L3WATQMhrymurCC+ThMaKwMg30=",
+      "manifest.json": "sha256-GMIVJwhfidB1prhLaTd/GRk6aX/EK4RcfTLl+Vu7aLI=",
+      "styles.css": "sha256-xVASPfbSx86WfBTB/tGMbVsznMwzjc2+O5YxW2JGKdo="
+    },
+    "name": "77 File Manager",
+    "repo": "xzyyezhuzhu/77_File_Manager",
+    "version": "1.0.4"
+  },
   "zibase": {
     "files": {
       "main.js": "sha256-5n+9gLrp54DfScNbaYju9k6lkCS9nZDieoT4GEeNM2c=",
@@ -115706,6 +116040,16 @@
     "repo": "aidenxu-1/zj-html-studio",
     "version": "0.5.5"
   },
+  "zk-mindmap": {
+    "files": {
+      "main.js": "sha256-zyBwydUL6ozRMRGoZpLvTFxfZ+XGnerJTaPh2QRByyg=",
+      "manifest.json": "sha256-33TxUnR9xCnCgOCJLuWU5h41qxhcVNG0WPnFk7BCRi4=",
+      "styles.css": "sha256-YynnX/KssGO1LoXEbT8AQSO2pBBPQryU4ss8dWPQs+Y="
+    },
+    "name": "Zettelkasten Mindmap",
+    "repo": "yvonnecoco/zk-mindmap",
+    "version": "0.1.1"
+  },
   "zob": {
     "files": {
       "main.js": "sha256-evsDbFVhzxFfIXY8/MLgai9/Jbm8z2HV+QNsJo8f2s0=",
@@ -115715,16 +116059,6 @@
     "name": "Zob",
     "repo": "chrjx/zob",
     "version": "0.0.8"
-  },
-  "zoho-znote-import": {
-    "files": {
-      "main.js": "sha256-FnFotE9sCN4blerV9zTEKfkPr7e4W7d0ldIU8QU/ktY=",
-      "manifest.json": "sha256-gY6YN3x1Vl+VrpE6zuQnwMbIPjXlIrl9OdBD50TSgiA=",
-      "styles.css": "sha256-OwEzkJ1KrRUvkQLsGTSRVGoGchDm6jRXUSauQbWyke8="
-    },
-    "name": "Zoho Znote Import",
-    "repo": "theluckystrike/zoho-znote-import",
-    "version": "1.1.11"
   },
   "zone-overlap": {
     "files": {
@@ -116134,13 +116468,13 @@
   },
   "zyx-plot": {
     "files": {
-      "main.js": "sha256-GKsLlbA6HgLCsZ1BedlrVmsnyiz/R45BrgqPvU6RaxQ=",
-      "manifest.json": "sha256-Rixc3TIMZTFVwe++0u8BLsaKUU2guy27o4ZgItfoEg0=",
-      "styles.css": "sha256-GsrkGIo5sulMr+WI7sfUO2aV1nVbyWof/QSPrjTpI1A="
+      "main.js": "sha256-lqU7FAE9kD7kQ9h3X90MlMNfbFTth9GarVx68RWzv+I=",
+      "manifest.json": "sha256-7Js21kJHUnF8L+i5AQmdMwROivJcXdR9okkSHNvh/B4=",
+      "styles.css": "sha256-RAIdLAkLRM/aMBjQ0fPnL80B7mGoOvpGgZ5aVveJMx0="
     },
     "name": "Zyx Plot",
     "repo": "kapilsharma/ZyxPlot",
-    "version": "1.8.5"
+    "version": "2.0.0"
   },
   "zyxdraw": {
     "files": {
