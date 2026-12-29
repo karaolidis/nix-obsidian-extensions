@@ -491,7 +491,7 @@
   },
   "aion": {
     "files": {
-      "manifest.json": "sha256-tpaW1sSoaF6OSJtSJ5S2H/+6kj87wzZ/y5ApSlbZmF4=",
+      "manifest.json": "sha256-SnjyIBKqUm/zRi+lqv5agaKwkFrZiEB+1zWgmxhvzyk=",
       "theme.css": "sha256-7ThFNM+DmcMkvz/H3n6chGhuadrEQSalo9oxelOJA84="
     },
     "modes": [
@@ -500,7 +500,7 @@
     ],
     "name": "Aion",
     "repo": "sltsh/aion",
-    "rev": "eae879c8164346c8ee35b1235ce102982db83e39"
+    "rev": "9c651d171746a787c91481793932d5910203e0b9"
   },
   "air": {
     "files": {
@@ -2170,6 +2170,19 @@
     "repo": "vhbelvadi/obsidian-carbon",
     "rev": "4b2d912a6538f5500ca586382c38e6dc08cdde84"
   },
+  "cardigan": {
+    "files": {
+      "manifest.json": "sha256-h8gLj9B1SiFApwvYX/R9FSS9VDBasgKTi9YPULxZs8o=",
+      "theme.css": "sha256-/Cd9GxT1BH80+PTy0wd1/AOXRk1wi1GTxRegTMX7rcs="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "Cardigan",
+    "repo": "trongawesome/cardigan-obsidian-theme",
+    "rev": "3d1e2b416058b00388499b900d551b96377890fe"
+  },
   "cardinal": {
     "files": {
       "manifest.json": "sha256-jnrLM2e48do2qBhEZc38ZMjHmEx0wE1sY2pg3uTpE3s=",
@@ -2259,7 +2272,7 @@
   "catppuccin": {
     "files": {
       "manifest.json": "sha256-JnZ1B/nraVJ+WBi1lUKjB7HGuxoNi0N2YrfyW8j56QA=",
-      "theme.css": "sha256-hLR32kfDGgWOv7PPxPUbh+yW+dbtqwH7CRhTEgoSKqg="
+      "theme.css": "sha256-W5aJOz294fa4r9bLg4RY+tRYxxVYJvCoco4yIDodMCo="
     },
     "modes": [
       "dark",
@@ -2267,7 +2280,7 @@
     ],
     "name": "Catppuccin",
     "repo": "catppuccin/obsidian",
-    "rev": "495c6f0d6e50074cfad59a07a5c42d1837cf5672"
+    "rev": "4e3fcc76bddd56296c311e83e64b6af26ead0f80"
   },
   "catppuccin-native": {
     "files": {
@@ -2800,6 +2813,19 @@
     "repo": "brightwav3/Coding-Agent-Theme",
     "rev": "f3e183e444a34764c8b226f08dfe902b03158fd8"
   },
+  "coffee-folio": {
+    "files": {
+      "manifest.json": "sha256-fiaYdasbezoT5y6xs2dlqLvDTVBceZ1Y+B19s7JLbWA=",
+      "theme.css": "sha256-quawlSX/Q0lBpIlI6iMuhywuYG8w/B9nP5mxjnh5O9c="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "Coffee Folio",
+    "repo": "regawaras/coffee-folio",
+    "rev": "69ade9f58ab9756a43f36e0571645964ed64405b"
+  },
   "coffee-gold": {
     "files": {
       "manifest.json": "sha256-SqRPFn948I83LMgp8fD3XHFU+GwfdwWieUGNRF+sLPM=",
@@ -3288,7 +3314,7 @@
     ],
     "name": "Cyberpunk OS",
     "repo": "white-wolf-dv/Cyberpunk-OS",
-    "rev": "8fa4444b420b13109fe1fc4baa7336fbe24fd012"
+    "rev": "0ed80edf57002f29a075b4e522c9dd6420fa253c"
   },
   "cyberrust": {
     "files": {
@@ -3938,15 +3964,15 @@
   },
   "dracula-official": {
     "files": {
-      "manifest.json": "sha256-UV04fWPXK+QM8bERLn+i9zDN0QryuEbUGU4O7h/NYgY=",
-      "theme.css": "sha256-gN7vEumRrCEJ2E7qqlb3wbAEk+LsHDAmPBvOOQtjgZ0="
+      "manifest.json": "sha256-ylL5lcAANk1PoUB/TGydFnucjsrVDx6MPvEYuuUEafM=",
+      "theme.css": "sha256-vTlvy051a0h+kdyOhymSlu1HGhP6HIqsnPOrD0IAqno="
     },
     "modes": [
       "dark"
     ],
     "name": "Dracula Official",
     "repo": "dracula/obsidian",
-    "rev": "778162814d4c4abe18d951008907ac1fc8b7d89f"
+    "rev": "35138f19e6ba7cdefb6bd7228091de4165998366"
   },
   "dracula-slim": {
     "files": {
@@ -4198,7 +4224,7 @@
     ],
     "name": "Electrocution",
     "repo": "monapdx/Electrocution",
-    "rev": "27f95c6e789e029f768418d79c1143b4b59fbb4a"
+    "rev": "1de9baa0f092139c2a4d7932f6e676ab361c6251"
   },
   "elegance": {
     "files": {
@@ -4418,8 +4444,8 @@
   },
   "enough-light": {
     "files": {
-      "manifest.json": "sha256-mz2qm3W1nqj0nd/VxHizE9OEZF0Otbx4vkoOn3OJIYs=",
-      "theme.css": "sha256-gg/JuAKWMkWiK9Eoa0+iGBGTrUL2WIcqgtLxjI1jSgQ="
+      "manifest.json": "sha256-vgg7Ky4NcjGc9yx00d9+GxS6cqb4hUrEAc2MzHJtKjg=",
+      "theme.css": "sha256-flYnJUyEHogJhG7tD1eHVQE/HxnLxm7hbya9fmhZ+ug="
     },
     "modes": [
       "dark",
@@ -4427,7 +4453,7 @@
     ],
     "name": "Enough Light",
     "repo": "godlen4332/obsidian-enough-light",
-    "rev": "b6c2e65316ecb8af5d65b6e7cba6674fef84a162"
+    "rev": "2d2166c5e46d06abac7e59ce0676b1e9474c7a3e"
   },
   "entropic": {
     "files": {
@@ -4440,7 +4466,7 @@
     ],
     "name": "Entropic",
     "repo": "raknah/obsidian-entropic",
-    "rev": "84ed23334a05d15badb51a885575e8bcf6ce54fa"
+    "rev": "2e6a62f1b0c8eb3b64670cfa3a5e5a4ecb5a6dff"
   },
   "erdfox": {
     "files": {
@@ -4921,8 +4947,8 @@
   },
   "fluent-islands": {
     "files": {
-      "manifest.json": "sha256-o2SWkLAF6hrG5FHRNbhu50IDBy3L5FPcy7YNgsAbl0E=",
-      "theme.css": "sha256-Ic4w2Ago7dGuhY3BFk0vrG0lwWS5xLDtawcED9NHBrs="
+      "manifest.json": "sha256-ZEFdcL38zhC5J5zY00royoCHgMLzA+1Cel07H3sqgsg=",
+      "theme.css": "sha256-QtzW/CwvJHn+LSiv+n9FIvAVhDOicZu4hb6L9rXFb4M="
     },
     "modes": [
       "dark",
@@ -4930,7 +4956,7 @@
     ],
     "name": "Fluent Islands",
     "repo": "justinianerdmier/Erdmier.ObsidianTheme.FluentIslands",
-    "rev": "f2d77198ac2df2925cb3e123d59614b20cb3c0e8"
+    "rev": "154eaccac4ddac6335cc4f64c2f00690d1fcbd6e"
   },
   "flynt": {
     "files": {
@@ -5152,8 +5178,8 @@
   },
   "frontlight-e-ink-reader": {
     "files": {
-      "manifest.json": "sha256-hnfF0jKVPj2TVXCAeXOJT1m/7kocFTa4M2nWPc0F7kQ=",
-      "theme.css": "sha256-BFft/otb2s4mFzqbxXV9THVYoBa+e/+ppfnYTPcGm78="
+      "manifest.json": "sha256-d1XPRsOg9rvEFSi5Q+hyr23Ms1Ts+wblHkgf6NIi5Ic=",
+      "theme.css": "sha256-rS5RKmIq9t2GcSg70u1DDfVbYpiL5+rqJ0B+nsrN0vQ="
     },
     "modes": [
       "dark",
@@ -5161,7 +5187,7 @@
     ],
     "name": "Frontlight E Ink Reader",
     "repo": "davidhurtadoai/frontlight-e-ink-reader",
-    "rev": "c2f7ef7bebfd26d70e8577d022cb6ae9402ec6ff"
+    "rev": "09db090999b52ffd0581e5a11f055c348b11d54a"
   },
   "frost": {
     "files": {
@@ -5504,8 +5530,8 @@
   },
   "glassive": {
     "files": {
-      "manifest.json": "sha256-qp6I9aHKMq+KlSleCfDs4U5F65HYgGUIJy0fkqiYRag=",
-      "theme.css": "sha256-y2BdaNaoJLu7JKa51CzNe+yCyBV6bC6AS6xPQotsQuw="
+      "manifest.json": "sha256-P8NAvQhhW235ZSeW+SHMyEx0Akjz11B9bv3OKMj8uwQ=",
+      "theme.css": "sha256-WUOyHdOQN51cNWPlbNLIrdfjLVAhQREtg9ATooi6sAA="
     },
     "modes": [
       "dark",
@@ -5513,7 +5539,7 @@
     ],
     "name": "Glassive",
     "repo": "flyingfolder/obsidian-glassive",
-    "rev": "ff810080cc2c5ff7244dceff0b97227a3ce7173a"
+    "rev": "39114e38bf1ef9eb7cc7b2be6fc2c970b7907ff0"
   },
   "glassmind": {
     "files": {
@@ -6363,15 +6389,15 @@
   },
   "inkstone": {
     "files": {
-      "manifest.json": "sha256-/8iRCSuQ/GeEaVb+YZbbRbU/ePdYnaWHOsaohAPM9G8=",
-      "theme.css": "sha256-bpRs2aWNVn/36cPu0ilN2krUQrvCWYH8XLkwZFQyLSk="
+      "manifest.json": "sha256-fVelgWAU37TtkX0iz8zac1HI1EdvknHeWS2OOQIbCmY=",
+      "theme.css": "sha256-vELa7Z37SRIM34pE5Qygvfr7HDG/AXnEoyWfvgMICPA="
     },
     "modes": [
       "light"
     ],
     "name": "Inkstone",
     "repo": "bufan1024/obsidian-inkstone",
-    "rev": "56c8876258586bd063af10d3976ec65517da3599"
+    "rev": "1c67bb67d00ed0dfd9c1d59d61643c3280042bc1"
   },
   "inlay": {
     "files": {
@@ -6697,8 +6723,8 @@
   },
   "kasturi": {
     "files": {
-      "manifest.json": "sha256-vN5UKvbvsV6yQ4Z6fxkLLt+Ql0JdWSWc9WOSTr3YGyI=",
-      "theme.css": "sha256-eAZj04AHPMGggpR/ggVFPNcUtPgn79PpJivRsThZw58="
+      "manifest.json": "sha256-TcrlNYsv0lDgvMPen8pQyZjmbGaHLKoCyXxs0zjbCvU=",
+      "theme.css": "sha256-re0/b2wGcWGUFSC4qlyU2P525Mg856TWDIGWCOHJyks="
     },
     "modes": [
       "dark",
@@ -6706,7 +6732,7 @@
     ],
     "name": "Kasturi",
     "repo": "hardik-sankhla/obsidian-kasturi",
-    "rev": "940ab98e1fe013172a8a2ecb93bd4ccd172c5bda"
+    "rev": "293199ded39e66bb53f3da59cf511a7f56fe00cf"
   },
   "keli365-paper": {
     "files": {
@@ -6914,8 +6940,8 @@
   },
   "lambda23-aqua": {
     "files": {
-      "manifest.json": "sha256-ENxodQ3UNkYuNjmRZqaD2oBjQw0LguHoOiUJejNLX28=",
-      "theme.css": "sha256-n3EubL8qkEIhSc64clLrDvSZ6CeaUcsdjnklB7ikITM="
+      "manifest.json": "sha256-NBu90LvasEZjugI1uP1YAIkeGkDyInPAoAYMwyNj5PA=",
+      "theme.css": "sha256-RhTpJILaustIJwi45TurRkvCJVU8yG/JPuxrPxcEv3M="
     },
     "modes": [
       "dark",
@@ -6923,7 +6949,7 @@
     ],
     "name": "Lambda23 Aqua",
     "repo": "lambda23kimi/lambda23-aqua",
-    "rev": "fad4bb907734a8cbfa33f8094b774fb1da2d1473"
+    "rev": "abfbf31fc01e76a8d425ed5fada0beef2e0e8a6b"
   },
   "lamplit": {
     "files": {
@@ -7652,15 +7678,15 @@
   },
   "marathon-os": {
     "files": {
-      "manifest.json": "sha256-JytwfgZiFQsLo13WbO5URlxpOIzJhRWoItQmD9Jybzg=",
-      "theme.css": "sha256-0qCW6/FJRhQ+rqgrmW31PCGZSAoppUfYAnYumV4u4AQ="
+      "manifest.json": "sha256-14MpvTwrw057tnu/fAYPHQQUxCPcicgnTU6nrqklkgU=",
+      "theme.css": "sha256-pJ/zKZPj+U5mgb9iKOzUO2Uyj8n+3S4wsUbrqn+xbUo="
     },
     "modes": [
       "dark"
     ],
     "name": "Marathon OS",
     "repo": "kairitsuhou/obsidian-marathon-os",
-    "rev": "a6aa2aa7c6873c4ae68edb53080cc9baef047909"
+    "rev": "797768edf1a12ed002dc297eb7881a90d7a63565"
   },
   "march": {
     "files": {
@@ -8738,12 +8764,12 @@
     ],
     "name": "Neon Acid",
     "repo": "monapdx/Neon-Acid",
-    "rev": "2cb562fa5d15b4e42472d31bc5b1e3ce8db7d889"
+    "rev": "1bc5a27fe7e68e89d4bc3455c5b4ba7c914eabbd"
   },
   "neon-alley": {
     "files": {
-      "manifest.json": "sha256-dARcenNYsbXIwqfxrONtqTJiUjdTBMkTqDKyuGEbgsA=",
-      "theme.css": "sha256-GtexHUiQJi9YfqMMukbqYbV14NAVrJG0bhWCM35NPZw="
+      "manifest.json": "sha256-3kpxAeg3OsebCJSJJu8gftzwD9fyabBTgJbx5ZKv+eY=",
+      "theme.css": "sha256-u4usDtAtHHZXI17ElUfu/Zz/Cy3KKE3qXyMqtvK7LDc="
     },
     "modes": [
       "dark",
@@ -8751,7 +8777,7 @@
     ],
     "name": "Neon Alley",
     "repo": "james-s-pearson/neon-alley",
-    "rev": "11982dca5eca2eb5e8e29bc1b750b4732ad89e1a"
+    "rev": "256336f825423ff801df25011b8a34de1ac42fde"
   },
   "neon-amber-glass": {
     "files": {
@@ -8856,7 +8882,7 @@
   },
   "neovim": {
     "files": {
-      "manifest.json": "sha256-iLB/nJCJUuqFsIbcqkYponwJmWc4vT+dr/dWzWutnCg=",
+      "manifest.json": "sha256-9SINw110QWqzLuyiEIJUmFiL9+chVCd7nKghbFL5ZRQ=",
       "theme.css": "sha256-Wxn/YOtG9OLUr1Y6ML+NEa5saU+odsvvJwY/u1QY8uw="
     },
     "modes": [
@@ -8865,7 +8891,7 @@
     ],
     "name": "Neovim",
     "repo": "slavafyi/obsidian-neovim",
-    "rev": "a37e904b783a662b0c93440c728277dcfab6ad41"
+    "rev": "d6e982f6febe2bed53ca5aee12d364f9a8ed00ff"
   },
   "nerv": {
     "files": {
@@ -8959,8 +8985,8 @@
   },
   "newsprint": {
     "files": {
-      "manifest.json": "sha256-D9rleO5IFC9kEv7rv8iEMszWgcW1oRpbB1N6UW5f4G4=",
-      "theme.css": "sha256-CIaFpg2dTE983ejKLZVJQUapWftqL24gv45OhnJlnaE="
+      "manifest.json": "sha256-mG8v442QBEAZS8mRSKvI3t6Omk+prIFzhxmH8468do8=",
+      "theme.css": "sha256-CgTUgax8fm2dJc21E2LZP/4ZrGBWHkEaryFFK7+bVqs="
     },
     "modes": [
       "dark",
@@ -8968,7 +8994,7 @@
     ],
     "name": "Newsprint",
     "repo": "ibehren1/obsidian-newsprint-theme",
-    "rev": "d64835f734bc4013e7b17364cb819b00a02bc48f"
+    "rev": "17cf5cb6d2d5cf03f60ff72bc964200f22995349"
   },
   "newsprint-by-camus": {
     "files": {
@@ -9018,7 +9044,7 @@
     ],
     "name": "Night City Edgerunners",
     "repo": "white-wolf-dv/Night-City-Edgerunners",
-    "rev": "adfb571ddfeeb5dd6977225a16ae390930b6e27f"
+    "rev": "e6f666fa8ad89dd60c7742ef30a468654b53a749"
   },
   "night-owl-classic": {
     "files": {
@@ -9072,8 +9098,8 @@
   },
   "nightcap": {
     "files": {
-      "manifest.json": "sha256-oSWan9v27hWPDUHKmV+ShqZOGDpC4bCoVhHWPO5KnS8=",
-      "theme.css": "sha256-3RV2gCdTa1nGk3nV1v4qHaS0Ny3RgqTv7QixFpeGc8M="
+      "manifest.json": "sha256-kCLi1CkDTcn+EPp0cYYovgx76oXNIBP3mGlej/O7sIs=",
+      "theme.css": "sha256-ZGNsvbApMLrgwhU7AUUo6B93VPh+kngWGn8fDtnDfSM="
     },
     "modes": [
       "dark",
@@ -9081,7 +9107,7 @@
     ],
     "name": "Nightcap",
     "repo": "omardoescode/nightcap",
-    "rev": "c4b1d63dc90feb5c965506449e1238403fa5e7ed"
+    "rev": "6c799adcf2428472e221bf37c9281a374ea8df67"
   },
   "nightfox": {
     "files": {
@@ -9120,6 +9146,18 @@
     "name": "Nightly Wolf",
     "repo": "codejota/NightlyWolf_ObsidianTheme",
     "rev": "ba86488798f40a332f417d2171ed3cfee3673ca9"
+  },
+  "nighttrain": {
+    "files": {
+      "manifest.json": "sha256-8I9Lhh4hytKsWAaXE8hbxtzqolNv/Jw/98WaEdvB2gc=",
+      "theme.css": "sha256-6fLuS4P2pVXCybo2hKD/Zio8hBgLWPEVO0yN2mfaHBE="
+    },
+    "modes": [
+      "dark"
+    ],
+    "name": "Nighttrain",
+    "repo": "ibehren1/obsidian-nighttrain-theme",
+    "rev": "eb64331fbadcb833d72865db9aa62cc24f356bde"
   },
   "niltavi": {
     "files": {
@@ -10961,6 +10999,19 @@
     "repo": "mrparalloid/pomme-notes",
     "rev": "1f772c174c304ee9d20c47e5dde3cda976a2859e"
   },
+  "pop-up-book": {
+    "files": {
+      "manifest.json": "sha256-CCUdo3DpWE1MeCgP6LrgRcDc1CPfPCD4bnFcuhGkmwo=",
+      "theme.css": "sha256-cCvIbcTD3DqV5xU4bbWtAxIgjxzE2k5oyEVUZhEWRzI="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "Pop-up Book",
+    "repo": "haza/pop-up-book",
+    "rev": "290b4b689ae09be2541d57c2cea4f8c6f2cf1fc4"
+  },
   "popcorn": {
     "files": {
       "manifest.json": "sha256-eiOj08pw1zxcun3C91spkeDw4Ee3Jr9yq5/afObAqWE=",
@@ -11411,8 +11462,8 @@
   },
   "rainbow": {
     "files": {
-      "manifest.json": "sha256-yXIMV2RlMblzv0Vv8lJvEONll3Oc/iPrUXQoz+ks0TY=",
-      "theme.css": "sha256-m9WzEtT2NKKjBB8ktManmHWyk8qvbyGt1WQobX/aeuc="
+      "manifest.json": "sha256-lEgCggVhhNjEsLBswsircDHDKgsGHdKgoVCNeO0db5I=",
+      "theme.css": "sha256-HYxN/NbqmfhINgKozfyJpibQ8rl9cBQ1r0hlSNJs4Fo="
     },
     "modes": [
       "dark",
@@ -11420,7 +11471,7 @@
     ],
     "name": "Rainbow",
     "repo": "nikowren/obsidian-rainbow-theme",
-    "rev": "540bf2415118e2f4cd3611f5e788e2c51d0f09eb"
+    "rev": "bffb005cd7b9fac53973debe41e74be57a739803"
   },
   "rainveil": {
     "files": {
@@ -12184,7 +12235,7 @@
   },
   "scriptorium": {
     "files": {
-      "manifest.json": "sha256-y6y2X4+tg8kctQ+THpC6UIMSlsaEq7MfM+sNYh5jmeE=",
+      "manifest.json": "sha256-k3tHVC5hbc6JlobToPjlvFxpTxpjhmQ/xy+BUdloxRE=",
       "theme.css": "sha256-3kbPMIPGV2p2EhgpIHzMvamu9BicnO05gAq0Ww2Dkd4="
     },
     "modes": [
@@ -12193,7 +12244,7 @@
     ],
     "name": "Scriptorium",
     "repo": "ouatis/obsidian-scriptorium",
-    "rev": "b20db4b375b44018cd0ebf126e90df6c2231d403"
+    "rev": "9f9e11e6d1357ec938d1516912955f48e991678e"
   },
   "sea-salt-atlas": {
     "files": {
@@ -12336,6 +12387,19 @@
     "name": "Settled Ink",
     "repo": "liyaomingme/obsidian-settled-ink",
     "rev": "ee1024a861b01e35033a166345a238fdce1891d7"
+  },
+  "seychelles-dusk": {
+    "files": {
+      "manifest.json": "sha256-1jEBEE52mOegX8O2sAJjMQMQD3tu1lCi6P0OI3rjJGM=",
+      "theme.css": "sha256-iHVblo13SFjc5L5iuxmt5o3eyMUYKcxvx6uzso4f/C0="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "Seychelles Dusk",
+    "repo": "matthew-pot/obsidian-seychelles-dusk",
+    "rev": "abd0f9d9df6476fa0facac2850e8b84da92971e5"
   },
   "shade-sanctuary": {
     "files": {
@@ -12532,8 +12596,8 @@
   },
   "skepvox": {
     "files": {
-      "manifest.json": "sha256-39phw08RESY2NmROSMAn3D4SA8yUaVhvAmEv1/jlce4=",
-      "theme.css": "sha256-lRzqGwZ/G8BrN+v/BJYmwHrP5NCPuTFj6idq/tD2img="
+      "manifest.json": "sha256-MnaGIIA/USmePvLK98KO43Ql3+vXVjxqlhR5raM7pGY=",
+      "theme.css": "sha256-gkBtWWrDt3cNe7hGp8/RhHi6/lMxhvKfxgEqJ7yVnjE="
     },
     "modes": [
       "dark",
@@ -12541,20 +12605,20 @@
     ],
     "name": "skepvox",
     "repo": "skepvox/obsidian",
-    "rev": "cba3cfc3157d496b7d5cf48bb226ee101bbc5a63"
+    "rev": "7a35bd22f95f9d73282d0c8ecbb5313b53b404ec"
   },
   "skeuomorphic": {
     "files": {
-      "manifest.json": "sha256-bApSbwVkuENoyidd3O/7svp4tqAFvpVprFJNWK+PdEo=",
-      "theme.css": "sha256-UEdjGKGgpCet2C88bY+vlKZ3CZQLx3bUD8jDo7yvC9A="
+      "manifest.json": "sha256-mimQ5wzNLf1WKs7jJ1hcATMWYu+TSYrD3PUKl5y9wG8=",
+      "theme.css": "sha256-DFitWeR8GrXdKz3GQznO2GofQclJql/YPvY3zkEWqYk="
     },
     "modes": [
       "dark",
       "light"
     ],
     "name": "Skeuomorphic",
-    "repo": "husicahusicahusica/Web2-FrutigerAero-Skeuomorphic",
-    "rev": "29b1c77165bcfe8b81e70baa2895c9c1eb5847c8"
+    "repo": "likemusicwithh/Web2-FrutigerAero-Skeuomorphic",
+    "rev": "a78e1a4937d841cf59b8cbae3c8e711d79993600"
   },
   "skyfall": {
     "files": {
@@ -13016,8 +13080,8 @@
   },
   "still": {
     "files": {
-      "manifest.json": "sha256-TL6bmYdYAm5fXiN9sKic7WqbgTbhoRXvVZp30TeywJw=",
-      "theme.css": "sha256-LuRkS5iL71XKJv+2WMwzVpi0+93KXyMXa6orgbyyH1c="
+      "manifest.json": "sha256-zAEfxop6xohgnpB2i2lRQ1JQeuF1L6XtZ8SMUu9w0EM=",
+      "theme.css": "sha256-d9H7+q2duPCe2wdbmVZgTVYkMhUKTwJNClBGE74Ar4E="
     },
     "modes": [
       "dark",
@@ -13025,7 +13089,7 @@
     ],
     "name": "Still",
     "repo": "letschips/obsidian-still",
-    "rev": "32478f745b0ce7a144f441e4bbc95406d5d0f781"
+    "rev": "8fd9913bf763f5e7a1a25e37b06ee275cc5a01e4"
   },
   "stillhaven": {
     "files": {
@@ -13285,8 +13349,8 @@
   },
   "swak": {
     "files": {
-      "manifest.json": "sha256-uq7u628mzmC0ZWg9GoFKX6Z8Vi2uqjx7n2jbKsvUpCc=",
-      "theme.css": "sha256-BUD3t/TT1deH0KNtpIxpMnb4S4f/QDucOyg15p/BRuI="
+      "manifest.json": "sha256-UpGMkY/ao5HitNFDOT0LhXzVTQZ50XdJw+LU/Bhk8+E=",
+      "theme.css": "sha256-mHLVC3zZkAyRiaNsF1xqfeFQ81kjH4ybZO0gUDAfqb0="
     },
     "modes": [
       "dark",
@@ -13294,7 +13358,7 @@
     ],
     "name": "Swak",
     "repo": "swak-inc/obsidian-theme-swak",
-    "rev": "932f7a076577e3075c78ddec56162cb1771a993a"
+    "rev": "5c90474589bd3f4a4b17af57a6b92db82a7ec021"
   },
   "synapse": {
     "files": {
@@ -13461,7 +13525,7 @@
     ],
     "name": "Tela",
     "repo": "rbartoli/obsidian-tela-theme",
-    "rev": "2a14bc77ef96cfb458aeb1d4288db57a653f3bf1"
+    "rev": "99d707ac4029258261d593abb87ed0ab13e4b2f4"
   },
   "termina": {
     "files": {
@@ -13503,8 +13567,8 @@
   },
   "terraflow": {
     "files": {
-      "manifest.json": "sha256-sqY+gc6g+u56gwEmBLqASzizyCqmwKrnwjXQdoSfYxE=",
-      "theme.css": "sha256-5SVktLbCMKt9nF1wwPNEIPYz0fvxloXzas5Vnn2yywc="
+      "manifest.json": "sha256-+pZhLShOLB0RmxduwwyZ+2KSnjo9Ag8wsgOmK1lo7zE=",
+      "theme.css": "sha256-UtMkIEIE0eDg+PDcHhAtM0GBsulcbwTjlYtwN1Vi/CQ="
     },
     "modes": [
       "dark",
@@ -13512,7 +13576,7 @@
     ],
     "name": "TerraFlow",
     "repo": "dubefab/obsidian-TerraFlow",
-    "rev": "57d0f91c87aaa7b731d15395d0329060e9211a41"
+    "rev": "da7d7b6191b82e921436c6b69daebcccea6285d2"
   },
   "teyvautica": {
     "files": {
@@ -13837,6 +13901,19 @@
     "name": "Treatise",
     "repo": "koltensaccount/obsidian-treatise",
     "rev": "845b880826ca61abfcbaebe75b0fcd5b810851f6"
+  },
+  "true": {
+    "files": {
+      "manifest.json": "sha256-EeCLN4Qb/DMvCAtT7P+gfznT/OrnACbdHdnIJj28Dbw=",
+      "theme.css": "sha256-CCPu/t+HXBlQOi6x2ey+hIogFb8v0gDHeAUYo5uxbZE="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "true",
+    "repo": "danieomai/true-obsidian-theme",
+    "rev": "88c809e786726b34152d851d0dab9b96e49d148d"
   },
   "tryworks": {
     "files": {
@@ -14172,15 +14249,15 @@
   },
   "vanta-black": {
     "files": {
-      "manifest.json": "sha256-xlXSQpPqsJjGpY2L1374X14fD7zS6hWL7aQJyjk2JH0=",
-      "theme.css": "sha256-7KlAO44aUawIW6HQZTOybdSL4eJa4/EWIwNBDuxEl40="
+      "manifest.json": "sha256-LhTrX5LXfTiNcjcuoCE8tHLKi3xhcQUajZxEHB/EOTg=",
+      "theme.css": "sha256-aWrSZFpOZ3+kva0RhrHIMRZw34cdLFgJEaRMhxT7Hng="
     },
     "modes": [
       "dark"
     ],
     "name": "Vanta Black",
     "repo": "idealyx/Obsidian-VantaBlack-Theme",
-    "rev": "3e40588f9ede1f374bb725e5a68dac3a5efd73a8"
+    "rev": "46e1b5de1befb478d19a461c15d60dff9a4a62e5"
   },
   "vaporwave-void": {
     "files": {
@@ -14196,8 +14273,8 @@
   },
   "vaultscape": {
     "files": {
-      "manifest.json": "sha256-wSCCSpydytdKsz/d4yotwmddlQy63+LHPRK5DrIVOKM=",
-      "theme.css": "sha256-2ln0iqwP8sAqVd5JOFXdsASYjbgW7bkmwP5iKzNMM44="
+      "manifest.json": "sha256-Rn5Dhs5arZMh6iDfvi/EFWP6Lk4+JkFuRWqDM+QcNIo=",
+      "theme.css": "sha256-VBlnO54l/xEMeDwgxuT0CelsZ04r7LkduGmN/kcBL7M="
     },
     "modes": [
       "dark",
@@ -14205,7 +14282,7 @@
     ],
     "name": "Vaultscape",
     "repo": "ruuuuuubi/vaultscape-theme",
-    "rev": "972c7b814d981f37ed96232ad1272b8ddb57311e"
+    "rev": "2bef7f36c6288bab404919dd14faedecdb14a519"
   },
   "vaultvale-hearthwood": {
     "files": {
@@ -14376,8 +14453,8 @@
   },
   "vignette": {
     "files": {
-      "manifest.json": "sha256-QcBV6nHKd93SH+HP9w4OdQN3i3PR4FKg1s8sySfRpxU=",
-      "theme.css": "sha256-9BCtVE/cHa5+ihlcs2sc02b5ySScVd2ZDfDUhZqwCzY="
+      "manifest.json": "sha256-GztLgRRtI4LXC9SV1GXQvTRGD56n4Ck2xatizQ7MBew=",
+      "theme.css": "sha256-ACJR+rqcMzwsvLO7XuS9J4HGJqHc/ZrcyCH5yyylRTY="
     },
     "modes": [
       "dark",
@@ -14385,7 +14462,7 @@
     ],
     "name": "Vignette",
     "repo": "mistadikay/vignette-theme",
-    "rev": "8c49b62461aa3de9886a8b6b747e819aa58d8a16"
+    "rev": "5b40bd5c250574bad134a43c8f03485a310631a2"
   },
   "vinho": {
     "files": {
@@ -14590,6 +14667,19 @@
     "name": "VS Code",
     "repo": "cxw91/obsidian-vscode-theme",
     "rev": "49263eb028c9e8c0b714e58f0ce9c0be35787fed"
+  },
+  "vs-code-modern-islands": {
+    "files": {
+      "manifest.json": "sha256-qTtLkcIawg8BH23/QYwymHxG0BxlrCadCpe+mGdmPd4=",
+      "theme.css": "sha256-HbjmNtBumoWG4OZ32m4YqIlWgHBY8Xksk8CmUINKWN0="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "VS Code Modern Islands",
+    "repo": "hamidrezaashkiyan/obsidian-vscode-islands",
+    "rev": "008b8bbadc1d66ba3ddfb23c2be61c58e4a1463f"
   },
   "vscode-2026": {
     "files": {
@@ -15064,8 +15154,8 @@
   },
   "yomi-reading": {
     "files": {
-      "manifest.json": "sha256-a4YgjjsViA0YmQTJF78R4rayCkFDO3S1fDZJiQeYBu8=",
-      "theme.css": "sha256-j3r163FL6LoG0yUzb2Uf67cnWnzPU9gy7WS+jjNc+io="
+      "manifest.json": "sha256-iU/5RrQA0IRr/loWePAgerbNe9N7Q/hZohgrCcj5W+4=",
+      "theme.css": "sha256-JQVC+BcfB6GcsrF7MbR/E7nEKweENIzcq2DnKAZ/a9c="
     },
     "modes": [
       "dark",
@@ -15073,7 +15163,7 @@
     ],
     "name": "Yomi Reading",
     "repo": "yomilab/yomi-theme-obsidian",
-    "rev": "12ea12c3a014e07769ed7f0777809647f3f26eea"
+    "rev": "adb3cae44661bc2d7d44079956a4fc5cc2114f09"
   },
   "yosuke-glass": {
     "files": {
@@ -15217,6 +15307,19 @@
     "name": "Zed One Light and Dark",
     "repo": "bilibilijojo/zed-one-light-and-dark",
     "rev": "34628d25e974c30685309308345f905dabce33e6"
+  },
+  "zen": {
+    "files": {
+      "manifest.json": "sha256-mlQuQ07RojmXUfGf2mH5nhwZkn0d3yIQ+vbxT1lwVjw=",
+      "theme.css": "sha256-G2xQEBVzD2telKFmPcHHZ5JAmCd7mQ7ycI6fC9f3aFk="
+    },
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "name": "Zen",
+    "repo": "laughmaker/Zen",
+    "rev": "5dfec785904d2cbd1a7b9f5adf9594ac9f73bbca"
   },
   "zen-forest": {
     "files": {
